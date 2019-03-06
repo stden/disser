@@ -1,0 +1,11 @@
+syntax: glob
+*.dvi
+*.log
+*.tmp
+*.aux
+*.out
+*.pdf
+/dissertation.synctex.gz
+
+# Ignore Idea project files
+.idea

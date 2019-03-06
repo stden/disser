@@ -1,0 +1,10 @@
+image: fermiumlabs/latex-docker:latest  #python:3.5.1
+
+test:     
+    stage: test
+    script:
+      #- pip install -r requirements.txt
+      #- python dynamic2/doall.py
+      - pdflatex autoref.tex
+      - pdflatex block_diagram.tex
+      - pdflatex block_diagram2.tex
