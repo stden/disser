@@ -9,3 +9,5 @@ syntax: glob
 
 # Ignore Idea project files
 .idea
+
+**/.claude/settings.local.json
