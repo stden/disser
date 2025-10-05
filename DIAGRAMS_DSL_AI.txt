@@ -1,0 +1,88 @@
+% Диаграмма 1: Архитектура взаимодействия эксперт-DSL-программист
+
+    \begin{figure}[h]
+        \centering
+        \begin{tikzpicture}[scale=0.9, transform shape, node distance=1.5cm, >=stealth']
+            \tikzstyle{actor}=[rectangle, rounded corners, draw=black, very thick, minimum width=3cm, minimum height=1cm, text centered, fill=blue!10]
+            \tikzstyle{component}=[rectangle, draw=black, thick, minimum width=3.5cm, minimum height=1cm, text centered, fill=green!10]
+            \tikzstyle{flow}=[->, thick]
+
+            % Участники
+            \node[actor] (expert) {Эксперт\\предметной области};
+            \node[actor, below=3cm of expert] (programmer) {Программист\\(разработчик DSL)};
+
+            % AI компоненты
+            \node[component, right=3cm of expert, yshift=-0.5cm] (nlp) {Модуль NLP\\(анализ текстов)};
+            \node[component, right=3cm of programmer, yshift=0.5cm] (dsl_gen) {Модуль генерации\\DSL};
+            \node[component, right=5.5cm of expert, yshift=-1.5cm] (ide) {AI-powered IDE};
+
+            % Потоки данных
+            \draw[flow] (expert) -- node[above, sloped] {\small описание предметной области} (nlp);
+            \draw[flow] (nlp) -- node[right] {\small концепты} (dsl_gen);
+            \draw[flow] (dsl_gen) -- node[below, sloped] {\small метамодель DSL} (programmer);
+            \draw[flow] (programmer) |- node[near start, above] {\small DSL} (ide);
+            \draw[flow] (ide) -| node[near end, right] {\small DSL-программы} (expert);
+
+            % Обратная связь
+            \draw[flow, dashed] (expert) -- node[left] {\small обратная связь} (programmer);
+        \end{tikzpicture}
+        \caption{Архитектура взаимодействия участников процесса разработки на основе DSL с поддержкой AI}
+        \label{fig:dsl_ai_architecture}
+    \end{figure}
+
+% Диаграмма 2: Структура DSL (формальная модель)
+
+    \begin{figure}[h]
+        \centering
+        \begin{tikzpicture}[scale=0.85, transform shape, node distance=1.2cm, >=stealth']
+            \tikzstyle{box}=[rectangle, draw=black, thick, minimum width=4cm, minimum height=0.8cm, text centered]
+            \tikzstyle{mainbox}=[rectangle, draw=black, very thick, minimum width=8cm, minimum height=1.2cm, text centered, fill=yellow!20]
+
+            \node[mainbox] (dsl) {$DSL = \langle AS, CS, Sem, Const \rangle$};
+
+            \node[box, below left=1cm and -1.5cm of dsl] (as) {$AS$ (Abstract Syntax)\\метамодель};
+            \node[box, below=1cm of as] (as_detail) {$AS = \langle C, R, A \rangle$\\концепты, отношения, атрибуты};
+
+            \node[box, below right=1cm and -1.5cm of dsl] (cs) {$CS$ (Concrete Syntax)\\текстовый/графический};
+
+            \node[box, below=2.5cm of dsl] (sem) {$Sem: P_{DSL} \to P_{target}$\\семантика (трансляция)};
+
+            \node[box, right=2cm of cs] (const) {$Const$\\ограничения};
+
+            \draw[->, thick] (dsl) -- (as);
+            \draw[->, thick] (dsl) -- (cs);
+            \draw[->, thick] (dsl) -- (sem);
+            \draw[->, thick] (dsl) -- (const);
+            \draw[->, thick] (as) -- (as_detail);
+        \end{tikzpicture}
+        \caption{Формальная модель предметно-ориентированного языка (DSL)}
+        \label{fig:dsl_formal_model}
+    \end{figure}
+
+% Диаграмма 3: Жизненный цикл DSL-программы с AI
+
+    \begin{figure}[h]
+        \centering
+        \begin{tikzpicture}[scale=0.75, transform shape, node distance=1.8cm, >=stealth']
+            \tikzstyle{step}=[rectangle, rounded corners, draw=black, thick, minimum width=5cm, minimum height=0.9cm, text centered, fill=cyan!15]
+            \tikzstyle{ai_step}=[rectangle, rounded corners, draw=blue, very thick, minimum width=5cm, minimum height=0.9cm, text centered, fill=blue!20]
+
+            \node[step] (s1) {1. Эксперт формулирует задачу\\на естественном языке};
+            \node[ai_step, below=of s1] (s2) {2. AI предлагает шаблон\\решения на DSL};
+            \node[step, below=of s2] (s3) {3. Эксперт адаптирует шаблон\\с интеллектуальными подсказками};
+            \node[ai_step, below=of s3] (s4) {4. AI валидирует DSL-программу};
+            \node[ai_step, below=of s4] (s5) {5. AI генерирует целевой код\\(Python, Java, конфиг)};
+            \node[step, below=of s5] (s6) {6. Эксперт тестирует результат};
+            \node[ai_step, below=of s6] (s7) {7. Система анализирует обратную связь\\и сохраняет паттерны};
+
+            \draw[->, very thick] (s1) -- (s2);
+            \draw[->, very thick] (s2) -- (s3);
+            \draw[->, very thick] (s3) -- (s4);
+            \draw[->, very thick] (s4) -- (s5);
+            \draw[->, very thick] (s5) -- (s6);
+            \draw[->, very thick] (s6) -- (s7);
+            \draw[->, very thick, dashed] (s7) -| node[near start, right] {итерация} ++(-4,0) |- (s1);
+        \end{tikzpicture}
+        \caption{Жизненный цикл DSL-программы с поддержкой искусственного интеллекта}
+        \label{fig:dsl_lifecycle_ai}
+    \end{figure}

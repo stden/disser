@@ -7,6 +7,12 @@ syntax: glob
 *.pdf
 /dissertation.synctex.gz
 
+# Backup files
+*.backup
+*.old
+autoref_backup.tex
+autoref.tex.ch2
+
 # Ignore Idea project files
 .idea
 
