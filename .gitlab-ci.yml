@@ -5,9 +5,9 @@ cache:
   key: ${CI_COMMIT_REF_SLUG}
   paths:
     - .texlive/
-    - *.aux
-    - *.out
-    - *.log
+    - "*.aux"
+    - "*.out"
+    - "*.log"
 
 test:
     stage: test
