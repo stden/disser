@@ -1,10 +1,31 @@
 image: fermiumlabs/latex-docker:latest  #python:3.5.1
 
-test:     
+# Кеширование для ускорения сборки
+cache:
+  key: ${CI_COMMIT_REF_SLUG}
+  paths:
+    - .texlive/
+    - *.aux
+    - *.out
+    - *.log
+
+test:
     stage: test
+    before_script:
+      # Настройка переменных окружения для кеширования пакетов LaTeX
+      - export TEXMFHOME=$CI_PROJECT_DIR/.texlive/texmf
+      - export TEXMFVAR=$CI_PROJECT_DIR/.texlive/texmf-var
+      - export TEXMFCONFIG=$CI_PROJECT_DIR/.texlive/texmf-config
+      - mkdir -p $TEXMFHOME $TEXMFVAR $TEXMFCONFIG
     script:
-      #- pip install -r requirements.txt
-      #- python dynamic2/doall.py
-      - pdflatex autoref.tex
-      - pdflatex block_diagram.tex
-      - pdflatex block_diagram2.tex
+      # Компиляция основных документов (двойной проход для корректных ссылок)
+      - pdflatex -interaction=nonstopmode autoref.tex || true
+      - pdflatex -interaction=nonstopmode autoref.tex
+      - pdflatex -interaction=nonstopmode block_diagram.tex
+      - pdflatex -interaction=nonstopmode block_diagram2.tex
+    artifacts:
+      paths:
+        - autoref.pdf
+        - block_diagram.pdf
+        - block_diagram2.pdf
+      expire_in: 1 week
