@@ -299,16 +299,16 @@
     \begin{figure}[h]
         \centering
         \begin{tikzpicture}[scale=0.75, transform shape, node distance=1.8cm, >=stealth']
-            \tikzstyle{pstep}=[rectangle, rounded corners, draw=black, thick, minimum width=5cm, minimum height=0.9cm, text centered, fill=cyan!15]
-            \tikzstyle{ai_step}=[rectangle, rounded corners, draw=blue, very thick, minimum width=5cm, minimum height=0.9cm, text centered, fill=blue!20]
+            \tikzstyle{pstep}=[rectangle, rounded corners, draw=black, thick, minimum width=5cm, minimum height=0.9cm, text width=4.5cm, align=center, fill=cyan!15]
+            \tikzstyle{ai_step}=[rectangle, rounded corners, draw=blue, very thick, minimum width=5cm, minimum height=0.9cm, text width=4.5cm, align=center, fill=blue!20]
 
-            \node[pstep] (s1) {1. Эксперт формулирует задачу\\на естественном языке};
-            \node[ai_step, below=of s1] (s2) {2. ИИ предлагает шаблон\\решения на ПОЯ};
-            \node[pstep, below=of s2] (s3) {3. Эксперт адаптирует шаблон\\с интеллектуальными подсказками};
+            \node[pstep] (s1) {1. Эксперт формулирует задачу на естественном языке};
+            \node[ai_step, below=of s1] (s2) {2. ИИ предлагает шаблон решения на ПОЯ};
+            \node[pstep, below=of s2] (s3) {3. Эксперт адаптирует шаблон с интеллектуальными подсказками};
             \node[ai_step, below=of s3] (s4) {4. ИИ валидирует ПОЯ-программу};
-            \node[ai_step, below=of s4] (s5) {5. ИИ генерирует целевой код\\(Python, Java, конфиг)};
+            \node[ai_step, below=of s4] (s5) {5. ИИ генерирует целевой код (Python, Java, конфиг)};
             \node[pstep, below=of s5] (s6) {6. Эксперт тестирует результат};
-            \node[ai_step, below=of s6] (s7) {7. Система анализирует обратную связь\\и сохраняет паттерны};
+            \node[ai_step, below=of s6] (s7) {7. Система анализирует обратную связь и сохраняет паттерны};
 
             \draw[->, very thick] (s1) -- (s2);
             \draw[->, very thick] (s2) -- (s3);
