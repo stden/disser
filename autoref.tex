@@ -46,14 +46,16 @@
 \clubpenalty=10000
 \widowpenalty=10000
 
+% Загрузка метаданных перед hyperref
+\input{metadata.tex}
 
 \usepackage{hyperref}
 \hypersetup{
     bookmarks=false,        % show bookmarks bar?
-    unicode=true,           % non-Latin characters in Acrobat’s bookmarks
-    pdftoolbar=true,        % show Acrobat’s toolbar?
+    unicode=true,           % non-Latin characters in Acrobat's bookmarks
+    pdftoolbar=true,        % show Acrobat's toolbar?
     pdfstartpage=1,
-    pdfmenubar=true,        % show Acrobat’s menu?
+    pdfmenubar=true,        % show Acrobat's menu?
     pdffitwindow=true,      % window fit to page when opened
     pdfstartview={FitH},    % fits the width of the page to the window
     pdftitle={Автореферат диссертации \DissertationAuthorGenitiveInitialsFirst},    % title
@@ -75,9 +77,6 @@
 \usepackage[left=2cm,right=1.5cm,
     top=2cm,bottom=2cm,bindingoffset=0cm]{geometry}
 \usepackage[all]{hypcap}
-
-
-\input{metadata.tex}
 \begin{document}
 
     \newpage
