@@ -1,0 +1,53 @@
+name: LaTeX Build (Simple)
+
+# Простая версия, максимально близкая к оригинальному GitLab CI
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    
+    container:
+      image: fermiumlabs/latex-docker:latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    
+    - name: Cache LaTeX files
+      uses: actions/cache@v3
+      with:
+        path: |
+          .texlive/
+          "*.aux"
+          "*.out"
+          "*.log"
+        key: ${{ github.ref_name }}-latex-cache
+    
+    - name: Setup environment
+      run: |
+        export TEXMFHOME=$GITHUB_WORKSPACE/.texlive/texmf
+        export TEXMFVAR=$GITHUB_WORKSPACE/.texlive/texmf-var
+        export TEXMFCONFIG=$GITHUB_WORKSPACE/.texlive/texmf-config
+        mkdir -p $TEXMFHOME $TEXMFVAR $TEXMFCONFIG
+    
+    - name: Build documents
+      run: |
+        pdflatex -interaction=nonstopmode autoref.tex || true
+        pdflatex -interaction=nonstopmode autoref.tex
+        pdflatex -interaction=nonstopmode block_diagram.tex
+        pdflatex -interaction=nonstopmode block_diagram2.tex
+    
+    - name: Archive artifacts
+      uses: actions/upload-artifact@v3
+      with:
+        name: pdfs
+        path: |
+          autoref.pdf
+          block_diagram.pdf
+          block_diagram2.pdf
+        retention-days: 7
