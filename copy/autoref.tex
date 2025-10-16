@@ -47,6 +47,9 @@
 \widowpenalty=10000
 
 
+% Загрузка метаданных перед hyperref
+\input{metadata.tex}
+
 \usepackage{hyperref}
 \hypersetup{
     bookmarks=false,       % show bookmarks bar?
@@ -56,9 +59,9 @@
     pdfmenubar=true,        % show Acrobat’s menu?
     pdffitwindow=true,     % window fit to page when opened
     pdfstartview={FitH},    % fits the width of the page to the window
-    pdftitle={Автореферат диссертации Д.О. Степулёнка},    % title
-    pdfauthor={Степулёнок Денис Олегович},     % author
-    pdfsubject={"Модели и методы компьютерной поддержки взаимодействия эксперта и программиста в рамках отдельной предметной области"},   % subject of the document
+    pdftitle={Автореферат диссертации \DissertationAuthorGenitiveInitialsFirst},    % title
+    pdfauthor={\DissertationAuthor},     % author
+    pdfsubject={\DissertationTitleQuoted},   % subject of the document
     pdfcreator={LaTex (TeXShop), рисунки --- в tikz и pgf},   % creator of the document
     pdfdisplaydoctitle=true,
     %pdfpagelayout={TwoColumnLeft},
@@ -93,10 +96,10 @@
 \vspace{2cm}
 
 \begin{center}
-Степулёнок Денис Олегович
+\DissertationAuthor
 
 \vspace{1.6cm} 
-\textbf{МОДЕЛИ И МЕТОДЫ КОМПЬЮТЕРНОЙ ПОДДЕРЖКИ ВЗАИМОДЕЙСТВИЯ ЭКСПЕРТА И ПРОГРАММИСТА В РАМКАХ ОТДЕЛЬНОЙ ПРЕДМЕТНОЙ ОБЛАСТИ}
+\textbf{\DissertationTitle}
 \end{center}
 
 
@@ -104,11 +107,8 @@
 
 
 \begin{center}
-Специальность 05.13.01 ---
-Системный анализ, управление и обработка \\ 
-\begin{minipage}{12.2cm} \hfill информации (технические системы)
-\end{minipage}
-\\
+        Специальность \SpecialityCode~---\
+        \SpecialityName\
 \vspace{2.2cm}
 
 \textsc{АВТОРЕФЕРАТ} \\
@@ -120,7 +120,7 @@
 \vspace{\fill}
 
 \begin{center}
-Санкт-Петербург~--- 2018
+\DefenseCity~--- \DefenseYear
 \end{center}
 \end{titlepage}
 
@@ -137,21 +137,15 @@
 
 \vskip1ex
 \begin{tabularx}{\linewidth}{lp{0.6cm}X}
-Научный руководитель:  & & доктор технических наук,  профессор \\
-                       & & Поздняков Сергей Николаевич
-\\
-\\
+            \SupervisorRole:  & & \SupervisorRegalia \\
+            & & \SupervisorDegree \\
+            & & \SupervisorName\\
 Научный консультант:  & & кандидат технических наук,  профессор \\
                       & & Мустафин Николай Алексеевич
-\\
-\\
 Официальные оппоненты: & & доктор технических наук,  профессор \\
                        & & Соколов Борис Владимирович \vspace{0.3cm} \vspace{0.25cm}
-\\
                        & & кандидат технических наук,  доцент \\
                        & & Казак Александр Филиппович
-\\
-\\
 Ведущая организация:   & & ОАО <<Информационные телекоммуни- \\& & кационные технологии>> (<<ИНТЕЛТЕХ>>)\\
 \end{tabularx}
 \vspace{0.9cm}
@@ -664,7 +658,6 @@ $R=
  $
 
 Соответственно, матрицы удаления и добавления связей будут иметь вид:
-\\
 
 $e=
 {\footnotesize
@@ -676,7 +669,6 @@ $r=
 \left(\begin{array}{ccccc|c}0 & 0 & 0 & 0 & 1 & k \\ 0 & 0 & 0 & 0 & 0 & l \\ 0 & 0 & 0 & 0 & 1 & m \\ 0 & 0 & 0 & 0 & 0 & n \\ 1 & 0 & 1 & 0 & 0 & z \end{array}\right)
 }
 $
-\\
 
 Всё преобразование целиком имеет вид:
 $$R={\footnotesize 
@@ -799,7 +791,6 @@ F(\xi)=\sum_{j=1}^N  \left(C_j(x_j)+B\cdot K_j(x_j)\right)\to \min.
 Также описана реконфигурация логической структуры ИИС в условиях воздействия дестабилизирующих факторов. Влияние и характер воздействия на элемент логической структуры ИИС таких систем, как система связи общего пользования (ССОП), система управления (СУ), система поддержки принятия решения на реконфигурацию (СППРР), схематично представлено на рис.~\ref{ris:vozdeistvie_sistem}.
 
 \begin{figure}[h]
-\begin{minipage}[h]{0.45\linewidth}
 \begin{tikzpicture}[scale=0.7, transform shape]%, node distance=1cm,  >=stealth',auto,]
 \tikzstyle{punkt}=[ rectangle,
            rounded corners,
@@ -827,9 +818,7 @@ edge[pil] node[auto ]{$\pm a_j$}(element);
 \end{tikzpicture}
 \caption{Системы, воздействующие на элемент ИИС}
 \label{ris:vozdeistvie_sistem}
-\end{minipage}
 \hfill
-\begin{minipage}[h]{0.45\linewidth}
 \begin{tikzpicture}[scale=0.7, transform shape, node distance=3.6cm,>=stealth',bend angle=35,auto]
   \tikzstyle{transition}=[rectangle,thick,draw=black!75,
           minimum size=11mm]
@@ -860,7 +849,6 @@ edge[pil] node[auto ]{$\pm a_j$}(element);
 \end{tikzpicture}
 \caption{Граф состояний с интенсивностями переходов}
 \label{ris:graph_sostoyaniy}
-\end{minipage}
 \end{figure}
 
   
@@ -909,19 +897,12 @@ D(t,p)=
 \left(
 \begin{tabular}{l}
 $\lambda_{41}p_4(t)+\lambda_{51}p_5(t)+\lambda_{61}p_6(t)+\lambda_{71}p_7(t)+$
-\\
 $+\lambda_{21}p_2(t)+\lambda_{31}p_3(t) -(\lambda_{12}+\lambda_{13})p_1(t)$ 
-\\
 $\lambda_{12}p_1(t)-(\lambda_{21}+\lambda_{24}+\lambda_{25})p_2(t)$
-\\
 $\lambda_{13}p_1(t)-(\lambda_{31}+\lambda_{35}+\lambda_{36}+\lambda_{37})p_3(t)$
-\\
 $\lambda_{24}p_2(t)-\lambda_{41}p_4(t)$
-\\
 $\lambda_{25}p_2(t)+\lambda_{35}p_3(t)-\lambda_{51}p_5(t)$
-\\
 $\lambda_{36}p_3(t)-\lambda_{61}p_6(t)$
-\\
 $\lambda_{37}p_3(t)-\lambda_{71}p_7(t)$
 \end{tabular}
 \right)
@@ -935,7 +916,6 @@ Cистема (\ref{eq:sistema_dif_uravneniy}) приводится к вект�
 Таким образом, получены вероятностные и временные характеристики, описывающие состояния элемента ЛС ИИС, что позволяет выбрать наиболее уcтойчивую логическую структуру ИИС. Реконфигурация логической структуры ИИС предполагает поиск стратегий  структуры ИИС в зависимости от изменяющихся дестабилизирующих воздействий во времени, а также от воздействий вышестоящей системы управления. Графики зависимостей вероятностей состояний процесса противодействия для значений интенсивностей событий, соответствующих стратегии $C_1$, представлены на рис.~\ref{ris:strategies} а).
 
 \begin{figure}[h]
-\begin{minipage}[h]{0.49\linewidth}
 \center{\begin{tikzpicture}[scale=0.55]
 \pgfplotstableread{data1.txt} \loadedtable
 \begin{axis}[ no markers, xmin=0,xmax=0.15, ymin=0,ymax=1, xlabel=$t$, ylabel=$p_i$]
@@ -948,9 +928,7 @@ Cистема (\ref{eq:sistema_dif_uravneniy}) приводится к вект�
 \addplot table [x=t,y=y7] \loadedtable;%{itog.txt};
 \end{axis}
 \end{tikzpicture} \\ а)}
-\end{minipage}
 \hfill
-\begin{minipage}[h]{0.49\linewidth}
 \center{\begin{tikzpicture}[scale=0.55]
 \pgfplotstableread{data_2345.txt} \loadedtable
 \begin{axis}[ no markers, xmin=0,xmax=10, ymin=0,ymax=1, xlabel=$t$, ylabel=$p_i$]
@@ -963,7 +941,6 @@ Cистема (\ref{eq:sistema_dif_uravneniy}) приводится к вект�
 \addplot table [x=t,y=y7] \loadedtable;
 \end{axis}
 \end{tikzpicture} \\ б)}
-\end{minipage}
 \caption{Веротности состояний при заданных значениях интенсивностей}
 \label{ris:strategies}
 \end{figure}
