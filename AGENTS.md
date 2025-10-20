@@ -32,3 +32,47 @@
 ## CI и автоматизация
 - GitLab и Bitbucket используют единый образ `fermiumlabs/latex-docker:latest` с командами `pdflatex autoref.tex`, `pdflatex block_diagram*.tex`; поддерживайте скрипты совместимыми с этим окружением.
 - Обновляя сборочные сценарии, проверяйте идемпотентность: повторный запуск не должен оставлять мусор вне `build/` и ломать существующие пути `\input`.
+
+---
+
+## Методология Codev (Context-Driven Development)
+
+Проект использует **Codev** — контекстно-ориентированную методологию разработки для сотрудничества между разработчиками и AI-агентами.
+
+### Активный протокол
+- **Протокол:** SPIDER-SOLO (single-agent variant)
+- **Расположение:** `codev/protocols/spider-solo/protocol.md`
+- **Причина выбора:** Zen MCP не обнаружен, используется single-agent вариант
+
+### Структура директорий Codev
+```
+codev/
+├── protocols/      # Определения протоколов (spider, spider-solo, tick)
+├── specs/          # Спецификации (####-descriptive-name.md)
+├── plans/          # Планы реализации (####-descriptive-name.md)
+├── reviews/        # Обзоры и lessons learned (####-descriptive-name.md)
+└── resources/      # Справочные материалы
+```
+
+### Workflow
+**IDE цикл:** Implement → Defend → Evaluate
+
+**Каждая фича:**
+1. Спецификация → План → IDE Loop → Обзор
+2. Три документа: spec, plan, review
+3. Один PR на stage, несколько коммитов на фазу
+
+### Именование документов
+Формат: `####-descriptive-name.md`
+
+Примеры:
+- `0001-autoref-compilation-fixes.md`
+- `0002-dsl-achievements-overview.md`
+
+### Специализированные агенты
+Установлены в `.claude/agents/`:
+- **spider-protocol-updater** — улучшает протокол на основе других реализаций
+- **architecture-documenter** — поддерживает arch.md
+- **codev-updater** — обновляет установку Codev
+
+См. полные детали в `CLAUDE.md` и `codev/protocols/spider-solo/protocol.md`.
