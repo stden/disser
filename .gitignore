@@ -17,3 +17,5 @@ autoref.tex.ch2
 .idea
 
 **/.claude/settings.local.json
+# Rust build artifacts
+**/target/
