@@ -55,6 +55,17 @@ pdflatex -output-directory=build block_diagram2.tex
 - Linux: `./scripts/build_all.sh`, `./scripts/d.sh`, `./scripts/autoref.sh`, `./scripts/autorefq.sh`, `./scripts/block_diagram*.sh`.
 - Windows: `scripts\\build_all.cmd`, `scripts\\r.bat`, `scripts\\a.cmd`, `scripts\\d.cmd`, `scripts\\update.cmd`.
 
+## Инструменты профилирования
+
+В каталоге [`tools/`](tools) расположен CLI-инструмент `disser-profiler` на Rust. Он помогает быстро выявлять «тяжёлые» файлы и директории, а также строит сводку по расширениям. Для запуска используйте:
+
+```bash
+cd tools
+cargo run --release -- --top 15 ..
+```
+
+Ключ `--top` задаёт количество выводимых горячих точек, `--no-lines` отключает подсчёт строк ради максимальной скорости, а `--hidden` включает скрытые файлы. Перед коммитом можно выполнить `cargo test` для проверки внутренних функций форматирования.
+
 ## Известные проблемы
 - **Переполнение в `dissertation.tex`** — проверьте параметры полей и размер текста (строки 22–23).
 - **Кодировка `dissertation_.tex`** — сохраняйте файл в UTF-8 без BOM.
