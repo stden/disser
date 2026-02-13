@@ -19,7 +19,7 @@ jobs:
       uses: actions/checkout@v4
     
     - name: Cache LaTeX files
-      uses: actions/cache@v3
+      uses: actions/cache@v4
       with:
         path: |
           .texlive/
@@ -43,7 +43,7 @@ jobs:
         pdflatex -interaction=nonstopmode block_diagram2.tex
     
     - name: Archive artifacts
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: pdfs
         path: |
