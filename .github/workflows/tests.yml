@@ -1,0 +1,16 @@
+name: Smoke Check
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Smoke check
+        run: |
+          echo "No recognized test framework; smoke check only."
+          ls -la
