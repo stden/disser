@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {"filter": {"table": "accidents", "where": [{"col": "year", "op": "==", "value": 2023}], "as": "filtered"}},
+    {"group": {"table": "filtered", "by": ["region"], "agg": {"dead": ["sum", "dead"], "injured": ["sum", "injured"]}, "as": "grouped"}},
+    {"metric": {"table": "grouped", "name": "severity", "as": "result"}}
+  ],
+  "output": {"table": "result", "columns": ["region", "severity"]}
+}

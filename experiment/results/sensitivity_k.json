@@ -1,0 +1,48 @@
+{
+ "by_condition": {
+  "K_A_none": {
+   "n": 40,
+   "pass": 13,
+   "rate": 0.325,
+   "ci": [
+    0.20084316962661725,
+    0.4798254191110201
+   ]
+  },
+  "K_B_glossary": {
+   "n": 40,
+   "pass": 36,
+   "rate": 0.9,
+   "ci": [
+    0.7694792561952611,
+    0.9604211124044252
+   ]
+  },
+  "K_C_dsl": {
+   "n": 40,
+   "pass": 39,
+   "rate": 0.975,
+   "ci": [
+    0.8711834051199223,
+    0.9955732825922052
+   ]
+  }
+ },
+ "pairs": {
+  "K_B_glossary vs K_A_none": {
+   "only_first": 23,
+   "only_second": 0,
+   "p_mcnemar": 2.384185791015625e-07
+  },
+  "K_C_dsl vs K_A_none": {
+   "only_first": 26,
+   "only_second": 0,
+   "p_mcnemar": 2.9802322387695312e-08
+  },
+  "K_C_dsl vs K_B_glossary": {
+   "only_first": 3,
+   "only_second": 0,
+   "p_mcnemar": 0.25
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "steps": [
+    {"filter": {"table": "accidents", "where": [{"col": "year", "op": "==", "value": 2023}], "as": "a2023"}},
+
+    {"filter": {"table": "a2023", "where": [{"col": "month", "op": "in", "value": [6, 7, 8]}], "as": "summer"}},
+    {"group": {"table": "summer", "by": ["region"], "agg": {"dead": ["sum", "dead"], "injured": ["sum", "injured"]}, "as": "summer_agg"}},
+    {"metric": {"table": "summer_agg", "name": "severity", "col": "severity_summer", "as": "summer_metric"}},
+    {"select": {"table": "summer_metric", "columns": ["region", "severity_summer"], "as": "summer_final"}},
+
+    {"filter": {"table": "a2023", "where": [{"col": "month", "op": "in", "value": [1, 2, 12]}], "as": "winter"}},
+    {"group": {"table": "winter", "by": ["region"], "agg": {"dead": ["sum", "dead"], "injured": ["sum", "injured"]}, "as": "winter_agg"}},
+    {"metric": {"table": "winter_agg", "name": "severity", "col": "severity_winter", "as": "winter_metric"}},
+    {"select": {"table": "winter_metric", "columns": ["region", "severity_winter"], "as": "winter_final"}},
+
+    {"join": {"left": "summer_final", "right": "winter_final", "on": ["region"], "how": "inner", "as": "result"}}
+  ],
+  "output": {"table": "result", "columns": ["region", "severity_summer", "severity_winter"], "sort": [["region", "asc"]]}
+}

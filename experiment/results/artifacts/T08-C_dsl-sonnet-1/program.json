@@ -1,0 +1,6 @@
+{"steps":[
+{"filter":{"table":"accidents","where":[{"col":"year","op":"==","value":2023}],"as":"a"}},
+{"group":{"table":"a","by":["region","month"],"agg":{"d":["sum","dead"]},"as":"m"}},
+{"derive":{"table":"m","cols":{"f":{"op":"if","args":[{"op":">","args":[{"col":"d"},0]},1,0]}},"as":"f"}},
+{"group":{"table":"f","by":["region"],"agg":{"months_with_deaths":["sum","f"]},"as":"r"}}
+],"output":{"table":"r","columns":["region","months_with_deaths"],"sort":[["region","asc"]]}}

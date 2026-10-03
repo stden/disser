@@ -1,0 +1,51 @@
+\documentclass[11pt]{amsart}
+\usepackage{geometry}                % See geometry.pdf to learn the layout options. There are lots.
+\geometry{letterpaper}                   % ... or a4paper or a5paper or ... 
+\usepackage[russian]{babel}
+
+%\geometry{landscape}                % Activate for for rotated page geometry
+%\usepackage[parfill]{parskip}    % Activate to begin paragraphs with an empty line rather than an indent
+\usepackage{graphicx}
+\usepackage{amssymb}
+\usepackage{epstopdf}
+\usepackage{caption}
+\usepackage{floatrow}
+\DeclareCaptionLabelFormat{rightline}{\rightline
+{\bothIfFirst{#1}{ }#2}}
+\captionsetup[table]{labelformat=rightline, labelsep=newline}
+
+\floatsetup[table]{style=plaintop}
+\DeclareGraphicsRule{.tif}{png}{.png}{`convert #1 `dirname #1`/`basename #1 .tif`.png}
+
+\title{Brief Article}
+\author{The Author}
+%\date{}                                           % Activate to display a given date or no date
+
+\begin{document}
+\maketitle
+
+
+\begin{table}
+\caption{Параметры модели логической структуры ИС}
+ \label{table_parameters_model_logical}
+ \footnotesize{
+% \center{
+ \begin{tabular}{|p{7cm}|p{9cm}|}\hline Параметр & Интерпретация параметра 
+  						 \\\hline $f(m)$ &	Связность, обеспечиваемая в направлении   по маршруту $m$
+						 \\\hline $m=\left[\begin{array}{cccc}i_1, & \ldots , & 0, & i_{L_m} \\k_1, & \ldots , & k_{L_m-1}, & 0 \\l_1, & \ldots, & l_{L_m-1}, & 0\end{array}\right]$  & $L_m$---общее количество УС, входящих в $m$ с длиной $L_m-1$; $(i_1, \ldots, i_{L_m})$---последовательность УС в $m$; $(k_1, \ldots, k_{L_m-1})$---последовательность типов интерфейсов в $m$; $(l1, \ldots, l_{L_m-1})$---последовательность режимов работы соответствующих типов интерфейсов в $m$.
+						 \\\hline $I_m=I_{i_1,i_2}^{k_1,l1}I_{i_2,i_3}^{k_2,l_2} \ldots$ $\ldots I_{i_n,i_{n+1}}^{k_n,l_n}I_{i_1}I_{i_2} \ldots I_{i_{n+1}}$, где $n=L_m-1$ & Индикатор действующего маршрута
+						 \\\hline $f_{i,j}(t)=\sum\limits_{m\in M\langle i,j \rangle} f(m,t)$ & Показатели связноси направлений СС ИС
+						 \\\hline $x^2(t)=\left \langle \left\{ f_x(m,t) \right\} \right \rangle$ & Значение планируемых связностей в маршрутах
+						 \\\hline $\xi^2(t)=\langle \{ f_\xi(m,t) \} \rangle$ & Значение утерянных за счет внешнего воздействия связностей в маршрутах
+						 \\\hline Составляющие логической структуры & $f(m,t)=[f_x(m,t)-f_y(m,t)]I(m,t)$
+						 \\\hline
+			
+ \end{tabular} }%}
+
+ \end{table}
+%\section{}
+%\subsection{}
+
+
+
+\end{document}  

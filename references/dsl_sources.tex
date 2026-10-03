@@ -1,0 +1,61 @@
+\documentclass[a4paper]{article}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{hyperref}
+\usepackage{url}
+
+\begin{document}
+
+\section{Источники информации по предметно-ориентированным языкам (DSL)}
+
+\subsection{Академические источники}
+\begin{enumerate}
+    \item Dmitriev, S. (2004). Language oriented programming: The next programming paradigm. JetBrains onBoard, 1(2), 1-13.
+    \item Fowler, M. (2010). Domain-specific languages. Pearson Education.
+    \item Voelter, M. (2013). DSL engineering: Designing, implementing and using domain-specific languages. CreateSpace Independent Publishing Platform.
+    \item Mernik, M., Heering, J., \& Sloane, A. M. (2005). When and how to develop domain-specific languages. ACM computing surveys (CSUR), 37(4), 316-344.
+    \item Erdweg, S., Van Der Storm, T., Völter, M., Boersma, M., Bosman, R., Cook, W. R., ... \& Loh, A. (2013). The state of the art in language workbenches. In International Conference on Software Language Engineering (pp. 197-217). Springer.
+    \item Dejanović, I., Milosavljević, G., Perišić, B., \& Tumbas, M. (2017). A Domain-Specific Language for Defining Static Structure of Database Applications. Computer Science and Information Systems, 14(3), 913-937.
+    \item Kosar, T., Bohra, S., \& Mernik, M. (2016). Domain-specific languages: A systematic mapping study. Information and Software Technology, 71, 77-91.
+\end{enumerate}
+
+\subsection{Практические руководства и инструменты}
+\begin{enumerate}
+    \item JetBrains MPS (Meta Programming System): \url{https://www.jetbrains.com/mps/}
+    \item Xtext - Language Engineering Framework: \url{https://www.eclipse.org/Xtext/}
+    \item Spoofax Language Workbench: \url{https://www.metaborg.org/en/latest/}
+    \item Racket - a programming language for creating DSLs: \url{https://racket-lang.org/}
+    \item MontiCore Framework: \url{https://www.se-rwth.de/projects/MontiCore/}
+\end{enumerate}
+
+\subsection{Ключевые концепции в разработке DSL}
+\begin{enumerate}
+    \item \textbf{Внутренние (Internal) DSL}: Реализуются как часть существующего языка программирования (часто называемого языком-хостом). Эти DSL используют синтаксические возможности языка-хоста для создания "ощущения" нового языка.
+    
+    \item \textbf{Внешние (External) DSL}: Разрабатываются с нуля с собственным синтаксисом и семантикой. Для их использования необходимо создать парсер и интерпретатор или компилятор.
+    
+    \item \textbf{Языковые верстаки (Language Workbenches)}: Инструменты, предназначенные для создания и редактирования DSL. Они предоставляют интегрированную среду для определения синтаксиса, семантики и инструментов для DSL.
+    
+    \item \textbf{Проектно-ориентированная разработка (Model-Driven Development)}: Подход к разработке программного обеспечения, в котором модели используются в качестве основных артефактов разработки, а программный код и другие артефакты генерируются из этих моделей.
+\end{enumerate}
+
+\subsection{Преимущества использования DSL}
+\begin{enumerate}
+    \item Повышение продуктивности за счет использования понятий и абстракций из конкретной предметной области.
+    \item Улучшение коммуникации между экспертами предметной области и разработчиками программного обеспечения.
+    \item Возможность для экспертов предметной области непосредственно участвовать в создании программных решений.
+    \item Повышение качества и поддерживаемости программного обеспечения.
+    \item Повторное использование доменных знаний через абстракции DSL.
+\end{enumerate}
+
+\subsection{Последние тенденции в развитии DSL}
+\begin{enumerate}
+    \item Интеграция с платформами искусственного интеллекта и машинного обучения
+    \item Применение в области Интернета вещей (IoT) и киберфизических систем
+    \item Использование в контейнеризации и оркестрации (например, Docker, Kubernetes)
+    \item Развитие в направлении low-code/no-code платформ
+    \item Распространение в специфических отраслевых доменах: автомобильная промышленность, здравоохранение, финансы
+\end{enumerate}
+
+\end{document}

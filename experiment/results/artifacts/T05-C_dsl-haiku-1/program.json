@@ -1,0 +1,75 @@
+{
+  "steps": [
+    {
+      "filter": {
+        "table": "accidents",
+        "where": [{"col": "year", "op": "==", "value": 2023}],
+        "as": "acc_2023"
+      }
+    },
+    {
+      "group": {
+        "table": "acc_2023",
+        "by": ["region", "category"],
+        "agg": {"accidents_by_category": ["sum", "accidents"]},
+        "as": "by_category"
+      }
+    },
+    {
+      "group": {
+        "table": "acc_2023",
+        "by": ["region"],
+        "agg": {"total_accidents": ["sum", "accidents"]},
+        "as": "by_region"
+      }
+    },
+    {
+      "join": {
+        "left": "by_category",
+        "right": "by_region",
+        "on": ["region"],
+        "how": "left",
+        "as": "joined"
+      }
+    },
+    {
+      "derive": {
+        "table": "joined",
+        "cols": {
+          "share_pct": {
+            "op": "round",
+            "args": [
+              {
+                "op": "*",
+                "args": [
+                  {
+                    "op": "/",
+                    "args": [
+                      {"col": "accidents_by_category"},
+                      {"col": "total_accidents"}
+                    ]
+                  },
+                  100
+                ]
+              },
+              1
+            ]
+          }
+        },
+        "as": "result"
+      }
+    },
+    {
+      "select": {
+        "table": "result",
+        "columns": ["region", "category", "share_pct"],
+        "as": "final"
+      }
+    }
+  ],
+  "output": {
+    "table": "final",
+    "columns": ["region", "category", "share_pct"],
+    "sort": [["region", "asc"], ["category", "asc"]]
+  }
+}

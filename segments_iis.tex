@@ -1,0 +1,43 @@
+\documentclass[a4paper]{article}
+\usepackage{german}
+\usepackage[latin1]{inputenc}
+\usepackage{tikz}
+\usetikzlibrary{%
+arrows,%
+shapes.misc,% 
+shapes.arrows,%
+shapes.geometric,%
+%chains,%
+matrix,%
+positioning,% 
+scopes,%
+decorations.pathmorphing,% 
+shadows%
+}
+\usetikzlibrary{er}
+\usetikzlibrary{trees}
+\usetikzlibrary{shapes.symbols} 
+
+\begin{document}
+
+\begin{figure}[H]
+  \centering
+  \begin{tikzpicture} [nodes={draw},node distance=2cm]
+
+	\node[circle,minimum width=3.5cm](segm1){»»— (1)};
+	\node[cloud,cloud puffs=11,cloud ignores aspect,
+	minimum width=6cm, minimum height=5cm,
+	cloud puff arc=160](ssop)
+	[right=0.5cm of segm1]{};
+\node[circle, minimum width=3.5cm,right=0.5cm of ssop](segm2){»»— (2)};
+
+\node [cylinder,thick,aspect=0.25, minimum height=6.5cm] at (5.1,0) {C};	
+\node [cylinder,thick,dashed,aspect=0.25, minimum height=6.5cm] at (5.1,.7) {C};	
+\node [cylinder,thick,dashed,aspect=0.25, minimum height=6.5cm] at (5.1,-0.7) {C};	
+\node [cylinder,thick,dashed,aspect=0.25, minimum height=6.5cm] at (5.1,-1.4) {C};	
+\node [draw=none] at (5.2,1.5){\begin{tabular}{c} set svyazi \\ obshego polz\end{tabular}}; 
+  \end{tikzpicture}
+
+\end{figure}
+
+\end{document}

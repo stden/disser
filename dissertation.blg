@@ -1,0 +1,149 @@
+This is BibTeX, Version 0.99c (Web2C 7.5.7)
+The top-level auxiliary file: dissertation.aux
+The style file: unsrt.bst
+Illegal, another \bibstyle command---line 340 of file dissertation.aux
+ : \bibstyle
+ :          {plain}
+I'm skipping whatever remains of this command
+Database file #1: dissertation.bib
+You're missing a field name---line 321 of file dissertation.bib
+ :          
+ :          %     publisher={},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+You're missing a field name---line 329 of file dissertation.bib
+ :             
+ :             %  publisher={},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+Warning--empty publisher in sovetov_tsehanovskiy_it
+Warning--empty publisher in sovetov_dubenetskiy
+Warning--empty publisher in barabash
+Warning--empty publisher in sovetov_rakov1
+Warning--empty publisher in sovetov_rakov2
+Warning--empty publisher in sovetov_tsehanovskiy_theory
+Warning--empty author and editor in vmware
+Warning--empty publisher in vmware
+Warning--empty year in vmware
+Warning--empty publisher in olifer_osnovi
+Warning--empty publisher in ibm_whitepaper
+Warning--empty publisher in sun_whitepaper
+Warning--empty publisher in gartner_whitepaper
+Warning--empty publisher in forrester_whitepaper
+Warning--empty publisher in nist_def
+Warning--empty publisher in illsley_whitepaper
+Too many commas in name 1 of "Stage, A.; Setzer, T.; Bichler, M." for entry StageSetzer
+while executing---line 944 of file unsrt.bst
+Warning--empty journal in StageSetzer
+Warning--empty publisher in grossman
+Warning--empty publisher in keahey
+Warning--empty publisher in vishwanath
+Warning--empty publisher in sriram
+Warning--empty publisher in vouk
+Warning--empty publisher in youseff
+Too many commas in name 1 of "Kirby G., Dearle A., Macdonald A., Fernandes A." for entry kirby
+while executing---line 944 of file unsrt.bst
+Warning--empty publisher in chudnov
+Warning--empty publisher in sovetov_yakovlev
+Warning--empty publisher in zorin_evolut
+Warning--empty title in itu-t
+Warning--empty publisher in itu-t
+Warning--empty publisher in rastrigin_opt
+Warning--empty publisher in lomovitskiy
+Warning--empty publisher in olifer
+Warning--empty publisher in terehov
+Warning--empty publisher in fomin
+Warning--empty publisher in sokolov1
+Warning--empty publisher in sokolov2
+Warning--empty publisher in sokolov3
+Warning--empty publisher in rastrigin_zinatne
+Warning--empty publisher in nechepurenko
+Warning--empty publisher in zikov
+Warning--empty publisher in kolchin
+Warning--empty publisher in korobkov
+Warning--empty publisher in gorinshtein
+Warning--empty publisher in rizhov
+Warning--empty publisher in butilskiy
+Warning--empty publisher in kogan
+Warning--empty publisher in maksimenkov
+Warning--empty publisher in orlova
+Warning--empty publisher in korobkov_rastrigin
+Warning--empty publisher in zhdanok_korobkov
+Warning--empty publisher in albert_barabasi
+Warning--empty publisher in newman
+Warning--empty publisher in adamic_lukose
+Warning--empty publisher in gkantsidis
+Warning--empty publisher in bollobas
+Warning--empty publisher in barabasi_albert
+Warning--empty publisher in faloustos
+Warning--empty publisher in bollobas_riordan
+Warning--empty publisher in medina_matta
+Warning--empty publisher in tangmunarunkit
+Warning--empty publisher in achlioptas
+Warning--empty publisher in stauffer
+Warning--empty publisher in viger_latapy
+Warning--empty publisher in petrov_graph
+Warning--empty publisher in petrov_norm
+Warning--empty publisher in aizerman
+Warning--empty publisher in MGG
+Warning--empty publisher in braverman
+Warning--empty publisher in cipkin
+Warning--empty publisher in shiryaev
+Warning--empty publisher in fermann
+Warning--empty publisher in kofman
+Warning--empty publisher in kovalev
+Warning--empty publisher in ferrari
+Warning--empty publisher in waterman
+Warning--empty publisher in snapelev
+Warning--empty publisher in zorin_model
+Warning--empty publisher in verzhbitskiy
+Warning--empty journal in zorin_zayavka_sravnenie
+Warning--empty year in zorin_zayavka_sravnenie
+Warning--empty publisher in zorin_sravnenie
+Warning--empty publisher in zorin_mask_obmen
+Warning--empty publisher in zorin_patent_monitoring
+Warning--empty year in zorin_patent_monitoring
+Warning--empty publisher in zorin_zayavka_server
+Warning--empty year in zorin_zayavka_server
+You've used 90 entries,
+            1791 wiz_defined-function locations,
+            777 strings with 16730 characters,
+and the built_in function-call counts, 14224 in all, are:
+= -- 1112
+> -- 434
+< -- 3
++ -- 202
+- -- 112
+* -- 573
+:= -- 2154
+add.period$ -- 270
+call.type$ -- 90
+change.case$ -- 10
+chr.to.int$ -- 0
+cite$ -- 175
+duplicate$ -- 917
+empty$ -- 1746
+format.name$ -- 112
+if$ -- 3281
+int.to.chr$ -- 0
+int.to.str$ -- 90
+missing$ -- 169
+newline$ -- 447
+num.names$ -- 89
+pop$ -- 665
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 0
+skip$ -- 215
+stack$ -- 0
+substring$ -- 134
+swap$ -- 107
+text.length$ -- 3
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 0
+warning$ -- 85
+while$ -- 103
+width$ -- 92
+write$ -- 833
+(There were 5 error messages)
