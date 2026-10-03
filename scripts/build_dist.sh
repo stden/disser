@@ -14,9 +14,9 @@ pdflatex -interaction=nonstopmode -output-directory=build autoref.tex >/dev/null
 pandoc -f latex autoref.tex -o build/autoref.docx
 
 # Готовые PDF — в корень репозитория
-cp build/dissertation-typst.pdf dissertation.pdf
+cp build/disser.pdf disser.pdf
 cp build/autoref.pdf autoref.pdf
 
 echo "Артефакты:"
-ls -la dissertation.pdf autoref.pdf build/dissertation-typst.pdf build/dissertation-typst.docx \
+ls -la disser.pdf autoref.pdf build/disser.pdf build/disser.docx \
        build/autoref.pdf build/autoref.docx

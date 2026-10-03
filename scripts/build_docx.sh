@@ -35,5 +35,5 @@ python3 tools/pandoc_preprocess.py --flatten "$TMP/entry.typ" "$TMP/flat.typ"
 mkdir -p build
 # Схемы: в DOCX — растровые копии (Word ненадёжно отображает SVG)
 sed -i "s|\.\./\.\./figures/\([a-z0-9-]*\)\.svg|$TMP/figures/\1.png|g" "$TMP/flat.typ"
-pandoc -f typst "$TMP/flat.typ" -o build/dissertation-typst.docx
-echo "OK: build/dissertation-typst.docx"
+pandoc -f typst "$TMP/flat.typ" -o build/disser.docx
+echo "OK: build/disser.docx"

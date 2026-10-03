@@ -9,18 +9,18 @@ description: Использовать при сборке Typst-версии д�
 
 ```bash
 # Основная сборка (из корня репозитория)
-./scripts/build_typst.sh            # → build/dissertation-typst.pdf
+./scripts/build_typst.sh            # → build/disser.pdf
 
 # Вручную
-typst compile typst/dissertation.typ build/dissertation-typst.pdf
+typst compile typst/disser.typ build/disser.pdf
 
 # Постранично в PNG для визуальной проверки вёрстки
-typst compile typst/dissertation.typ '/tmp/page-{n}.png' --format png --ppi 100
+typst compile typst/disser.typ '/tmp/page-{n}.png' --format png --ppi 100
 ```
 
 ## Структура
 
-- `typst/dissertation.typ` — главный файл (титул → оглавление → сокращения → введение → главы 1–4 → заключение → литература).
+- `typst/disser.typ` — главный файл (титул → оглавление → сокращения → введение → главы 1–4 → заключение → литература).
 - `typst/template.typ` — оформление по ГОСТ Р 7.0.11-2011 (`gost`): поля 3/1.5/2/2 см, Times New Roman 14 pt, интервал ~1.5, отступ 1,25 см, номер страницы сверху справа, главы с новой страницы, нумерация таблиц/рисунков по главам.
 - `typst/metadata.typ` — все метаданные (название, автор, специальность, руководитель, город/год) — менять только здесь (DRY).
 - `typst/parts/sectionN.typ` — обёртка главы N (заголовок `=` + `#include` частей по порядку).

@@ -1,5 +1,5 @@
 // Диссертация — главный файл (аналог dissertation.tex).
-// Сборка: typst compile typst/dissertation.typ build/dissertation-typst.pdf
+// Сборка: typst compile typst/disser.typ build/disser.pdf
 #import "template.typ": gost
 
 #show: gost

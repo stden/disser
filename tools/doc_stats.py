@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PARTS = ROOT / "typst" / "parts"
-PDF = ROOT / "build" / "dissertation-typst.pdf"
+PDF = ROOT / "build" / "disser.pdf"
 
 INCLUDE = re.compile(r'#include "([^"]+)"')
 

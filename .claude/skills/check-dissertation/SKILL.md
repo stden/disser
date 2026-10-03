@@ -9,7 +9,7 @@ description: Использовать при запросах «проверь �
 
 ```bash
 # 1. Сборка без ошибок и предупреждений
-typst compile typst/dissertation.typ build/dissertation-typst.pdf
+typst compile typst/disser.typ build/disser.pdf
 
 # 2. Незакрытые заготовки
 grep -rn "TODO\|FIXME\|уточнить" typst/parts/ --include="*.typ"
