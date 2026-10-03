@@ -38,9 +38,17 @@
   set enum(indent: 1.25cm, numbering: "1.")
 
   set math.equation(numbering: none)
+  // Рисунки и таблицы нумеруются по главам; в ненумерованных разделах верхнего уровня —
+  // с буквенным префиксом: «В.1» во введении, «З.1» в заключении.
   set figure(numbering: n => context {
-    let chapter = counter(heading).get().first()
-    numbering("1.1", chapter, n)
+    let h = query(heading.where(level: 1).before(here())).last()
+    if h.numbering == none {
+      let title = if h.body.has("text") { h.body.text } else { "" }
+      let prefix = if title.starts-with("ВВЕД") { "В" } else if title.starts-with("ЗАКЛ") { "З" } else { "" }
+      if prefix == "" { str(n) } else { prefix + "." + str(n) }
+    } else {
+      numbering("1.1", counter(heading).get().first(), n)
+    }
   })
   set figure.caption(separator: [. ])
   show figure.where(kind: table): set figure.caption(position: top)

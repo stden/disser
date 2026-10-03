@@ -30,10 +30,6 @@ cat > "$TMP/entry.typ" << EOF
 #include "parts/bibliography.typ"
 EOF
 
-python3 tools/pandoc_preprocess.py --flatten "$TMP/entry.typ" "$TMP/flat.typ"
-
 mkdir -p build
-# Схемы: в DOCX — растровые копии (Word ненадёжно отображает SVG)
-sed -i "s|\.\./\.\./figures/\([a-z0-9-]*\)\.svg|$TMP/figures/\1.png|g" "$TMP/flat.typ"
-pandoc -f typst "$TMP/flat.typ" -o build/disser.docx
+python3 tools/pandoc_preprocess.py --docx "$TMP/entry.typ" build/disser.docx "$TMP/figures"
 echo "OK: build/disser.docx"

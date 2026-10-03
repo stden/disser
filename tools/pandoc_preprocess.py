@@ -10,6 +10,10 @@
   python3 tools/pandoc_preprocess.py <директория>            — правка .typ на месте
   python3 tools/pandoc_preprocess.py --flatten <entry> <out> — развернуть #include
     в один файл (pandoc 3.1.x не разворачивает включения сам)
+  python3 tools/pandoc_preprocess.py --docx <entry> <out.docx> <figures_dir> — собрать DOCX
+    по фрагментам: каждый фрагмент между #include переводится в AST pandoc отдельно,
+    затем AST склеиваются (парсер Typst в pandoc 3.1 сверхлинеен на больших файлах:
+    глава целиком — более минуты, по фрагментам — доли секунды)
 
 Правит файлы на месте — применять только к временной копии.
 """
@@ -78,7 +82,44 @@ def flatten(path: Path) -> str:
     return "".join(out)
 
 
+def segments(path: Path) -> list[str]:
+    """Тексты фрагментов документа в порядке следования: #include разворачивается рекурсивно,
+    текст между включениями образует отдельный фрагмент."""
+    out, buf = [], []
+    for line in path.read_text(encoding="utf-8").splitlines(keepends=True):
+        m = re.match(r'\s*#include "([^"]+)"', line)
+        if m:
+            if "".join(buf).strip():
+                out.append("".join(buf))
+            buf = []
+            out.extend(segments(path.parent / m.group(1)))
+        else:
+            buf.append(line)
+    if "".join(buf).strip():
+        out.append("".join(buf))
+    return out
+
+
+def build_docx(entry: Path, out: Path, figures: Path) -> None:
+    """DOCX из фрагментов: схемы подставляются растровыми копиями (Word ненадёжно показывает SVG)."""
+    import json
+    import subprocess
+    blocks, meta, api = [], {}, None
+    for text in segments(entry):
+        text = re.sub(r"(\.\./){1,2}figures/([a-z0-9-]+)\.svg", lambda m: str(figures / f"{m.group(2)}.png"), text)
+        ast = json.loads(subprocess.run(["pandoc", "-f", "typst", "-t", "json"], input=text, capture_output=True,
+                                        text=True, check=True).stdout)
+        api = api or ast["pandoc-api-version"]
+        meta = meta or ast["meta"]
+        blocks.extend(ast["blocks"])
+    doc = json.dumps({"pandoc-api-version": api, "meta": meta, "blocks": blocks})
+    subprocess.run(["pandoc", "-f", "json", "-o", str(out)], input=doc, text=True, check=True)
+
+
 def main() -> None:
+    if sys.argv[1] == "--docx":
+        build_docx(Path(sys.argv[2]), Path(sys.argv[3]), Path(sys.argv[4]))
+        return
     if sys.argv[1] == "--flatten":
         entry, out = Path(sys.argv[2]), Path(sys.argv[3])
         out.write_text(flatten(entry), encoding="utf-8")
