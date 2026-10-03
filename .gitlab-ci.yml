@@ -21,11 +21,7 @@ test:
       # Компиляция основных документов (двойной проход для корректных ссылок)
       - pdflatex -interaction=nonstopmode autoref.tex || true
       - pdflatex -interaction=nonstopmode autoref.tex
-      - pdflatex -interaction=nonstopmode block_diagram.tex
-      - pdflatex -interaction=nonstopmode block_diagram2.tex
     artifacts:
       paths:
         - autoref.pdf
-        - block_diagram.pdf
-        - block_diagram2.pdf
       expire_in: 1 week

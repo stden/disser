@@ -92,7 +92,8 @@ def prepare(workdir: Path, condition: str) -> None:
         shutil.copy(HERE / "data" / "sample" / f, workdir / f)
     (workdir / "README.md").write_text(README, encoding="utf-8")
     if condition == "C_dsl":
-        shutil.copy(HERE / "adsl.py", workdir / "adsl.py")
+        for f in ("adsl.py", "adsl_check.py", "adsl_run.py"):
+            shutil.copy(HERE / f, workdir / f)
         shutil.copy(HERE / "ADSL.md", workdir / "ADSL.md")
 
 

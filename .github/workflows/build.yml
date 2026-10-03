@@ -1,0 +1,43 @@
+name: Build
+
+# Сборка Typst-версии диссертации, автореферата (LaTeX) и проверка линтером согласованности.
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Typst, fonts and LaTeX
+        run: |
+          echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | sudo debconf-set-selections
+          sudo apt-get update
+          sudo apt-get install -y ttf-mscorefonts-installer texlive-latex-extra texlive-lang-cyrillic
+          curl -fsSL https://github.com/typst/typst/releases/download/v0.14.2/typst-x86_64-unknown-linux-musl.tar.xz | tar -xJ
+          sudo install typst-x86_64-unknown-linux-musl/typst /usr/local/bin/typst
+
+      - name: Lint
+        run: |
+          python3 tools/test_check_typst.py
+          python3 tools/check_typst.py
+
+      - name: Build dissertation
+        run: ./scripts/build_typst.sh
+
+      - name: Build autoref
+        run: |
+          pdflatex -interaction=nonstopmode -output-directory=build autoref.tex
+          pdflatex -interaction=nonstopmode -output-directory=build autoref.tex
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pdfs
+          path: |
+            build/disser.pdf
+            build/autoref.pdf
+          retention-days: 14

@@ -55,7 +55,7 @@ def prepare(workdir: Path, condition: str) -> None:
     if condition == "K_B_glossary":
         shutil.copy(HERE / "GLOSSARY.md", workdir / "GLOSSARY.md")
     if condition == "K_C_dsl":
-        for f in ("adsl.py", "adsl_k.py", "ADSL_K.md"):
+        for f in ("adsl.py", "adsl_check.py", "adsl_run.py", "adsl_k.py", "ADSL_K.md"):
             shutil.copy(HERE / f, workdir / f)
 
 
