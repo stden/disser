@@ -1,17 +1,13 @@
 #!/bin/sh
-# Полная сборка артефактов: PDF и DOCX диссертации (Typst) и автореферата (LaTeX).
-#   диссертация: typst compile + pandoc (через препроцессор tools/pandoc_preprocess.py)
-#   автореферат: pdflatex ×2 + pandoc
+# Полная сборка артефактов: PDF и DOCX диссертации и автореферата (Typst).
+#   PDF: typst compile; DOCX: pandoc через препроцессор tools/pandoc_preprocess.py.
 set -e
 cd "$(dirname "$0")/.."
 mkdir -p build
 
 ./scripts/build_typst.sh
+./scripts/autoref.sh
 ./scripts/build_docx.sh
-
-pdflatex -interaction=nonstopmode -output-directory=build autoref.tex >/dev/null
-pdflatex -interaction=nonstopmode -output-directory=build autoref.tex >/dev/null
-pandoc -f latex autoref.tex -o build/autoref.docx
 
 # Готовые PDF — в корень репозитория
 cp build/disser.pdf disser.pdf

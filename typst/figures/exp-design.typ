@@ -21,7 +21,7 @@
   node((1.25, 1), width: 50mm, fill: soft, name: <c2>, small[*2A* без знания · *2B* глоссарий + Python · *2C* знание в ПОЯ ADSL-K]),
   node((1.25, 2), width: 50mm, stroke: (dash: "dashed"), name: <kn>, small[*реестр знания эксперта* → глоссарий и описание ADSL-K (одно содержание — две формы)]),
 
-  node((2.5, 0.5), width: 38mm, name: <agent>, [*Агент Claude Code* \ #small[Haiku 4.5, Sonnet 5.5; 2 повтора; ≤30 шагов; без пользовательских настроек]]),
+  node((2.5, 0.5), width: 38mm, name: <agent>, [*Агент Claude Code* \ #small[Haiku 4.5, Sonnet 5.5; 2~повтора; ≤30 шагов; без пользовательских настроек]]),
   node((2.5, 2), width: 38mm, fill: human, name: <eval>, [*Автоматическая оценка* \ #small[исполнение на скрытых данных (15 регионов, граничные случаи) и сравнение с эталоном]]),
 
   edge(<task>, <c1>, "-|>"),

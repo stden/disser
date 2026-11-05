@@ -15,7 +15,7 @@
   ("Серия 2", "глоссарий + Python", s2.by_condition.K_B_glossary),
   ("Серия 2", "знание в ПОЯ (ADSL-K)", s2.by_condition.K_C_dsl),
 )
-#let pct(v) = str(calc.round(v * 100)) + " %"
+#let pct(v) = str(calc.round(v * 100)) + "\u{a0}%"
 
 #let panel-a = canvas(length: 1cm, {
   import draw: *

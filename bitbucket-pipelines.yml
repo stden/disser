@@ -1,16 +1,12 @@
-# This is a sample build configuration for Python.
-# Check our guides at https://confluence.atlassian.com/x/x4UWN for more examples.
-# Only use spaces to indent your .yml configuration.
-# -----
-# You can specify a custom docker image from Docker Hub as your build environment.
-image: fermiumlabs/latex-docker:latest  #python:3.5.1
+# Линтер согласованности, сборка диссертации и автореферата (Typst).
+image: ubuntu:24.04
 
 pipelines:
   default:
     - step:
-        caches:
-          - pip
-        script: # Modify the commands below to build your repository.
-          #- pip install -r requirements.txt
-          #- python dynamic2/doall.py
-          - pdflatex autoref.tex
+        script:
+          - ./scripts/ci_deps.sh
+          - ./scripts/ci.sh
+        artifacts:
+          - build/disser.pdf
+          - build/autoref.pdf

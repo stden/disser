@@ -26,8 +26,8 @@
     }
   }
   // аннотации к нижней строке
-  content((0.19 * W, 0.15), text(size: 8pt, fill: bar-main)[SpecFirst: +6,9–21,3~% тестов; \ HiL-Bench: 75–89 → 4–24~%])
+  content((0.19 * W, 0.15), text(size: 8pt, fill: bar-main)[SpecFirst: +6,9–21,3~% тестов; \ HiL-Bench: 75–89~% → 4–24~%])
   content((0.465 * W, 0.15), text(size: 8pt, fill: muted)[генерация агентом])
-  content((0.78 * W, 0.15), text(size: 8pt, fill: accent)[Faros 2026: время рецензии ×5,4; \ дефекты +54~%; LinearB: ожидание ×4,6])
+  content((0.78 * W, 0.15), text(size: 8pt, fill: accent)[Faros 2026: время рецензирования ×5,4; \ дефекты +54~%; LinearB: ожидание ×4,6])
   content((W / 2, -0.55), text(size: 8.5pt, fill: muted)[доли условны; иллюстрируют направление сдвига, установленное в исследованиях, а не точные величины])
 })

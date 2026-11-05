@@ -15,7 +15,8 @@
 ## Сборка
 
 ```bash
-./scripts/build_typst.sh             # схемы + диссертация → build/disser.pdf
+./scripts/build_typst.sh             # схемы + диссертация → build/disser.pdf, объём → typst/stats.json
+./scripts/autoref.sh                 # автореферат → build/autoref.pdf
 ./scripts/build_dist.sh              # PDF и DOCX диссертации и автореферата; копии disser.pdf, autoref.pdf в корне
 python3 tools/check_typst.py         # линтер согласованности
 python3 tools/test_check_typst.py    # тесты линтера
@@ -25,7 +26,7 @@ python3 tools/test_check_typst.py    # тесты линтера
 
 ## Структура
 
-Карта каталогов — в [README.md](README.md). Главный файл диссертации — `typst/disser.typ`; автореферат — `autoref.tex` с частями в `autoref/`; эксперимент — `experiment/` (протокол в `experiment/README.md`).
+Карта каталогов — в [README.md](README.md). Главный файл диссертации — `typst/disser.typ`; автореферат — `typst/autoref.typ` с частями в `typst/autoref/` (общая характеристика работы включает те же файлы `typst/parts/intro/`, что и введение); эксперимент — `experiment/` (протокол в `experiment/README.md`).
 
 ## Документы
 

@@ -1,9 +1,34 @@
-// Оформление диссертации по ГОСТ Р 7.0.11-2011.
-// Параметры:
-// поля 3/1.5/2/2 см, Times New Roman 14 pt, полуторный интервал,
-// абзацный отступ 1,25 см, номер страницы сверху справа (кроме титульного листа),
-// главы с новой страницы, заголовки по центру,
+// Оформление диссертации и автореферата по ГОСТ Р 7.0.11-2011.
+// Общее (base): Times New Roman 14 pt, абзацный отступ 1,25 см, выравнивание по ширине,
+// подпись «Рисунок 2.3. …», подпись таблицы сверху, рисунок не отрывается от подписи.
+// Диссертация (gost): поля 3/1.5/2/2 см, полуторный интервал, номер страницы сверху справа
+// (кроме титульного листа), главы с новой страницы, заголовки по центру,
 // нумерация таблиц и рисунков по главам (Таблица 1.1, Рисунок 2.3).
+// Автореферат (gost-autoref): поля 2/1.5/2/2 см, интервал 1,25, номер страницы сверху по центру
+// начиная с третьей (обложка и её оборот не нумеруются), сквозная нумерация рисунков и таблиц.
+
+#let base(doc, leading: 1.05em) = {
+  set text(font: "Times New Roman", size: 14pt, lang: "ru", hyphenate: true)
+  set par(
+    justify: true,
+    leading: leading,
+    spacing: leading,
+    first-line-indent: (amount: 1.25cm, all: true),
+  )
+
+  set list(indent: 1.25cm, marker: [–])
+  set enum(indent: 1.25cm, numbering: "1.")
+
+  set math.equation(numbering: none)
+  set figure.caption(separator: [. ])
+  show figure.where(kind: table): set figure.caption(position: top)
+  // Рисунок/таблица не отрываются от подписи (приём из miit-style.typ ВКР)
+  show figure: set block(breakable: false)
+  // Абзацный отступ не наследуется в ячейки таблиц
+  show table.cell: set par(first-line-indent: 0pt)
+
+  doc
+}
 
 #let gost(doc) = {
   set page(
@@ -14,13 +39,6 @@
         align(right, counter(page).display("1"))
       }
     },
-  )
-  set text(font: "Times New Roman", size: 14pt, lang: "ru", hyphenate: true)
-  set par(
-    justify: true,
-    leading: 1.05em,
-    spacing: 1.05em,
-    first-line-indent: (amount: 1.25cm, all: true),
   )
 
   set heading(numbering: "1.1.")
@@ -34,10 +52,6 @@
     it
   }
 
-  set list(indent: 1.25cm, marker: [–])
-  set enum(indent: 1.25cm, numbering: "1.")
-
-  set math.equation(numbering: none)
   // Рисунки и таблицы нумеруются по главам; в ненумерованных разделах верхнего уровня —
   // с буквенным префиксом: «В.1» во введении, «З.1» в заключении.
   set figure(numbering: n => context {
@@ -50,12 +64,27 @@
       numbering("1.1", counter(heading).get().first(), n)
     }
   })
-  set figure.caption(separator: [. ])
-  show figure.where(kind: table): set figure.caption(position: top)
-  // Рисунок/таблица не отрываются от подписи (приём из miit-style.typ ВКР)
-  show figure: set block(breakable: false)
-  // Абзацный отступ не наследуется в ячейки таблиц
-  show table.cell: set par(first-line-indent: 0pt)
 
-  doc
+  base(doc)
+}
+
+#let gost-autoref(doc) = {
+  set page(
+    paper: "a4",
+    margin: (left: 2cm, right: 1.5cm, top: 2cm, bottom: 2cm),
+    header: context {
+      if counter(page).get().first() > 2 {
+        align(center, counter(page).display("1"))
+      }
+    },
+  )
+
+  set heading(numbering: none)
+  show heading: set align(center)
+  show heading: set text(size: 14pt)
+  show heading: set block(above: 1.4em, below: 1em)
+
+  set figure(numbering: "1")
+
+  base(doc, leading: 0.8em)
 }

@@ -36,7 +36,7 @@
   // легенда
   let ly = top + 0.45
   rect((0, ly - 0.12), (0.35, ly + 0.12), fill: bar-main, stroke: none)
-  content((0.45, ly), anchor: "west", text(size: 9pt)[«что» — намерение в терминах задачи])
+  content((0.45, ly), anchor: "west", text(size: 9pt)[«что» — намерение в понятиях задачи])
   rect((0, ly + 0.28), (0.35, ly + 0.52), fill: bar-alt, stroke: none)
   content((0.45, ly + 0.4), anchor: "west", text(size: 9pt)[«как» — способ вычисления])
   content((w / 2, -0.45), text(size: 8.5pt, fill: muted)[соотношение показано схематично])

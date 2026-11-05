@@ -1,8 +1,6 @@
-#!/usr/bin/env bash
-pdflatex autoref.tex
-# remove temporary generated files
-rm *.aux
-rm *.out
-rm *.log
-# open ready PDF
-open autoref.pdf
+#!/bin/sh
+# Сборка автореферата (Typst) в build/autoref.pdf.
+# Схемы и typst/stats.json (объём диссертации) обновляет ./scripts/build_typst.sh.
+cd "$(dirname "$0")/.." || exit 1
+mkdir -p build
+typst compile typst/autoref.typ build/autoref.pdf "$@"

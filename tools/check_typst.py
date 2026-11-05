@@ -8,6 +8,7 @@
   - дефис вместо тире в прозе;
   - список сокращений против фактического употребления;
   - библиография: алфавитный порядок, упоминание авторов в тексте.
+Построчные проверки применяются и к частям автореферата (typst/autoref/).
 
 Запуск:  python3 tools/check_typst.py [--strict]
 Код возврата: 0 — чисто или только предупреждения; 1 — есть ошибки
@@ -24,6 +25,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PARTS = ROOT / "typst" / "parts"
+AUTOREF = ROOT / "typst" / "autoref"
 
 # Сокращения, не требующие расшифровки в списке сокращений
 ABBREV_WHITELIST = {
@@ -44,6 +46,12 @@ def strip_comments(text: str) -> str:
 
 def typ_files() -> list[Path]:
     return sorted(PARTS.rglob("*.typ"))
+
+
+def autoref_files() -> list[Path]:
+    """Части автореферата: проверяются теми же построчными правилами, но в корпус
+    для списка сокращений и упоминаний литературы не входят (это корпус диссертации)."""
+    return sorted(AUTOREF.glob("*.typ"))
 
 
 def check_latex_remnants(path: Path, text: str) -> list[tuple[str, str]]:
@@ -178,7 +186,7 @@ def main() -> int:
     )
 
     findings: list[tuple[str, str]] = []
-    for f in files:
+    for f in files + autoref_files():
         text = f.read_text(encoding="utf-8")
         findings += check_latex_remnants(f, text)
         findings += check_todo(f, text)
@@ -202,7 +210,7 @@ def main() -> int:
         print(f"ОШИБКА  {m}")
     for m in warns:
         print(f"предупр {m}")
-    print(f"\nИтого: {len(errors)} ошибок, {len(warns)} предупреждений, файлов: {len(files)}")
+    print(f"\nИтого: {len(errors)} ошибок, {len(warns)} предупреждений, файлов: {len(files) + len(autoref_files())}")
     return 1 if errors or (args.strict and warns) else 0
 
 

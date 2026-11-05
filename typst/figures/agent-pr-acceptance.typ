@@ -11,7 +11,7 @@
   ("Claude Code", 52.5, false),
   ("Cursor", 51.4, false),
   ("Devin", 48.9, false),
-  ("агент GitHub Copilot", 38.2, false),
+  ("Агент GitHub Copilot", 38.2, false),
 )
 #let w = 9.0
 #let x(v) = v / 100 * w

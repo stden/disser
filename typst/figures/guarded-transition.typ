@@ -15,8 +15,8 @@
 
   node((0, 0), width: 34mm, fill: soft, name: <st>, [*Состояние* $frak(M)_t$ \ #text(size: 9pt)[удовлетворяет $Phi_("hard")$]]),
   node((1, 0), width: 38mm, name: <gen>, [*Генератор* \ #text(size: 9pt)[языковая модель или человек предлагает изменение]]),
-  node((2, 0), width: 40mm, fill: human, name: <chk>, [*Разрешимая проверка* \ #text(size: 9pt)[синтаксис и типы ПОЯ; $frak(M)_(t+1) tack.r.double and.big Phi_("hard")$ (утв. 1, 2)]]),
-  node((2, 1), width: 40mm, fill: soft, name: <acc>, [*Принять:* $frak(M)_(t+1)$ \ #text(size: 9pt)[инвариант сохранён (утв. 5)]]),
+  node((2, 0), width: 40mm, fill: human, name: <chk>, [*Разрешимая проверка* \ #text(size: 9pt)[синтаксис и типы ПОЯ; $frak(M)_(t+1) tack.r.double and.big Phi_("hard")$ (утв.~1, 2)]]),
+  node((2, 1), width: 40mm, fill: soft, name: <acc>, [*Принять:* $frak(M)_(t+1)$ \ #text(size: 9pt)[инвариант сохранён (утв.~5)]]),
   node((1, 1), width: 38mm, stroke: 0.7pt + accent, name: <rej>, [*Отклонить* \ #text(size: 9pt)[журнал нарушений — обратная связь генератору]]),
 
   edge(<st>, <gen>, "-|>"),

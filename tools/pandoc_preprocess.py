@@ -82,21 +82,22 @@ def flatten(path: Path) -> str:
     return "".join(out)
 
 
-def segments(path: Path) -> list[str]:
-    """Тексты фрагментов документа в порядке следования: #include разворачивается рекурсивно,
-    текст между включениями образует отдельный фрагмент."""
+def segments(path: Path) -> list[tuple[Path, str]]:
+    """Фрагменты документа в порядке следования — пары (каталог файла, текст): #include
+    разворачивается рекурсивно, текст между включениями образует отдельный фрагмент.
+    Каталог нужен, чтобы относительные пути (например, json("../stats.json")) читались, как в Typst."""
     out, buf = [], []
     for line in path.read_text(encoding="utf-8").splitlines(keepends=True):
         m = re.match(r'\s*#include "([^"]+)"', line)
         if m:
             if "".join(buf).strip():
-                out.append("".join(buf))
+                out.append((path.parent, "".join(buf)))
             buf = []
             out.extend(segments(path.parent / m.group(1)))
         else:
             buf.append(line)
     if "".join(buf).strip():
-        out.append("".join(buf))
+        out.append((path.parent, "".join(buf)))
     return out
 
 
@@ -105,10 +106,10 @@ def build_docx(entry: Path, out: Path, figures: Path) -> None:
     import json
     import subprocess
     blocks, meta, api = [], {}, None
-    for text in segments(entry):
-        text = re.sub(r"(\.\./){1,2}figures/([a-z0-9-]+)\.svg", lambda m: str(figures / f"{m.group(2)}.png"), text)
+    for directory, text in segments(entry):
+        text = re.sub(r"(\.\./){1,2}figures/([a-z0-9-]+)\.svg", lambda m: str(figures.resolve() / f"{m.group(2)}.png"), text)
         ast = json.loads(subprocess.run(["pandoc", "-f", "typst", "-t", "json"], input=text, capture_output=True,
-                                        text=True, check=True).stdout)
+                                        text=True, check=True, cwd=directory).stdout)
         api = api or ast["pandoc-api-version"]
         meta = meta or ast["meta"]
         blocks.extend(ast["blocks"])

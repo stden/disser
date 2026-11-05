@@ -93,14 +93,14 @@ def summarize(runs: list[dict], conditions=CONDITIONS, pairs=SERIES[1]["pairs"])
 def to_markdown(s: dict) -> str:
     conds = s["conditions"]
     lines = [f"# Сводка эксперимента ({s['n_runs']} прогонов)", "",
-             "| Условие | Модель | n | Решено | Доля | 95 % ДИ | ghost_ref | Лексемы (медиана) | Стоимость, $ (медиана) | Ходы (медиана) |",
+             "| Условие | Модель | n | Решено | Доля, % | 95 % ДИ | ghost_ref | Лексемы (медиана) | Стоимость, $ (медиана) | Ходы (медиана) |",
              "|---|---|---|---|---|---|---|---|---|---|"]
     for key, r in sorted(s["by_condition_model"].items()):
         cond, model = key.split("|")
-        lines.append(f"| {cond} | {model} | {r['n']} | {r['pass']} | {r['rate']:.2f} | {r['ci'][0]:.2f}–{r['ci'][1]:.2f} | "
+        lines.append(f"| {cond} | {model} | {r['n']} | {r['pass']} | {100 * r['pass'] / r['n']:.1f} | {r['ci'][0]:.2f}–{r['ci'][1]:.2f} | "
                      f"{r['ghost_ref']} | {r['review_tokens_median']:.0f} | {r['cost_median']:.3f} | {r['turns_median']:.0f} |")
     for cond, r in s["by_condition"].items():
-        lines.append(f"| **{cond}** | все | {r['n']} | {r['pass']} | {r['rate']:.2f} | {r['ci'][0]:.2f}–{r['ci'][1]:.2f} | "
+        lines.append(f"| **{cond}** | все | {r['n']} | {r['pass']} | {100 * r['pass'] / r['n']:.1f} | {r['ci'][0]:.2f}–{r['ci'][1]:.2f} | "
                      f"{r['ghost_ref']} | {r['review_tokens_median']:.0f} | {r['cost_median']:.3f} | {r['turns_median']:.0f} |")
     lines += ["", "## Парные сравнения (точный критерий Мак-Немара)", ""]
     for k, p in s["pairs"].items():

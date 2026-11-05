@@ -10,7 +10,7 @@
   (2001, [MDA (OMG)], 0, 0), (2004, [языково-ориент. \ программирование], 0, 2), (2005, [языковые \ воркбенчи], 0, 4),
   (1972, [Prolog], 1, 0), (1980, [экспертные системы \ (1980-е)], 1, 1), (2017, [трансформеры], 1, 0),
   (2021, [GitHub Copilot], 1, 1), (2022, [ChatGPT], 1, 2), (2023, [SWE-bench], 1, 3),
-  (2024, [MCP], 1, 0), (2025, [агенты, SDD, \ AI-DLC, навыки], 1, 1), (2026, [SWE-Bench Pro V2], 1, 2),
+  (2024, [MCP], 1, 0), (2025, [агенты, SDD, \ AI-DLC, навыки], 1, 1), (2026, [SWE-Bench Pro V2], 1, 3),
 )
 #let W = 15.5
 // нелинейная шкала: 1950–2015 — 50 % ширины, 2015–2028 — 50 %
@@ -33,7 +33,7 @@
   for (yr, lbl, lane, lvl) in ev {
     let base = if lane == 0 { yL } else { yA }
     let dir = if lane == 0 { 1 } else { -1 }
-    let ty = base + dir * (0.5 + lvl * 0.52)
+    let ty = base + dir * (0.5 + lvl * 0.7)
     circle((x(yr), base), radius: 0.08, fill: if lane == 0 { bar-main } else { accent }, stroke: none)
     line((x(yr), base), (x(yr), ty - dir * 0.15), stroke: 0.4pt + grid-ink)
     content((x(yr), ty), align(center, text(size: 7.3pt)[#yr \ #lbl]))

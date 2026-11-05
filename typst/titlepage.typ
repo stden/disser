@@ -1,13 +1,12 @@
-// Титульный лист (аналог titlepage.tex)
+// Титульный лист диссертации (данные — typst/metadata.typ)
 #import "metadata.typ": meta
 
 #set par(first-line-indent: 0cm, justify: false)
 #set text(hyphenate: false)
 
 #align(center)[
-  МИНИСТЕРСТВО ОБРАЗОВАНИЯ И НАУКИ РФ \
-  Санкт-Петербургский государственный электротехнический \
-  университет «ЛЭТИ» им.~В.И.~Ульянова (Ленина)
+  #upper(meta.ministry) \
+  #meta.organization
 ]
 
 #v(0.3cm)
@@ -25,11 +24,11 @@
 #v(0.5cm)
 
 #align(center)[
-  Специальность #meta.speciality-code — #meta.speciality-name
+  Специальность #meta.speciality-code. #meta.speciality-name
 
   #v(0.7cm)
   #smallcaps[ДИССЕРТАЦИЯ] \
-  на соискание учёной степени кандидата технических наук
+  на соискание учёной степени #meta.degree
 ]
 
 #v(1cm)
