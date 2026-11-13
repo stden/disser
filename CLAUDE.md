@@ -39,3 +39,8 @@ python3 tools/test_check_typst.py    # тесты линтера
 | [docs/research/dsl-achievements-2024-2025/](docs/research/dsl-achievements-2024-2025/README.md) | обзор достижений в области ПОЯ 2024–2025 |
 | [docs/research/legacy-migration-automation.md](docs/research/legacy-migration-automation.md) | методика автоматизации миграции legacy-систем |
 | [docs/journal/](docs/journal/) | журнал сессий: [2025-10](docs/journal/2025-10.md), [2026-07](docs/journal/2026-07.md), [2026-10](docs/journal/2026-10.md) |
+
+## 2026-11-13 — объединение веток
+
+Запрос: «Merge all branches into "main" and delete merged branches».
+Старая ветка `tests` содержит прежнюю LaTeX-версию. Её история сохранена при объединении; действующие исходники Typst и новые результаты эксперимента оставлены актуальными. Линтер: 0 ошибок; 18 тестов пройдены; PDF и DOCX собраны успешно. Повторно созданные артефакты сохранены отдельно от исходников.
