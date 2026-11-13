@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {"filter": {"table": "accidents", "where": [{"col": "year", "op": "==", "value": 2023}], "as": "y2023"}},
+    {"group": {"table": "y2023", "by": ["region"], "agg": {"dead": ["sum", "dead"], "injured": ["sum", "injured"]}, "as": "grouped"}},
+    {"metric": {"table": "grouped", "name": "severity", "as": "with_severity"}},
+    {"select": {"table": "with_severity", "columns": ["region", "severity"], "as": "result"}}
+  ],
+  "output": {"table": "result", "columns": ["region", "severity"]}
+}

@@ -1,0 +1,10 @@
+{"steps":[
+{"filter":{"table":"population","where":[{"col":"year","op":"==","value":2023}],"as":"p"}},
+{"group":{"table":"p","by":["region"],"agg":{"pop":["sum","population"]},"as":"pr"}},
+{"group":{"table":"pr","by":[],"agg":{"total":["sum","pop"]},"as":"tot"}},
+{"filter":{"table":"accidents","where":[{"col":"year","op":"==","value":2023}],"as":"a"}},
+{"join":{"left":"a","right":"pr","on":["region"],"how":"inner","as":"aj"}},
+{"group":{"table":"aj","by":["severity"],"agg":{"acc":["sum","accidents"]},"as":"g"}},
+{"join":{"left":"g","right":"tot","on":[],"how":"cross","as":"j"}},
+{"derive":{"table":"j","cols":{"accidents_per_10k":{"op":"round","args":[{"op":"*","args":[{"op":"/","args":[{"col":"acc"},{"col":"total"}]},10000]},3]}},"as":"d"}}
+],"output":{"table":"d","columns":["severity","accidents_per_10k"],"sort":[["severity","asc"]]}}

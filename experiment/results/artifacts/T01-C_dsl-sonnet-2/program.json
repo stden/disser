@@ -1,0 +1,4 @@
+{"steps":[
+{"filter":{"table":"accidents","where":[{"col":"year","op":"==","value":2023}],"as":"a"}},
+{"group":{"table":"a","by":["region"],"agg":{"accidents":["sum","accidents"],"dead":["sum","dead"]},"as":"g"}}],
+"output":{"table":"g","columns":["region","accidents","dead"],"sort":[["accidents","desc"],["region","asc"]]}}

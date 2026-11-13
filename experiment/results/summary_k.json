@@ -1,0 +1,258 @@
+{
+ "n_runs": 120,
+ "by_condition": {
+  "K_C_dsl": {
+   "n": 40,
+   "pass": 39,
+   "rate": 0.975,
+   "ci": [
+    0.8711834051199223,
+    0.9955732825922052
+   ],
+   "outcomes": {
+    "pass": 39,
+    "wrong_values": 1
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 385.5,
+   "review_lines_median": 11.0,
+   "cost_median": 0.0831092,
+   "cost_total": 3.4554341,
+   "turns_median": 7.0
+  },
+  "K_B_glossary": {
+   "n": 40,
+   "pass": 31,
+   "rate": 0.775,
+   "ci": [
+    0.6249660359590695,
+    0.8768404674532148
+   ],
+   "outcomes": {
+    "pass": 31,
+    "wrong_values": 2,
+    "wrong_rows": 7
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 240.0,
+   "review_lines_median": 18.0,
+   "cost_median": 0.0747304,
+   "cost_total": 3.0053041,
+   "turns_median": 6.5
+  },
+  "K_A_none": {
+   "n": 40,
+   "pass": 9,
+   "rate": 0.225,
+   "ci": [
+    0.1231595325467853,
+    0.3750339640409305
+   ],
+   "outcomes": {
+    "wrong_values": 16,
+    "wrong_rows": 15,
+    "pass": 9
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 238.5,
+   "review_lines_median": 17.0,
+   "cost_median": 0.0767709,
+   "cost_total": 3.2149342,
+   "turns_median": 6.5
+  }
+ },
+ "by_condition_model": {
+  "K_C_dsl|haiku": {
+   "n": 20,
+   "pass": 19,
+   "rate": 0.95,
+   "ci": [
+    0.7638641064874331,
+    0.9911187805671268
+   ],
+   "outcomes": {
+    "pass": 19,
+    "wrong_values": 1
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 400.5,
+   "review_lines_median": 28.5,
+   "cost_median": 0.0752205,
+   "cost_total": 1.7640687000000002,
+   "turns_median": 9.0
+  },
+  "K_B_glossary|haiku": {
+   "n": 20,
+   "pass": 18,
+   "rate": 0.9,
+   "ci": [
+    0.6989617935882066,
+    0.9721341060158468
+   ],
+   "outcomes": {
+    "pass": 18,
+    "wrong_values": 2
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 273.5,
+   "review_lines_median": 26.0,
+   "cost_median": 0.07311980000000001,
+   "cost_total": 1.4626741,
+   "turns_median": 11.0
+  },
+  "K_A_none|haiku": {
+   "n": 20,
+   "pass": 2,
+   "rate": 0.1,
+   "ci": [
+    0.027865893984153206,
+    0.30103820641179335
+   ],
+   "outcomes": {
+    "wrong_values": 11,
+    "wrong_rows": 7,
+    "pass": 2
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 276.5,
+   "review_lines_median": 26.0,
+   "cost_median": 0.07651715,
+   "cost_total": 1.6327846,
+   "turns_median": 10.5
+  },
+  "K_A_none|sonnet": {
+   "n": 20,
+   "pass": 7,
+   "rate": 0.35,
+   "ci": [
+    0.18118954786794464,
+    0.5671494897805354
+   ],
+   "outcomes": {
+    "pass": 7,
+    "wrong_values": 5,
+    "wrong_rows": 8
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 216.5,
+   "review_lines_median": 11.5,
+   "cost_median": 0.07687549999999999,
+   "cost_total": 1.5821496,
+   "turns_median": 5.0
+  },
+  "K_B_glossary|sonnet": {
+   "n": 20,
+   "pass": 13,
+   "rate": 0.65,
+   "ci": [
+    0.43285051021946463,
+    0.8188104521320554
+   ],
+   "outcomes": {
+    "pass": 13,
+    "wrong_rows": 7
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 210.5,
+   "review_lines_median": 11.5,
+   "cost_median": 0.0748875,
+   "cost_total": 1.54263,
+   "turns_median": 5.0
+  },
+  "K_C_dsl|sonnet": {
+   "n": 20,
+   "pass": 20,
+   "rate": 1.0,
+   "ci": [
+    0.8388698745050667,
+    1.0
+   ],
+   "outcomes": {
+    "pass": 20
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 362.0,
+   "review_lines_median": 7.0,
+   "cost_median": 0.08348140000000001,
+   "cost_total": 1.6913654,
+   "turns_median": 5.0
+  }
+ },
+ "pairs": {
+  "K_B_glossary vs K_A_none": {
+   "n_pairs": 40,
+   "only_first": 23,
+   "only_second": 1,
+   "p_mcnemar": 2.9802322387695312e-06
+  },
+  "K_C_dsl vs K_A_none": {
+   "n_pairs": 40,
+   "only_first": 30,
+   "only_second": 0,
+   "p_mcnemar": 1.862645149230957e-09
+  },
+  "K_C_dsl vs K_B_glossary": {
+   "n_pairs": 40,
+   "only_first": 8,
+   "only_second": 0,
+   "p_mcnemar": 0.0078125
+  }
+ },
+ "by_task": {
+  "E01": {
+   "K_A_none": "3/4",
+   "K_B_glossary": "4/4",
+   "K_C_dsl": "4/4"
+  },
+  "E02": {
+   "K_A_none": "0/4",
+   "K_B_glossary": "4/4",
+   "K_C_dsl": "4/4"
+  },
+  "E03": {
+   "K_A_none": "1/4",
+   "K_B_glossary": "2/4",
+   "K_C_dsl": "4/4"
+  },
+  "E04": {
+   "K_A_none": "0/4",
+   "K_B_glossary": "4/4",
+   "K_C_dsl": "4/4"
+  },
+  "E05": {
+   "K_A_none": "0/4",
+   "K_B_glossary": "2/4",
+   "K_C_dsl": "4/4"
+  },
+  "E06": {
+   "K_A_none": "0/4",
+   "K_B_glossary": "2/4",
+   "K_C_dsl": "3/4"
+  },
+  "E07": {
+   "K_A_none": "2/4",
+   "K_B_glossary": "4/4",
+   "K_C_dsl": "4/4"
+  },
+  "E08": {
+   "K_A_none": "3/4",
+   "K_B_glossary": "4/4",
+   "K_C_dsl": "4/4"
+  },
+  "E09": {
+   "K_A_none": "0/4",
+   "K_B_glossary": "2/4",
+   "K_C_dsl": "4/4"
+  },
+  "E10": {
+   "K_A_none": "0/4",
+   "K_B_glossary": "3/4",
+   "K_C_dsl": "4/4"
+  }
+ },
+ "conditions": [
+  "K_A_none",
+  "K_B_glossary",
+  "K_C_dsl"
+ ]
+}

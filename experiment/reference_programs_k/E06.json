@@ -1,0 +1,91 @@
+{
+ "steps": [
+  {
+   "filter": {
+    "table": "accidents",
+    "where": [
+     {
+      "col": "year",
+      "op": "in",
+      "value": [
+       2022,
+       2023
+      ]
+     }
+    ],
+    "as": "a"
+   }
+  },
+  {
+   "derive": {
+    "table": "a",
+    "cols": {
+     "fat": {
+      "op": "if",
+      "args": [
+       {
+        "op": "==",
+        "args": [
+         {
+          "col": "severity"
+         },
+         "со смертельным исходом"
+        ]
+       },
+       {
+        "col": "accidents"
+       },
+       0
+      ]
+     }
+    },
+    "as": "d"
+   }
+  },
+  {
+   "group": {
+    "table": "d",
+    "by": [
+     "region"
+    ],
+    "agg": {
+     "acc": [
+      "sum",
+      "accidents"
+     ],
+     "fat": [
+      "sum",
+      "fat"
+     ]
+    },
+    "as": "g"
+   }
+  },
+  {
+   "derive": {
+    "table": "g",
+    "cols": {
+     "fatal_share": {
+      "op": "share_pct",
+      "args": [
+       {
+        "col": "fat"
+       },
+       {
+        "col": "acc"
+       }
+      ]
+     }
+    },
+    "as": "r"
+   }
+  }
+ ],
+ "output": {
+  "table": "r",
+  "columns": [
+   "region",
+   "fatal_share"
+  ]
+ }
+}

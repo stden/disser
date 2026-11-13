@@ -1,0 +1,56 @@
+{
+  "steps": [
+    {
+      "filter": {
+        "table": "accidents",
+        "where": [{"col": "year", "op": "in", "value": [2022, 2023]}],
+        "as": "filtered"
+      }
+    },
+    {
+      "group": {
+        "table": "filtered",
+        "by": ["category"],
+        "agg": {
+          "total_accidents": ["sum", "accidents"],
+          "total_injured": ["sum", "injured"]
+        },
+        "as": "grouped"
+      }
+    },
+    {
+      "filter": {
+        "table": "grouped",
+        "where": [{"col": "total_accidents", "op": ">=", "value": 100}],
+        "as": "filtered_cats"
+      }
+    },
+    {
+      "derive": {
+        "table": "filtered_cats",
+        "cols": {
+          "injured_per_accident": {
+            "op": "round",
+            "args": [
+              {"op": "/", "args": [{"col": "total_injured"}, {"col": "total_accidents"}]},
+              2
+            ]
+          }
+        },
+        "as": "derived"
+      }
+    },
+    {
+      "select": {
+        "table": "derived",
+        "columns": ["category", "injured_per_accident"],
+        "as": "result"
+      }
+    }
+  ],
+  "output": {
+    "table": "result",
+    "columns": ["category", "injured_per_accident"],
+    "sort": [["injured_per_accident", "desc"], ["category", "asc"]]
+  }
+}

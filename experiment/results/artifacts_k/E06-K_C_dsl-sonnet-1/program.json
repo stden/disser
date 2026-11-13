@@ -1,0 +1,8 @@
+{"steps":[
+{"filter":{"table":"accidents","where":[{"col":"year","op":">=","value":2022},{"col":"year","op":"<=","value":2023}],"as":"a"}},
+{"filter":{"table":"a","where":[{"col":"severity","op":"in_set","value":"fatal"}],"as":"f"}},
+{"group":{"table":"a","by":["region"],"agg":{"total":["sum","accidents"]},"as":"gt"}},
+{"group":{"table":"f","by":["region"],"agg":{"fatal":["sum","accidents"]},"as":"gf"}},
+{"join":{"left":"gt","right":"gf","on":["region"],"how":"left","as":"j"}},
+{"derive":{"table":"j","cols":{"fatal0":{"op":"if","args":[{"op":">","args":[{"col":"fatal"},0]},{"col":"fatal"},0]},"fatal_share":{"op":"share_pct","args":[{"col":"fatal0"},{"col":"total"}]}},"as":"d"}}
+],"output":{"table":"d","columns":["region","fatal_share"],"sort":[["region","asc"]]}}

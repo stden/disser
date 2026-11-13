@@ -1,0 +1,28 @@
+name: Build
+
+# Линтер согласованности, сборка диссертации и автореферата (Typst).
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Typst and fonts
+        run: ./scripts/ci_deps.sh
+
+      - name: Lint and build
+        run: ./scripts/ci.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pdfs
+          path: |
+            build/disser.pdf
+            build/autoref.pdf
+          retention-days: 14

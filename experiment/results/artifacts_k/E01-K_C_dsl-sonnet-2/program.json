@@ -1,0 +1,6 @@
+{"steps":[
+{"filter":{"table":"accidents","where":[{"col":"year","op":"==","value":2023}],"as":"a"}},
+{"group":{"table":"a","by":["region","year"],"agg":{"dead":["sum","dead"]},"as":"g"}},
+{"join":{"left":"g","right":"population","on":["region","year"],"how":"inner","as":"j"}},
+{"metric":{"table":"j","name":"social_risk","as":"m"}}],
+"output":{"table":"m","columns":["region","social_risk"],"sort":[["social_risk","desc"],["region","asc"]],"limit":5}}

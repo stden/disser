@@ -1,0 +1,61 @@
+{
+  "steps": [
+    {
+      "filter": {
+        "table": "accidents",
+        "where": [{"col": "year", "op": "==", "value": 2023}],
+        "as": "accidents_2023"
+      }
+    },
+    {
+      "group": {
+        "table": "accidents_2023",
+        "by": ["region", "category"],
+        "agg": {"accidents_count": ["sum", "accidents"]},
+        "as": "by_category"
+      }
+    },
+    {
+      "group": {
+        "table": "accidents_2023",
+        "by": ["region"],
+        "agg": {"total_accidents": ["sum", "accidents"]},
+        "as": "by_region"
+      }
+    },
+    {
+      "join": {
+        "left": "by_category",
+        "right": "by_region",
+        "on": ["region"],
+        "how": "left",
+        "as": "joined"
+      }
+    },
+    {
+      "derive": {
+        "table": "joined",
+        "cols": {
+          "share_pct": {
+            "op": "round",
+            "args": [
+              {
+                "op": "*",
+                "args": [
+                  {"op": "/", "args": [{"col": "accidents_count"}, {"col": "total_accidents"}]},
+                  100
+                ]
+              },
+              1
+            ]
+          }
+        },
+        "as": "result"
+      }
+    }
+  ],
+  "output": {
+    "table": "result",
+    "columns": ["region", "category", "share_pct"]
+  }
+}

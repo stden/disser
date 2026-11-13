@@ -1,0 +1,11 @@
+{
+  "steps": [
+    {"filter": {"table": "accidents", "where": [{"col": "year", "op": "==", "value": 2023}], "as": "accidents_2023"}},
+    {"group": {"table": "accidents_2023", "by": ["region"], "agg": {"dead": ["sum", "dead"]}, "as": "dead_by_region"}},
+    {"filter": {"table": "population", "where": [{"col": "year", "op": "==", "value": 2023}], "as": "population_2023"}},
+    {"join": {"left": "dead_by_region", "right": "population_2023", "on": ["region"], "how": "inner", "as": "merged"}},
+    {"derive": {"table": "merged", "cols": {"dead_per_100k": {"op": "round", "args": [{"op": "*", "args": [{"op": "/", "args": [{"col": "dead"}, {"col": "population"}]}, 100000]}, 2]}}, "as": "with_rate"}},
+    {"select": {"table": "with_rate", "columns": ["region", "dead_per_100k"], "as": "final"}}
+  ],
+  "output": {"table": "final", "columns": ["region", "dead_per_100k"], "sort": [["dead_per_100k", "desc"], ["region", "asc"]], "limit": 5}
+}
