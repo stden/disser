@@ -20,6 +20,8 @@
   set enum(indent: 1.25cm, numbering: "1.")
 
   set math.equation(numbering: none)
+  // Кириллица в формулах берётся из Times New Roman, а не из запасного шрифта Typst
+  show math.equation: set text(font: ("New Computer Modern Math", "Times New Roman"))
   set figure.caption(separator: [. ])
   show figure.where(kind: table): set figure.caption(position: top)
   // Рисунок/таблица не отрываются от подписи (приём из miit-style.typ ВКР)
