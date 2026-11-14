@@ -6,7 +6,7 @@
 
 #let human = rgb("#fbeeee")
 
-#diagram(
+#let transition = diagram(
   spacing: (18mm, 14mm),
   node-stroke: 0.7pt + ink,
   node-corner-radius: 3pt,
@@ -26,5 +26,6 @@
   edge(<rej>, <gen>, "-|>", stroke: (paint: accent, dash: "dashed")),
   edge(<acc>, (2, 1.75), (0, 1.75), <st>, "-|>", stroke: (dash: "dashed"), label: text(size: 8.5pt)[следующий шаг], label-side: right),
 )
+#transition
 #v(2mm)
-#align(center, text(size: 9pt, fill: muted)[проверяющий контур находится вне досягаемости генератора: генератор не может изменить ни $Phi_("hard")$, ни саму проверку])
+#context align(center, block(width: measure(transition).width, align(center, text(size: 9pt, fill: muted)[проверяющий контур находится вне досягаемости генератора: генератор не может изменить ни $Phi_("hard")$, ни саму проверку])))

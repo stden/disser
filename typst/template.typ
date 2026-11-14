@@ -56,7 +56,9 @@
 
   // Рисунки и таблицы нумеруются по главам; в ненумерованных разделах верхнего уровня —
   // с буквенным префиксом: «В.1» во введении, «З.1» в заключении.
-  set figure(numbering: n => context {
+  // Typst передаёт контекст целевого рисунка и при ссылке на него; новый context
+  // здесь подменил бы его местом печати ссылки и номером текущей главы.
+  set figure(numbering: n => {
     let h = query(heading.where(level: 1).before(here())).last()
     if h.numbering == none {
       let title = if h.body.has("text") { h.body.text } else { "" }
