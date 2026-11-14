@@ -1,0 +1,30 @@
+{
+  "slides": 16,
+  "page_mm": [
+    297,
+    210
+  ],
+  "png_pixels": [
+    1404,
+    993
+  ],
+  "svg_assets": 16,
+  "pdf_text_within_pages": true,
+  "historical_runs": 264,
+  "strict_percent": [
+    23,
+    78,
+    98
+  ],
+  "sensitivity_percent": [
+    38,
+    95,
+    98
+  ],
+  "source_sha256": {
+    "typst/figures/exp_summary.json": "70195066707463e77c81977fe2557906feeb2364dbbe2fc14b1bc7258e8e6822",
+    "typst/figures/exp_summary_k.json": "1fe7d063f8f89501ca4230d3863a9f7d9620fe86690f715fdd5a3a8db87e0046",
+    "experiment/results/sensitivity_k.json": "4f16d1b24d6983d36623e350d7d2b2320d67f372305d2e56ed90211e5329dbd4",
+    "experiment/derived/compactness.json": "0209229dfee489daefbf4571141ed3534d956e25498b866384d1280abb78dc04"
+  }
+}

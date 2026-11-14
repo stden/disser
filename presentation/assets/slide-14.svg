@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550">
+<rect x="38" y="135" width="330" height="250" rx="18" fill="#E3F1EE" stroke="#137D82" stroke-width="2"/>
+<rect x="140" y="165" width="125" height="105" rx="10" fill="#FFFFFF" stroke="#137D82" stroke-width="2"/>
+<polyline points="157,190 220.0,190" fill="none" stroke="#137D82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="157,210 233.75,210" fill="none" stroke="#137D82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="157,230 207.5,230" fill="none" stroke="#137D82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="203" y="323" font-family="Arial" font-size="32" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="203" dy="0">Спецификации</tspan></text>
+<text x="203" y="359" font-family="Arial" font-size="24" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="203" dy="0">Единый источник</tspan></text>
+<polyline points="368,260 495,260" fill="none" stroke="#137D82" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="495.0,260.0 481.5,266.5 481.5,253.5" fill="#137D82"/>
+<rect x="495" y="198" width="205" height="125" rx="18" fill="#142D45" stroke="#142D45" stroke-width="2"/>
+<text x="597" y="250" font-family="Arial" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="597" dy="0">Регенератор</tspan></text>
+<text x="597" y="287" font-family="Arial" font-size="21" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="597" dy="0">Проверка дрейфа</tspan></text>
+<rect x="785" y="35" width="190" height="162" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="880" y="110" font-family="Arial" font-size="52" font-weight="700" fill="#137D82" text-anchor="middle"><tspan x="880" dy="0">&lt;/&gt;</tspan></text>
+<text x="880" y="164" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="880" dy="0">Код</tspan></text>
+<rect x="995" y="35" width="190" height="162" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="1090" y="110" font-family="Arial" font-size="52" font-weight="700" fill="#137D82" text-anchor="middle"><tspan x="1090" dy="0">◇</tspan></text>
+<text x="1090" y="164" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="1090" dy="0">Схемы</tspan></text>
+<rect x="785" y="240" width="190" height="162" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="880" y="315" font-family="Arial" font-size="52" font-weight="700" fill="#137D82" text-anchor="middle"><tspan x="880" dy="0">¶</tspan></text>
+<text x="880" y="369" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="880" dy="0">Текст</tspan></text>
+<rect x="995" y="240" width="190" height="162" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="1090" y="315" font-family="Arial" font-size="52" font-weight="700" fill="#137D82" text-anchor="middle"><tspan x="1090" dy="0">▤</tspan></text>
+<text x="1090" y="369" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="1090" dy="0">Слайды</tspan></text>
+<polyline points="700,260 745,260 745,115 785,115" fill="none" stroke="#137D82" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="785.0,115.0 771.5,121.5 771.5,108.5" fill="#137D82"/>
+<polyline points="745,260 745,320 785,320" fill="none" stroke="#137D82" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="785.0,320.0 771.5,326.5 771.5,313.5" fill="#137D82"/>
+<polyline points="745,115 760,115 760,10 1090,10 1090,35" fill="none" stroke="#137D82" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="1090.0,35.0 1083.5,21.5 1096.5,21.5" fill="#137D82"/>
+<polyline points="745,320 760,320 760,425 1090,425 1090,402" fill="none" stroke="#137D82" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="1090.0,402.0 1096.5,415.5 1083.5,415.5" fill="#137D82"/>
+<rect x="38" y="455" width="1147" height="75" rx="18" fill="#F9EAE5" stroke="#F9EAE5" stroke-width="2"/>
+<text x="611" y="501" font-family="Arial" font-size="27" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="611" dy="0">Один учебный проект: аналитический дашборд ДТП и документация</tspan></text>
+</svg>

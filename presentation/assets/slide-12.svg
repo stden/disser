@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550">
+<circle cx="430" cy="32" r="8" fill="#142D45" stroke="#142D45" stroke-width="3"/>
+<text x="452" y="39" font-family="Arial" font-size="23" font-weight="400" fill="#142D45" text-anchor="start"><tspan x="452" dy="0">Строгая оценка</tspan></text>
+<circle cx="755" cy="32" r="8" fill="#137D82" stroke="#137D82" stroke-width="3"/>
+<text x="777" y="39" font-family="Arial" font-size="23" font-weight="400" fill="#142D45" text-anchor="start"><tspan x="777" dy="0">Чувствительность</tspan></text>
+<polyline points="355.0,83 355.0,444" fill="none" stroke="#D4DEE3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="355.0" y="482" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="355.0" dy="0">0%</tspan></text>
+<polyline points="517.5,83 517.5,444" fill="none" stroke="#D4DEE3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="517.5" y="482" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="517.5" dy="0">25%</tspan></text>
+<polyline points="680.0,83 680.0,444" fill="none" stroke="#D4DEE3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="680.0" y="482" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="680.0" dy="0">50%</tspan></text>
+<polyline points="842.5,83 842.5,444" fill="none" stroke="#D4DEE3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="842.5" y="482" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="842.5" dy="0">75%</tspan></text>
+<polyline points="1005.0,83 1005.0,444" fill="none" stroke="#D4DEE3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="1005.0" y="482" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="1005.0" dy="0">100%</tspan></text>
+<text x="20" y="134" font-family="Arial" font-size="30" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="20" dy="0">Без знания</tspan></text>
+<text x="20" y="168" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="start"><tspan x="20" dy="0">40 решений</tspan></text>
+<rect x="355" y="106" width="149.5" height="28" rx="7" fill="#142D45" stroke="#142D45" stroke-width="2"/>
+<text x="521.5" y="128" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="521.5" dy="0">23</tspan></text>
+<rect x="355" y="148" width="247.0" height="28" rx="7" fill="#137D82" stroke="#137D82" stroke-width="2"/>
+<text x="619.0" y="170" font-family="Arial" font-size="28" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="619.0" dy="0">38</tspan></text>
+<text x="20" y="264" font-family="Arial" font-size="30" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="20" dy="0">Глоссарий</tspan></text>
+<text x="20" y="298" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="start"><tspan x="20" dy="0">40 решений</tspan></text>
+<rect x="355" y="236" width="507.0" height="28" rx="7" fill="#142D45" stroke="#142D45" stroke-width="2"/>
+<text x="879.0" y="258" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="879.0" dy="0">78</tspan></text>
+<rect x="355" y="278" width="617.5" height="28" rx="7" fill="#137D82" stroke="#137D82" stroke-width="2"/>
+<text x="989.5" y="300" font-family="Arial" font-size="28" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="989.5" dy="0">95</tspan></text>
+<text x="20" y="394" font-family="Arial" font-size="30" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="20" dy="0">ADSL-K</tspan></text>
+<text x="20" y="428" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="start"><tspan x="20" dy="0">40 решений</tspan></text>
+<rect x="355" y="366" width="637.0" height="28" rx="7" fill="#142D45" stroke="#142D45" stroke-width="2"/>
+<text x="1009.0" y="388" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="1009.0" dy="0">98</tspan></text>
+<rect x="355" y="408" width="637.0" height="28" rx="7" fill="#137D82" stroke="#137D82" stroke-width="2"/>
+<text x="1009.0" y="430" font-family="Arial" font-size="28" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="1009.0" dy="0">98</tspan></text>
+<text x="600" y="535" font-family="Arial" font-size="25" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="600" dy="0">В ADSL-K два краевых соглашения были закреплены полнее</tspan></text>
+</svg>

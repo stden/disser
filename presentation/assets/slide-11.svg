@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550">
+<rect x="15" y="17" width="560" height="362" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="45" y="65" font-family="Arial" font-size="26" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="45" dy="0">Серия 1 · полная постановка</tspan></text>
+<text x="295" y="204" font-family="Arial" font-size="123" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="295" dy="0">144</tspan></text>
+<text x="295" y="266" font-family="Arial" font-size="22" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="295" dy="0">12 задач × 3 условия × 2 модели × 2 повтора</tspan></text>
+<text x="295" y="324" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="295" dy="0">Python  ·  Markdown + Python  ·  ADSL</tspan></text>
+<rect x="625" y="17" width="560" height="362" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="655" y="65" font-family="Arial" font-size="26" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="655" dy="0">Серия 2 · краткая постановка</tspan></text>
+<text x="905" y="204" font-family="Arial" font-size="123" font-weight="700" fill="#137D82" text-anchor="middle"><tspan x="905" dy="0">120</tspan></text>
+<text x="905" y="266" font-family="Arial" font-size="22" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="905" dy="0">10 задач × 3 условия × 2 модели × 2 повтора</tspan></text>
+<text x="905" y="324" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="905" dy="0">Без знания  ·  глоссарий  ·  ADSL-K</tspan></text>
+<rect x="15" y="414" width="1170" height="115" rx="18" fill="#F9EAE5" stroke="#F9EAE5" stroke-width="2"/>
+<text x="55" y="487" font-family="Arial" font-size="67" font-weight="700" fill="#D75C4A" text-anchor="start"><tspan x="55" dy="0">264</tspan></text>
+<text x="245" y="461" font-family="Arial" font-size="32" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="245" dy="0">Исторических прогона</tspan></text>
+<text x="245" y="502" font-family="Arial" font-size="25" font-weight="400" fill="#526678" text-anchor="start"><tspan x="245" dy="0">2 модели · до 30 шагов · итоговая проверка на скрытых данных</tspan></text>
+</svg>

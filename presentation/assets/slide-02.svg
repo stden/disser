@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550">
+<rect x="15" y="70" width="450" height="270" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<rect x="15" y="70" width="7" height="270" rx="3" fill="#137D82" stroke="#137D82" stroke-width="2"/>
+<text x="42" y="113" font-family="Arial" font-size="30" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="42" dy="0">Предметное правило</tspan></text>
+<text x="42" y="153" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="start"><tspan x="42" dy="0">«За покупку свыше порога</tspan><tspan x="42" dy="28.75">начисляется повышенный</tspan><tspan x="42" dy="28.75">бонус»</tspan></text>
+<rect x="735" y="70" width="450" height="270" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<rect x="735" y="70" width="7" height="270" rx="3" fill="#142D45" stroke="#142D45" stroke-width="2"/>
+<text x="762" y="113" font-family="Arial" font-size="30" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="762" dy="0">Реализация</tspan></text>
+<text x="762" y="153" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="start"><tspan x="762" dy="0">if amount &gt;= threshold:</tspan><tspan x="762" dy="28.75">    rate = high_rate</tspan></text>
+<text x="600" y="224" font-family="Arial" font-size="120" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="600" dy="0">?</tspan></text>
+<polyline points="492,115 545,365 655,115 708,365" fill="none" stroke="#D75C4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<rect x="15" y="420" width="350" height="80" rx="18" fill="#F9EAE5" stroke="#F9EAE5" stroke-width="2"/>
+<text x="190" y="469" font-family="Arial" font-size="26" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="190" dy="0">Термины</tspan></text>
+<rect x="425" y="420" width="350" height="80" rx="18" fill="#F9EAE5" stroke="#F9EAE5" stroke-width="2"/>
+<text x="600" y="469" font-family="Arial" font-size="26" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="600" dy="0">Граничные случаи</tspan></text>
+<rect x="835" y="420" width="350" height="80" rx="18" fill="#F9EAE5" stroke="#F9EAE5" stroke-width="2"/>
+<text x="1010" y="469" font-family="Arial" font-size="26" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="1010" dy="0">Скрытые соглашения</tspan></text>
+</svg>

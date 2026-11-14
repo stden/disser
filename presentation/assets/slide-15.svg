@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550">
+<rect x="15" y="28" width="360" height="365" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="195" y="79" font-family="Arial" font-size="27" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="195" dy="0">Формальная модель</tspan></text>
+<text x="195" y="210" font-family="Arial" font-size="105" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="195" dy="0">5 + 3</tspan></text>
+<text x="195" y="263" font-family="Arial" font-size="24" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="195" dy="0">утверждения и леммы</tspan></text>
+<text x="195" y="326" font-family="Arial" font-size="22" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="195" dy="0">Проверка · журнал · трассировка</tspan><tspan x="195" dy="27.5">Влияние · инварианты</tspan></text>
+<rect x="420" y="28" width="360" height="365" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="600" y="79" font-family="Arial" font-size="27" font-weight="700" fill="#137D82" text-anchor="middle"><tspan x="600" dy="0">Эксперимент</tspan></text>
+<text x="600" y="210" font-family="Arial" font-size="105" font-weight="700" fill="#137D82" text-anchor="middle"><tspan x="600" dy="0">264</tspan></text>
+<text x="600" y="263" font-family="Arial" font-size="24" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="600" dy="0">исторических прогона</tspan></text>
+<text x="600" y="326" font-family="Arial" font-size="22" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="600" dy="0">Правильность решений агента</tspan><tspan x="600" dy="27.5">Полнота предметного знания</tspan></text>
+<rect x="825" y="28" width="360" height="365" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="1005" y="79" font-family="Arial" font-size="27" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="1005" dy="0">Пилот</tspan></text>
+<text x="1005" y="210" font-family="Arial" font-size="105" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="1005" dy="0">1</tspan></text>
+<text x="1005" y="263" font-family="Arial" font-size="24" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="1005" dy="0">учебный проект</tspan></text>
+<text x="1005" y="326" font-family="Arial" font-size="22" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="1005" dy="0">Реализуемость системы</tspan><tspan x="1005" dy="27.5">согласованных артефактов</tspan></text>
+<rect x="15" y="433" width="1170" height="95" rx="18" fill="#EEF3F4" stroke="#EEF3F4" stroke-width="2"/>
+<text x="600" y="470" font-family="Arial" font-size="27" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="600" dy="0">Границы: конечная формализация · заданные предпосылки</tspan></text>
+<text x="600" y="508" font-family="Arial" font-size="24" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="600" dy="0">Трудозатраты людей и промышленная эффективность не измерены</tspan></text>
+</svg>

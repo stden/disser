@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550">
+<rect x="12" y="40" width="515" height="330" rx="18" fill="#EEF3F4" stroke="#D4DEE3" stroke-width="2"/>
+<text x="43" y="85" font-family="Arial" font-size="23" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="43" dy="0">ОБЛАСТЬ ЗАПИСИ ГЕНЕРАТОРА</tspan></text>
+<rect x="45" y="132" width="450" height="180" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<rect x="45" y="132" width="7" height="180" rx="3" fill="#142D45" stroke="#142D45" stroke-width="2"/>
+<text x="72" y="175" font-family="Arial" font-size="30" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="72" dy="0">Генератор → кандидат</tspan></text>
+<text x="72" y="215" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="start"><tspan x="72" dy="0">Код и разрешённые артефакты</tspan><tspan x="72" dy="28.75">Исправление по протоколу</tspan></text>
+<rect x="685" y="40" width="503" height="330" rx="18" fill="#E3F1EE" stroke="#137D82" stroke-width="2"/>
+<text x="720" y="85" font-family="Arial" font-size="23" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="720" dy="0">ЗАЩИЩЁННЫЙ КОНТУР</tspan></text>
+<rect x="725" y="140" width="423" height="54" rx="18" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2"/>
+<text x="936" y="175" font-family="Arial" font-size="26" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="936" dy="0">Принятая спецификация</tspan></text>
+<rect x="725" y="211" width="423" height="54" rx="18" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2"/>
+<text x="936" y="246" font-family="Arial" font-size="26" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="936" dy="0">Инварианты и оракул</tspan></text>
+<rect x="725" y="282" width="423" height="54" rx="18" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2"/>
+<text x="936" y="317" font-family="Arial" font-size="26" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="936" dy="0">Условия приёмки</tspan></text>
+<polyline points="527,240 685,240" fill="none" stroke="#137D82" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="685.0,240.0 671.5,246.5 671.5,233.5" fill="#137D82"/>
+<text x="608" y="211" font-family="Arial" font-size="22" font-weight="400" fill="#137D82" text-anchor="middle"><tspan x="608" dy="0">Проверка</tspan></text>
+<polyline points="550,120 660,120" fill="none" stroke="#D75C4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<polyline points="590,103 620,137" fill="none" stroke="#D75C4A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="620,103 590,137" fill="none" stroke="#D75C4A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="12" y="419" width="370" height="105" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="197" y="461" font-family="Arial" font-size="26" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="197" dy="0">Независимый</tspan><tspan x="197" dy="32.5">оракул</tspan></text>
+<rect x="415" y="419" width="370" height="105" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="600" y="461" font-family="Arial" font-size="26" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="600" dy="0">Мутационная</tspan><tspan x="600" dy="32.5">проверка</tspan></text>
+<rect x="818" y="419" width="370" height="105" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="1003" y="461" font-family="Arial" font-size="26" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="1003" dy="0">Регенерация</tspan><tspan x="1003" dy="32.5">после слияния</tspan></text>
+</svg>

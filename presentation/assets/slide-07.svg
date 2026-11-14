@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550">
+<polyline points="325,128 470,90" fill="none" stroke="#137D82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="470.0,90.0 458.6,99.7 455.3,87.1" fill="#137D82"/>
+<polyline points="715,90 860,128" fill="none" stroke="#137D82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="860.0,128.0 845.3,130.9 848.6,118.3" fill="#137D82"/>
+<polyline points="990,228 845,360" fill="none" stroke="#137D82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="845.0,360.0 850.6,346.1 859.4,355.7" fill="#137D82"/>
+<polyline points="675,440 520,440" fill="none" stroke="#137D82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="520.0,440.0 533.5,433.5 533.5,446.5" fill="#137D82"/>
+<polyline points="340,360 205,228" fill="none" stroke="#137D82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="205.0,228.0 219.2,232.8 210.1,242.1" fill="#137D82"/>
+<rect x="80" y="58" width="245" height="160" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="102" y="100" font-family="Arial" font-size="29" font-weight="700" fill="#D75C4A" text-anchor="start"><tspan x="102" dy="0">01</tspan></text>
+<text x="102" y="147" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="102" dy="0">Понятия</tspan></text>
+<rect x="470" y="12" width="245" height="160" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="492" y="54" font-family="Arial" font-size="29" font-weight="700" fill="#D75C4A" text-anchor="start"><tspan x="492" dy="0">02</tspan></text>
+<text x="492" y="101" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="492" dy="0">Сценарии</tspan></text>
+<rect x="860" y="58" width="245" height="160" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="882" y="100" font-family="Arial" font-size="29" font-weight="700" fill="#D75C4A" text-anchor="start"><tspan x="882" dy="0">03</tspan></text>
+<text x="882" y="147" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="882" dy="0">Абстрактный</tspan><tspan x="882" dy="35.0">синтаксис</tspan></text>
+<rect x="675" y="360" width="245" height="160" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="697" y="402" font-family="Arial" font-size="29" font-weight="700" fill="#D75C4A" text-anchor="start"><tspan x="697" dy="0">04</tspan></text>
+<text x="697" y="449" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="697" dy="0">Конкретный</tspan><tspan x="697" dy="35.0">синтаксис</tspan></text>
+<rect x="275" y="360" width="245" height="160" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="297" y="402" font-family="Arial" font-size="29" font-weight="700" fill="#D75C4A" text-anchor="start"><tspan x="297" dy="0">05</tspan></text>
+<text x="297" y="449" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="297" dy="0">Проверки</tspan></text>
+<circle cx="596" cy="262" r="87" fill="#E3F1EE" stroke="#E3F1EE" stroke-width="3"/>
+<text x="596" y="245" font-family="Arial" font-size="26" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="596" dy="0">Эксперт +</tspan></text>
+<text x="596" y="281" font-family="Arial" font-size="26" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="596" dy="0">программист</tspan></text>
+<text x="596" y="318" font-family="Arial" font-size="20" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="596" dy="0">ИИ готовит варианты</tspan></text>
+</svg>
