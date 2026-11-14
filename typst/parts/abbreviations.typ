@@ -20,6 +20,8 @@
 
 ПОЯ — предметно-ориентированный язык
 
+РБНФ — расширенная форма Бэкуса — Наура
+
 СУБД — система управления базами данных
 
 A2A — Agent2Agent Protocol (протокол взаимодействия агентов)
@@ -40,8 +42,6 @@ AWS — Amazon Web Services (облачная платформа компани�
 
 BDD — Behavior-Driven Development (разработка через поведение)
 
-CI/CD — Continuous Integration / Continuous Delivery (непрерывная интеграция и непрерывная поставка)
-
 CLI — Command-Line Interface (интерфейс командной строки)
 
 DDD — Domain-Driven Design (предметно-ориентированное проектирование)
@@ -53,8 +53,6 @@ DRY — Don't Repeat Yourself (принцип единственного пре�
 DSL — Domain-Specific Language (предметно-ориентированный язык)
 
 EARS — Easy Approach to Requirements Syntax (шаблонная нотация записи требований)
-
-IDE — Integrated Development Environment (интегрированная среда разработки)
 
 JSON — JavaScript Object Notation (текстовый формат обмена данными)
 
@@ -79,8 +77,6 @@ RAG — Retrieval-Augmented Generation (генерация, дополненна
 REPL — Read-Eval-Print Loop (цикл «чтение — вычисление — вывод»)
 
 SDD — Spec-Driven Development (спецификационно-управляемая разработка)
-
-SOLID — акроним пяти принципов объектно-ориентированного проектирования (единственная ответственность, открытость/закрытость, подстановка Лисков, разделение интерфейсов, инверсия зависимостей)
 
 SQL — Structured Query Language (язык структурированных запросов)
 
