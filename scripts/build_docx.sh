@@ -28,6 +28,7 @@ cat > "$TMP/disser.typ" << EOF2
 #include "parts/conclusion.typ"
 #include "parts/abbreviations.typ"
 #include "parts/bibliography.typ"
+#include "parts/appendix-a.typ"
 EOF2
 
 cat > "$TMP/autoref.typ" << EOF2

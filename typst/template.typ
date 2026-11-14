@@ -60,7 +60,7 @@
     let h = query(heading.where(level: 1).before(here())).last()
     if h.numbering == none {
       let title = if h.body.has("text") { h.body.text } else { "" }
-      let prefix = if title.starts-with("ВВЕД") { "В" } else if title.starts-with("ЗАКЛ") { "З" } else { "" }
+      let prefix = if title.starts-with("ВВЕД") { "В" } else if title.starts-with("ЗАКЛ") { "З" } else if title.starts-with("ПРИЛОЖЕНИЕ А") { "А" } else { "" }
       if prefix == "" { str(n) } else { prefix + "." + str(n) }
     } else {
       numbering("1.1", counter(heading).get().first(), n)
