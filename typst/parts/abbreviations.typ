@@ -22,11 +22,13 @@
 
 СУБД — система управления базами данных
 
-ТЗ — техническое задание
-
 A2A — Agent2Agent Protocol (протокол взаимодействия агентов)
 
 ADR — Architecture Decision Record (запись архитектурного решения)
+
+ADSL — экспериментальный предметно-ориентированный язык аналитических конвейеров
+
+ADSL-K — версия ADSL со встроенным предметным знанием
 
 AI-DLC — AI-Driven Development Life Cycle (жизненный цикл разработки, управляемый искусственным интеллектом)
 
@@ -60,8 +62,6 @@ KISS — Keep It Simple, Stupid (принцип предпочтения про�
 
 LLM — Large Language Model (большая языковая модель)
 
-MBSE — Model-Based Systems Engineering (системная инженерия на основе моделей)
-
 MCP — Model Context Protocol (протокол контекста модели)
 
 MDA — Model-Driven Architecture (модельно-ориентированная архитектура)
@@ -72,17 +72,11 @@ METR — Model Evaluation and Threat Research (организация по оц�
 
 MPS — Meta Programming System (языковой воркбенч компании JetBrains)
 
-NER — Named Entity Recognition (распознавание именованных сущностей)
-
-NLP — Natural Language Processing (обработка естественного языка)
-
 OCL — Object Constraint Language (язык объектных ограничений)
 
 RAG — Retrieval-Augmented Generation (генерация, дополненная поиском)
 
 REPL — Read-Eval-Print Loop (цикл «чтение — вычисление — вывод»)
-
-RLHF — Reinforcement Learning from Human Feedback (обучение с подкреплением на основе обратной связи от человека)
 
 SDD — Spec-Driven Development (спецификационно-управляемая разработка)
 

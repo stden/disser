@@ -26,8 +26,8 @@
   show figure.where(kind: table): set figure.caption(position: top)
   // Рисунок/таблица не отрываются от подписи (приём из miit-style.typ ВКР)
   show figure: set block(breakable: false)
-  // Абзацный отступ не наследуется в ячейки таблиц
-  show table.cell: set par(first-line-indent: 0pt)
+  // В ячейках нет абзацного отступа и растянутых межсловных пробелов
+  show table.cell: set par(justify: false, first-line-indent: 0pt)
 
   doc
 }
