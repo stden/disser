@@ -1,12 +1,17 @@
 #heading(level: 1, numbering: none)[СПИСОК ЛИТЕРАТУРЫ]
 #set par(first-line-indent: 0cm, hanging-indent: 0cm)
 
++ Адлай С.~Ф., Поздняков С.~Н. Цифровые представления математических объектов в контексте различных форм представления математического знания \// Компьютерные инструменты в образовании. — 2020. — №~1. — С.~58–86. — DOI: 10.32603/2071-2340-2020-1-58-86.
 + Бек К. Экстремальное программирование: разработка через тестирование. — СПб.: Питер, 2003.
 + Брукс Ф. Мифический человеко-месяц, или Как создаются программные системы. — СПб.: Символ-Плюс, 2000.
 + Гамма Э., Хелм Р., Джонсон Р., Влиссидес Дж. Приёмы объектно-ориентированного проектирования. Паттерны проектирования. — СПб.: Питер, 2001.
 + Дмитриев С. Языково-ориентированное программирование: следующая парадигма \// RSDN Magazine. — 2005. — №~5.
 + Мартин Р. Чистый код: создание, анализ и рефакторинг. — СПб.: Питер, 2010.
 + Мейер Б. Объектно-ориентированное конструирование программных систем. — М.: Русская редакция, 2005.
++ Перчёнок О.~В., Поздняков С.~Н., Посов И.~А. Автоматизация проверки решения геометрических задач по описанию их условий на предметно-ориентированном языке \// Компьютерные инструменты в образовании. — 2012. — №~1. — С.~31–38.
++ Смирнов А.~В., Левашова Т.~В. Онтология паттернов человеко-машинного сотрудничества для поддержки принятия решений \// Онтология проектирования. — 2024. — Т.~14, №~3. — С.~421–439. — DOI: 10.18287/2223-9537-2024-14-3-421-439.
++ Смирнов А.~В., Пашкин М.~П., Левашова Т.~В., Шилов Н.~Г. Основные принципы организации систем быстрой интеграции знаний \// Труды СПИИРАН. — 2002. — Вып.~1. — Т.~2. — С.~38–50. — DOI: 10.15622/sp.1.2.
++ Терехов А.~Н., Брыксин Т.~А., Литвинов Ю.~В. QReal: платформа визуального предметно-ориентированного моделирования \// Программная инженерия. — 2013. — №~6. — С.~11–19.
 + Трахтенброт Б. А. Невозможность алгорифма для проблемы разрешимости на конечных классах \// Доклады Академии наук СССР. — 1950. — Т.~70, №~4. — С.~569–572.
 + Фаулер М. Предметно-ориентированные языки программирования. — М.: Вильямс, 2011.
 + Фаулер М. Рефакторинг: улучшение существующего кода. — СПб.: Символ-Плюс, 2003.
@@ -149,7 +154,7 @@
 + Lavon B., Katz S., Wolf L. Execution Guided Line-by-Line Code Generation. — 2025. — arXiv:2506.10948.
 + Le T., Thai M. V. T., Nguyen Manh D. et al. SWE-EVO: Benchmarking Coding Agents in Long-Horizon Software Evolution Scenarios. — 2025. — arXiv:2512.18470.
 + Li H., Zhang H., Hassan A. E. The Rise of AI Teammates in Software Engineering (SE) 3.0: How Autonomous Coding Agents Are Reshaping Software Engineering. — 2025. — arXiv:2507.15003.
-+ Li L., Dong Y., Wang G. et al. XGrammar-2: Dynamic and Efficient Structured Generation Engine for Agentic LLMs \// ACM CAIS '26. — 2026. — arXiv:2601.04426.
++ Li L., Dong Y., Wang G. et al. XGrammar-2: Dynamic and Efficient Structured Generation Engine for Agentic LLMs \// ACM CAIS ’26. — 2026. — arXiv:2601.04426.
 + Libkin L. Elements of Finite Model Theory. — Berlin: Springer, 2004.
 + Lightcast. Beyond the Buzz: AI Skills Command 28% Salary Premium [Электронный ресурс]. — 2025. — URL: https://lightcast.io/resources/blog/beyond-the-buzz-press-release-2025-07-23 (дата обращения: 03.10.2026).
 + LinkedIn Skills on the Rise 2026 [Электронный ресурс] \// LinkedIn News. — 2026. — URL: https://news.linkedin.com/2026/Skills-on-the-rise-2026 (дата обращения: 03.10.2026).
@@ -191,7 +196,7 @@
 + Park K., Zhou T., D’Antoni L. Flexible and Efficient Grammar-Constrained Decoding. — 2025. — arXiv:2502.05111.
 + Parnas D. L. On the Criteria To Be Used in Decomposing Systems into Modules \// Communications of the ACM. — 1972. — Vol.~15, №~12.
 + Parr T. The Definitive ANTLR 4 Reference. — Dallas: Pragmatic Bookshelf, 2013.
-+ Peleg Pelc N., Kaminka G. A., Goldberg Y. A Language for Describing Agentic LLM Contexts \// ACM CAIS '26. — 2026. — arXiv:2605.01920.
++ Peleg Pelc N., Kaminka G. A., Goldberg Y. A Language for Describing Agentic LLM Contexts \// ACM CAIS ’26. — 2026. — arXiv:2605.01920.
 + Peng S., Kalliamvakou E., Cihon P., Demirer M. The Impact of AI on Developer Productivity: Evidence from GitHub Copilot. — 2023. — arXiv:2302.06590.
 + Pinna G., Gong J., Williams D., Sarro F. Comparing AI Coding Agents: A Task-Stratified Analysis of Pull Request Acceptance. — 2026. — arXiv:2602.08915.
 + PwC 2026 Global AI Jobs Barometer [Электронный ресурс] \// PwC. — 2026. — URL: https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html (дата обращения: 03.10.2026).
@@ -216,6 +221,7 @@
 + Talukder A., Mridul M. A., Seneviratne O. Towards Automated Ontology Generation from Unstructured Text: A Multi-Agent LLM Approach. — 2026. — arXiv:2604.23090.
 + Tantithamthavorn K. et al. RovoDev Code Reviewer: A Large-Scale Online Evaluation of LLM-based Code Review Automation at Atlassian. — 2026. — arXiv:2601.01129.
 + Tarski A. A lattice-theoretical fixpoint theorem and its applications \// Pacific Journal of Mathematics. — 1955. — Vol.~5, №~2. — P.~285–309.
++ Tatarnikov A.~D. Language for Describing Templates for Test Program Generation for Microprocessors \// Proceedings of the Institute for System Programming of the RAS. — 2016. — Vol.~28, no.~4. — P.~77–98. — DOI: 10.15514/ISPRAS-2016-28(4)-5.
 + Tawosi V., Ramani K., Alamir S., Liu X. ALMAS: an Autonomous LLM-based Multi-Agent Software Engineering Framework. — 2025. — arXiv:2510.03463.
 + Technology Radar, Vol.~33 [Электронный ресурс] \// Thoughtworks. — 2025. — URL: https://www.thoughtworks.com/radar (дата обращения: 03.10.2026).
 + Technology Radar, Vol.~34 [Электронный ресурс] \// Thoughtworks. — 2026. — URL: https://www.thoughtworks.com/radar (дата обращения: 03.10.2026).
