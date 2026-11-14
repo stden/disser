@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="606" viewBox="-28 -28 1256 606">
+<text x="600" y="36" font-family="Arial" font-size="32" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="600" dy="0">От неявного соглашения — к прослеживаемому решению</tspan></text>
+<rect x="15" y="85" width="360" height="142" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<rect x="15" y="85" width="7" height="142" rx="3" fill="#137D82" stroke="#137D82" stroke-width="2"/>
+<text x="42" y="128" font-family="Arial" font-size="30" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="42" dy="0">Модель</tspan></text>
+<text x="42" y="168" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="start"><tspan x="42" dy="0">Понятия · сценарии · навыки</tspan><tspan x="42" dy="28.75">Артефакты и трассировка</tspan></text>
+<rect x="420" y="85" width="360" height="142" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<rect x="420" y="85" width="7" height="142" rx="3" fill="#142D45" stroke="#142D45" stroke-width="2"/>
+<text x="447" y="128" font-family="Arial" font-size="30" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="447" dy="0">Методы</tspan></text>
+<text x="447" y="168" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="start"><tspan x="447" dy="0">Совместное проектирование</tspan><tspan x="447" dy="28.75">Синтез и верификация</tspan></text>
+<rect x="825" y="85" width="360" height="142" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<rect x="825" y="85" width="7" height="142" rx="3" fill="#D75C4A" stroke="#D75C4A" stroke-width="2"/>
+<text x="852" y="128" font-family="Arial" font-size="30" font-weight="700" fill="#D75C4A" text-anchor="start"><tspan x="852" dy="0">Реализация</tspan></text>
+<text x="852" y="168" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="start"><tspan x="852" dy="0">Ядро платформы</tspan><tspan x="852" dy="28.75">Эксперимент и пилот</tspan></text>
+<text x="25" y="282" font-family="Arial" font-size="29" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="25" dy="0">Подготовка программиста: сдвиг компетенций</tspan></text>
+<text x="25" y="325" font-family="Arial" font-size="27" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="25" dy="0">01</tspan></text>
+<text x="94" y="325" font-family="Arial" font-size="21" font-weight="400" fill="#142D45" text-anchor="start"><tspan x="94" dy="0">Формализовать понятия, предусловия, постусловия и инварианты</tspan></text>
+<text x="25" y="372" font-family="Arial" font-size="27" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="25" dy="0">02</tspan></text>
+<text x="94" y="372" font-family="Arial" font-size="21" font-weight="400" fill="#142D45" text-anchor="start"><tspan x="94" dy="0">Выявлять граничную неоднозначность и задавать адресный вопрос эксперту</tspan></text>
+<text x="25" y="419" font-family="Arial" font-size="27" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="25" dy="0">03</tspan></text>
+<text x="94" y="419" font-family="Arial" font-size="21" font-weight="400" fill="#142D45" text-anchor="start"><tspan x="94" dy="0">Строить независимый оракул, проверять тесты мутациями и искать уязвимости</tspan></text>
+<text x="25" y="466" font-family="Arial" font-size="27" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="25" dy="0">04</tspan></text>
+<text x="94" y="466" font-family="Arial" font-size="21" font-weight="400" fill="#142D45" text-anchor="start"><tspan x="94" dy="0">Читать чужой код, объяснять дефект и проверять минимальную гипотезу</tspan></text>
+<text x="25" y="513" font-family="Arial" font-size="27" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="25" dy="0">05</tspan></text>
+<text x="94" y="513" font-family="Arial" font-size="21" font-weight="400" fill="#142D45" text-anchor="start"><tspan x="94" dy="0">Декомпозировать систему, задавать контракты слоёв и управлять контекстом агента</tspan></text>
+</svg>

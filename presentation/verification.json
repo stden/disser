@@ -1,5 +1,5 @@
 {
-  "slides": 16,
+  "slides": 20,
   "page_mm": [
     297,
     210
@@ -8,8 +8,15 @@
     1404,
     993
   ],
-  "svg_assets": 16,
+  "svg_assets": 20,
+  "native_typst_slides": [
+    3,
+    4,
+    8
+  ],
   "pdf_text_within_pages": true,
+  "svg_padding": 28,
+  "pixel_method": "ImageMagick grayscale < 97%; PNG margins >= 20px; embedded SVG margins >= 12px",
   "historical_runs": 264,
   "strict_percent": [
     23,
@@ -21,10 +28,541 @@
     95,
     98
   ],
+  "pixel_checks": {
+    "slides/slide-01.png": {
+      "bounds": [
+        71,
+        48,
+        1261,
+        918
+      ],
+      "margins": [
+        71,
+        48,
+        72,
+        27
+      ]
+    },
+    "slides/slide-02.png": {
+      "bounds": [
+        71,
+        48,
+        1261,
+        918
+      ],
+      "margins": [
+        71,
+        48,
+        72,
+        27
+      ]
+    },
+    "slides/slide-03.png": {
+      "bounds": [
+        71,
+        48,
+        1261,
+        918
+      ],
+      "margins": [
+        71,
+        48,
+        72,
+        27
+      ]
+    },
+    "slides/slide-04.png": {
+      "bounds": [
+        71,
+        48,
+        1261,
+        918
+      ],
+      "margins": [
+        71,
+        48,
+        72,
+        27
+      ]
+    },
+    "slides/slide-05.png": {
+      "bounds": [
+        71,
+        48,
+        1261,
+        918
+      ],
+      "margins": [
+        71,
+        48,
+        72,
+        27
+      ]
+    },
+    "slides/slide-06.png": {
+      "bounds": [
+        70,
+        48,
+        1262,
+        918
+      ],
+      "margins": [
+        70,
+        48,
+        72,
+        27
+      ]
+    },
+    "slides/slide-07.png": {
+      "bounds": [
+        71,
+        48,
+        1261,
+        918
+      ],
+      "margins": [
+        71,
+        48,
+        72,
+        27
+      ]
+    },
+    "slides/slide-08.png": {
+      "bounds": [
+        70,
+        48,
+        1263,
+        918
+      ],
+      "margins": [
+        70,
+        48,
+        71,
+        27
+      ]
+    },
+    "slides/slide-09.png": {
+      "bounds": [
+        71,
+        46,
+        1261,
+        920
+      ],
+      "margins": [
+        71,
+        46,
+        72,
+        27
+      ]
+    },
+    "slides/slide-10.png": {
+      "bounds": [
+        70,
+        48,
+        1262,
+        918
+      ],
+      "margins": [
+        70,
+        48,
+        72,
+        27
+      ]
+    },
+    "slides/slide-11.png": {
+      "bounds": [
+        71,
+        46,
+        1261,
+        920
+      ],
+      "margins": [
+        71,
+        46,
+        72,
+        27
+      ]
+    },
+    "slides/slide-12.png": {
+      "bounds": [
+        70,
+        46,
+        1262,
+        920
+      ],
+      "margins": [
+        70,
+        46,
+        72,
+        27
+      ]
+    },
+    "slides/slide-13.png": {
+      "bounds": [
+        70,
+        48,
+        1262,
+        918
+      ],
+      "margins": [
+        70,
+        48,
+        72,
+        27
+      ]
+    },
+    "slides/slide-14.png": {
+      "bounds": [
+        70,
+        48,
+        1262,
+        918
+      ],
+      "margins": [
+        70,
+        48,
+        72,
+        27
+      ]
+    },
+    "slides/slide-15.png": {
+      "bounds": [
+        69,
+        46,
+        1263,
+        920
+      ],
+      "margins": [
+        69,
+        46,
+        72,
+        27
+      ]
+    },
+    "slides/slide-16.png": {
+      "bounds": [
+        70,
+        48,
+        1262,
+        918
+      ],
+      "margins": [
+        70,
+        48,
+        72,
+        27
+      ]
+    },
+    "slides/slide-17.png": {
+      "bounds": [
+        70,
+        48,
+        1262,
+        918
+      ],
+      "margins": [
+        70,
+        48,
+        72,
+        27
+      ]
+    },
+    "slides/slide-18.png": {
+      "bounds": [
+        69,
+        46,
+        1263,
+        920
+      ],
+      "margins": [
+        69,
+        46,
+        72,
+        27
+      ]
+    },
+    "slides/slide-19.png": {
+      "bounds": [
+        70,
+        48,
+        1262,
+        918
+      ],
+      "margins": [
+        70,
+        48,
+        72,
+        27
+      ]
+    },
+    "slides/slide-20.png": {
+      "bounds": [
+        71,
+        48,
+        1261,
+        918
+      ],
+      "margins": [
+        71,
+        48,
+        72,
+        27
+      ]
+    },
+    "assets/slide-01.svg": {
+      "bounds": [
+        83,
+        108,
+        1108,
+        435
+      ],
+      "margins": [
+        83,
+        108,
+        65,
+        63
+      ]
+    },
+    "assets/slide-02.svg": {
+      "bounds": [
+        43,
+        98,
+        1171,
+        431
+      ],
+      "margins": [
+        43,
+        98,
+        42,
+        77
+      ]
+    },
+    "assets/slide-05.svg": {
+      "bounds": [
+        38,
+        63,
+        1072,
+        486
+      ],
+      "margins": [
+        38,
+        63,
+        146,
+        57
+      ]
+    },
+    "assets/slide-06.svg": {
+      "bounds": [
+        133,
+        37,
+        1001,
+        527
+      ],
+      "margins": [
+        133,
+        37,
+        122,
+        42
+      ]
+    },
+    "assets/slide-07.svg": {
+      "bounds": [
+        38,
+        54,
+        1087,
+        500
+      ],
+      "margins": [
+        38,
+        54,
+        131,
+        52
+      ]
+    },
+    "assets/slide-09.svg": {
+      "bounds": [
+        63,
+        33,
+        1131,
+        523
+      ],
+      "margins": [
+        63,
+        33,
+        62,
+        50
+      ]
+    },
+    "assets/slide-10.svg": {
+      "bounds": [
+        131,
+        60,
+        964,
+        452
+      ],
+      "margins": [
+        131,
+        60,
+        161,
+        94
+      ]
+    },
+    "assets/slide-11.svg": {
+      "bounds": [
+        58,
+        49,
+        1141,
+        525
+      ],
+      "margins": [
+        58,
+        49,
+        57,
+        32
+      ]
+    },
+    "assets/slide-12.svg": {
+      "bounds": [
+        40,
+        68,
+        1177,
+        458
+      ],
+      "margins": [
+        40,
+        68,
+        39,
+        80
+      ]
+    },
+    "assets/slide-13.svg": {
+      "bounds": [
+        73,
+        44,
+        1135,
+        448
+      ],
+      "margins": [
+        73,
+        44,
+        48,
+        114
+      ]
+    },
+    "assets/slide-14.svg": {
+      "bounds": [
+        154,
+        47,
+        974,
+        492
+      ],
+      "margins": [
+        154,
+        47,
+        128,
+        67
+      ]
+    },
+    "assets/slide-15.svg": {
+      "bounds": [
+        43,
+        68,
+        1171,
+        491
+      ],
+      "margins": [
+        43,
+        68,
+        42,
+        47
+      ]
+    },
+    "assets/slide-16.svg": {
+      "bounds": [
+        48,
+        51,
+        1020,
+        517
+      ],
+      "margins": [
+        48,
+        51,
+        188,
+        38
+      ]
+    },
+    "assets/slide-17.svg": {
+      "bounds": [
+        43,
+        48,
+        1136,
+        520
+      ],
+      "margins": [
+        43,
+        48,
+        77,
+        38
+      ]
+    },
+    "assets/slide-18.svg": {
+      "bounds": [
+        43,
+        48,
+        1171,
+        501
+      ],
+      "margins": [
+        43,
+        48,
+        42,
+        57
+      ]
+    },
+    "assets/slide-19.svg": {
+      "bounds": [
+        43,
+        68,
+        1171,
+        468
+      ],
+      "margins": [
+        43,
+        68,
+        42,
+        70
+      ]
+    },
+    "assets/slide-20.svg": {
+      "bounds": [
+        43,
+        41,
+        1067,
+        504
+      ],
+      "margins": [
+        43,
+        41,
+        146,
+        61
+      ]
+    }
+  },
+  "pilot": {
+    "specifications": 49,
+    "skills": 31,
+    "diagrams_svg": 8,
+    "mcp_tools": 12,
+    "scenario_definitions": 1127,
+    "normocontrol": 1
+  },
   "source_sha256": {
-    "typst/figures/exp_summary.json": "70195066707463e77c81977fe2557906feeb2364dbbe2fc14b1bc7258e8e6822",
-    "typst/figures/exp_summary_k.json": "1fe7d063f8f89501ca4230d3863a9f7d9620fe86690f715fdd5a3a8db87e0046",
+    "experiment/results/runs.jsonl": "ee8c824846cdbccd2ac07157e332384b04de19cc1b27d092b54dfaf6b584b52b",
+    "experiment/results/runs_k.jsonl": "839269e1ea9e3c70201d263f0017239ea415376dc5fe4f929eb1c48c6827bbaa",
     "experiment/results/sensitivity_k.json": "4f16d1b24d6983d36623e350d7d2b2320d67f372305d2e56ed90211e5329dbd4",
-    "experiment/derived/compactness.json": "0209229dfee489daefbf4571141ed3534d956e25498b866384d1280abb78dc04"
+    "experiment/derived/compactness.json": "0209229dfee489daefbf4571141ed3534d956e25498b866384d1280abb78dc04",
+    "tools/thesis_dsl/passport.py": "4221eb9c09f96256ef0ad756bb1b340f8c3295c4b9218cc7ac086f52f36dccdf",
+    "tools/thesis_dsl/pilot.py": "31d2f2e519e0f02ac783e80c72ba7c4f001fa9b9f46aee0f2f0ed8cb277e2a2b",
+    "tools/thesis_dsl/education.py": "04dd22f647ab7d21d4786bcab0cf7cfcbfe4740d6b7844023615cc0284c8d61a"
   }
 }

@@ -13,7 +13,7 @@
 *Сопровождение.* Состояния сохраняются через $Psi$; изменение политики запускает пересмотр связанных сценариев, конструкций и тестов. Последовательность показана на @fig:dsl-lifecycle[рисунке].
 
 #figure(
-  image("../../figures/dsl-lifecycle.svg", width: 92%),
+  image("../../../generated/figures/dissertation/dsl-lifecycle.svg", width: 92%),
   kind: image,
   supplement: [Рисунок],
   caption: [Жизненный цикл ПОЯ с участием эксперта: этапы, участники и наполняемые уровни модели $M$],

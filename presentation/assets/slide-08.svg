@@ -1,30 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550">
-<text x="35" y="40" font-family="Arial" font-size="27" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="35" dy="0">D<tspan baseline-shift="sub" font-size="65%">η</tspan> — граф влияния конкретного изменения</tspan></text>
-<polyline points="150,240 350,135" fill="none" stroke="#137D82" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<polygon points="350.0,135.0 341.1,147.0 335.0,135.5" fill="#137D82"/>
-<polyline points="150,260 350,365" fill="none" stroke="#D75C4A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<polygon points="350.0,365.0 335.0,364.5 341.1,353.0" fill="#D75C4A"/>
-<polyline points="440,135 680,242" fill="none" stroke="#137D82" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<polygon points="680.0,242.0 665.0,242.4 670.3,230.6" fill="#137D82"/>
-<polyline points="440,365 680,278" fill="none" stroke="#D75C4A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<polygon points="680.0,278.0 669.5,288.7 665.1,276.5" fill="#D75C4A"/>
-<polyline points="770,260 955,260" fill="none" stroke="#D75C4A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<polygon points="955.0,260.0 941.5,266.5 941.5,253.5" fill="#D75C4A"/>
-<circle cx="100" cy="250" r="49" fill="#EEF3F4" stroke="#142D45" stroke-width="3"/>
-<text x="100" y="262" font-family="Arial" font-size="36" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="100" dy="0">δ</tspan></text>
-<circle cx="395" cy="125" r="49" fill="#E3F1EE" stroke="#137D82" stroke-width="3"/>
-<text x="395" y="137" font-family="Arial" font-size="36" font-weight="700" fill="#137D82" text-anchor="middle"><tspan x="395" dy="0">a</tspan></text>
-<circle cx="395" cy="375" r="49" fill="#F9EAE5" stroke="#D75C4A" stroke-width="3"/>
-<text x="395" y="387" font-family="Arial" font-size="36" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="395" dy="0">b</tspan></text>
-<circle cx="725" cy="260" r="49" fill="#F9EAE5" stroke="#D75C4A" stroke-width="3"/>
-<text x="725" y="272" font-family="Arial" font-size="36" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="725" dy="0">c</tspan></text>
-<circle cx="1010" cy="260" r="49" fill="#F9EAE5" stroke="#D75C4A" stroke-width="3"/>
-<text x="1010" y="272" font-family="Arial" font-size="36" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="1010" dy="0">d</tspan></text>
-<text x="275" y="68" font-family="Arial" font-size="23" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="275" dy="0">Параметрический путь</tspan></text>
-<text x="262" y="461" font-family="Arial" font-size="23" font-weight="700" fill="#D75C4A" text-anchor="start"><tspan x="262" dy="0">Семантический путь</tspan></text>
-<text x="900" y="386" font-family="Arial" font-size="26" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="900" dy="0">Есть оба пути → S<tspan baseline-shift="sub" font-size="65%">η</tspan></tspan></text>
-<rect x="30" y="492" width="520" height="53" rx="18" fill="#E3F1EE" stroke="#E3F1EE" stroke-width="2"/>
-<rect x="580" y="492" width="590" height="53" rx="18" fill="#F9EAE5" stroke="#F9EAE5" stroke-width="2"/>
-<text x="290" y="526" font-family="Arial" font-size="27" font-weight="700" fill="#137D82" text-anchor="middle"><tspan x="290" dy="0">P<tspan baseline-shift="sub" font-size="65%">η</tspan> = Aff<tspan baseline-shift="sub" font-size="65%">η</tspan> ∖ S<tspan baseline-shift="sub" font-size="65%">η</tspan></tspan></text>
-<text x="875" y="526" font-family="Arial" font-size="26" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="875" dy="0">S<tspan baseline-shift="sub" font-size="65%">η</tspan>: смысл требует согласования</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="606" viewBox="-28 -28 1256 606">
+
 </svg>

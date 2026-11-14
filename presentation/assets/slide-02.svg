@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550">
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="606" viewBox="-28 -28 1256 606">
 <rect x="15" y="70" width="450" height="270" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
 <rect x="15" y="70" width="7" height="270" rx="3" fill="#137D82" stroke="#137D82" stroke-width="2"/>
 <text x="42" y="113" font-family="Arial" font-size="30" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="42" dy="0">Предметное правило</tspan></text>

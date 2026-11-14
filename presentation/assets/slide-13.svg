@@ -1,17 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550">
-<text x="15" y="125" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="15" dy="0">ADSL-K · JSON</tspan></text>
-<rect x="375" y="95" width="650.53125" height="64" rx="10" fill="#142D45" stroke="#142D45" stroke-width="2"/>
-<text x="1042.53125" y="139" font-family="Arial" font-size="35" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="1042.53125" dy="0">385,5</tspan></text>
-<text x="15" y="258" font-family="Arial" font-size="28" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="15" dy="0">ADSL-K · текст</tspan></text>
-<rect x="375" y="228" width="141.75" height="64" rx="10" fill="#137D82" stroke="#137D82" stroke-width="2"/>
-<text x="533.75" y="272" font-family="Arial" font-size="35" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="533.75" dy="0">84</tspan></text>
-<text x="15" y="452" font-family="Arial" font-size="28" font-weight="700" fill="#526678" text-anchor="start"><tspan x="15" dy="0">Python + глоссарий</tspan></text>
-<rect x="375" y="422" width="405.0" height="64" rx="10" fill="#526678" stroke="#526678" stroke-width="2"/>
-<text x="797.0" y="466" font-family="Arial" font-size="35" font-weight="700" fill="#526678" text-anchor="start"><tspan x="797.0" dy="0">240</tspan></text>
-<polyline points="1135,130 1170,130 1170,260 1135,260" fill="none" stroke="#D75C4A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<polygon points="1135.0,260.0 1148.5,253.5 1148.5,266.5" fill="#D75C4A"/>
-<text x="600" y="40" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="600" dy="0">Медиана числа лексем программы</tspan></text>
-<rect x="375" y="319" width="760" height="56" rx="18" fill="#F9EAE5" stroke="#F9EAE5" stroke-width="2"/>
-<text x="755" y="355" font-family="Arial" font-size="25" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="755" dy="0">Те же 40 сохранённых программ · post-hoc</tspan></text>
-<text x="600" y="535" font-family="Arial" font-size="25" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="600" dy="0">Измерена запись программы; история прогонов не изменена</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="606" viewBox="-28 -28 1256 606">
+<rect x="365" y="16" width="470" height="105" rx="18" fill="#142D45" stroke="#142D45" stroke-width="2"/>
+<text x="600" y="61" font-family="Arial" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="600" dy="0">Generate(spec, context)</tspan></text>
+<text x="600" y="98" font-family="Arial" font-size="20" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="600" dy="0">Конечный бюджет и фиксированное основание</tspan></text>
+<polyline points="600,121 600,175 150,175 150,235" fill="none" stroke="#137D82" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="150.0,235.0 143.5,221.5 156.5,221.5" fill="#137D82"/>
+<rect x="15" y="235" width="270" height="280" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<circle cx="150" cy="296" r="36" fill="#E3F1EE" stroke="#E3F1EE" stroke-width="3"/>
+<text x="150" y="309" font-family="Arial" font-size="42" font-weight="700" fill="#137D82" text-anchor="middle"><tspan x="150" dy="0">✓</tspan></text>
+<text x="150" y="383" font-family="Arial" font-size="38" font-weight="700" fill="#137D82" text-anchor="middle"><tspan x="150" dy="0">Done</tspan></text>
+<text x="150" y="433" font-family="Arial" font-size="22" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="150" dy="0">Принят кандидат</tspan><tspan x="150" dy="27.5">и протокол проверки</tspan></text>
+<polyline points="600,121 600,175 450,175 450,235" fill="none" stroke="#D75C4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="450.0,235.0 443.5,221.5 456.5,221.5" fill="#D75C4A"/>
+<rect x="315" y="235" width="270" height="280" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<circle cx="450" cy="296" r="36" fill="#EEF3F4" stroke="#EEF3F4" stroke-width="3"/>
+<text x="450" y="309" font-family="Arial" font-size="42" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="450" dy="0">?</tspan></text>
+<text x="450" y="383" font-family="Arial" font-size="38" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="450" dy="0">Ask</tspan></text>
+<text x="450" y="433" font-family="Arial" font-size="22" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="450" dy="0">Требуется решение</tspan><tspan x="450" dy="27.5">эксперта</tspan></text>
+<polyline points="600,121 600,175 750,175 750,235" fill="none" stroke="#142D45" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="750.0,235.0 743.5,221.5 756.5,221.5" fill="#142D45"/>
+<rect x="615" y="235" width="270" height="280" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<circle cx="750" cy="296" r="36" fill="#EEF3F4" stroke="#EEF3F4" stroke-width="3"/>
+<text x="750" y="309" font-family="Arial" font-size="42" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="750" dy="0">×</tspan></text>
+<text x="750" y="383" font-family="Arial" font-size="38" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="750" dy="0">Reject</tspan></text>
+<text x="750" y="433" font-family="Arial" font-size="22" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="750" dy="0">Установлено</tspan><tspan x="750" dy="27.5">нарушение</tspan></text>
+<polyline points="600,121 600,175 1050,175 1050,235" fill="none" stroke="#526678" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="1050.0,235.0 1043.5,221.5 1056.5,221.5" fill="#526678"/>
+<rect x="915" y="235" width="270" height="280" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<circle cx="1050" cy="296" r="36" fill="#EEF3F4" stroke="#EEF3F4" stroke-width="3"/>
+<text x="1050" y="309" font-family="Arial" font-size="42" font-weight="700" fill="#526678" text-anchor="middle"><tspan x="1050" dy="0">…</tspan></text>
+<text x="1050" y="383" font-family="Arial" font-size="38" font-weight="700" fill="#526678" text-anchor="middle"><tspan x="1050" dy="0">Unknown</tspan></text>
+<text x="1050" y="433" font-family="Arial" font-size="22" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="1050" dy="0">Бюджет исчерпан</tspan><tspan x="1050" dy="27.5">или проверка недоступна</tspan></text>
 </svg>

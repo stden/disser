@@ -82,10 +82,16 @@ def flatten(path: Path) -> str:
     return "".join(out)
 
 
-def segments(path: Path) -> list[tuple[Path, str]]:
+def segments(path: Path, *, root: Path | None = None, active=()) -> list[tuple[Path, str]]:
     """Фрагменты документа в порядке следования — пары (каталог файла, текст): #include
     разворачивается рекурсивно, текст между включениями образует отдельный фрагмент.
     Каталог нужен, чтобы относительные пути (например, json("../stats.json")) читались, как в Typst."""
+    path = path.resolve()
+    root = (root or path.parent).resolve()
+    if not path.is_relative_to(root):
+        raise ValueError(f"Включение DOCX вне корня: {path}")
+    if path in active:
+        raise ValueError(f"Цикл включений DOCX: {path}")
     out, buf = [], []
     for line in path.read_text(encoding="utf-8").splitlines(keepends=True):
         m = re.match(r'\s*#include "([^"]+)"', line)
@@ -93,7 +99,9 @@ def segments(path: Path) -> list[tuple[Path, str]]:
             if "".join(buf).strip():
                 out.append((path.parent, "".join(buf)))
             buf = []
-            out.extend(segments(path.parent / m.group(1)))
+            relative = m.group(1)
+            included = root / relative.lstrip("/") if relative.startswith("/") else path.parent / relative
+            out.extend(segments(included, root=root, active=(*active, path)))
         else:
             buf.append(line)
     if "".join(buf).strip():
@@ -101,18 +109,60 @@ def segments(path: Path) -> list[tuple[Path, str]]:
     return out
 
 
-def build_docx(entry: Path, out: Path, figures: Path) -> None:
+def document_chunks(text: str):
+    """Небольшие фрагменты без разрыва формулы, таблицы или блока кода."""
+    token = re.compile(r'"(?:\\.|[^"\\])*"|`+[\s\S]*?`+|//[^\n]*|/\*[\s\S]*?\*/|\\.|[()[\]{}$]|\n[ \t]*\n|(?m:^\+ )')
+    stack, math_mode, start = [], False, 0
+    for match in token.finditer(text):
+        value = match[0]
+        if value == "$":
+            math_mode = not math_mode
+        elif value in ("(", "[", "{"):
+            stack.append(value)
+        elif value in (")", "]", "}") and stack:
+            stack.pop()
+        elif not stack and not math_mode and (value.startswith("\n") or value == "+ "):
+            if text[start:match.start()].strip():
+                yield text[start:match.start()]
+            start = match.start()
+    if text[start:].strip():
+        yield text[start:]
+
+
+def build_docx(entry: Path, out: Path, figures: Path, *, root: Path | None = None, rewrite=None) -> None:
     """DOCX из фрагментов: схемы подставляются растровыми копиями (Word ненадёжно показывает SVG)."""
     import json
     import subprocess
     blocks, meta, api = [], {}, None
-    for directory, text in segments(entry):
-        text = re.sub(r"(\.\./){1,2}figures/([a-z0-9-]+)\.svg", lambda m: str(figures.resolve() / f"{m.group(2)}.png"), text)
-        ast = json.loads(subprocess.run(["pandoc", "-f", "typst", "-t", "json"], input=text, capture_output=True,
-                                        text=True, check=True, cwd=directory).stdout)
+    root = (root or entry.parent).resolve()
+    fragments = ((directory, chunk) for directory, text in segments(entry, root=root) for chunk in document_chunks(text))
+    for directory, text in fragments:
+        if rewrite is not None:
+            text = rewrite(text)
+        def raster_image(match):
+            relative = match[1]
+            image = (root / relative.lstrip("/") if relative.startswith("/") else directory / relative).resolve()
+            if not image.is_relative_to(root) or not image.is_file():
+                raise ValueError(f"Недоступное изображение DOCX: {image}")
+            if image.suffix == ".svg":
+                raster = image.with_suffix(".png")
+                if not raster.is_file():
+                    subprocess.run(["convert", "-background", "white", str(image), str(raster)], check=True)
+                image = raster
+            return 'image("' + image.as_posix() + '"'
+        text = re.sub(r'image\(\s*"([^"]+\.(?:svg|png))"', raster_image, text)
+        parsed = subprocess.run(["pandoc", "-f", "typst", "-t", "json"], input=text, capture_output=True,
+                                text=True, cwd=directory, timeout=30)
+        if parsed.returncode:
+            raise ValueError(f"Pandoc: {directory}; {text[:120]!r}: {parsed.stderr.strip()}")
+        ast = json.loads(parsed.stdout)
         api = api or ast["pandoc-api-version"]
         meta = meta or ast["meta"]
-        blocks.extend(ast["blocks"])
+        incoming = ast["blocks"]
+        if blocks and incoming and blocks[-1]["t"] == incoming[0]["t"] == "OrderedList" and blocks[-1]["c"][0] == incoming[0]["c"][0]:
+            blocks[-1]["c"][1].extend(incoming[0]["c"][1])
+            incoming = incoming[1:]
+        blocks.extend(incoming)
     doc = json.dumps({"pandoc-api-version": api, "meta": meta, "blocks": blocks})
     subprocess.run(["pandoc", "-f", "json", "-o", str(out)], input=doc, text=True, check=True)
 

@@ -56,6 +56,10 @@ class DashTest(unittest.TestCase):
         findings = check_dash(Path("x.typ"), "флаг `regen - check` в кавычках")
         self.assertEqual(findings, [])
 
+    def test_ignores_arithmetic_in_nested_typst_expression(self):
+        source = 'Для #(metrics.pairs.at("a").first - metrics.pairs.at("b").second) случаев.'
+        self.assertEqual(check_dash(Path("x.typ"), source), [])
+
 
 class AbbrevTest(unittest.TestCase):
     def test_parses_entries(self):
@@ -102,6 +106,12 @@ class BibCountTest(unittest.TestCase):
 
     def test_warns_when_count_missing(self):
         self.assertEqual(check_bib_count("без числа", ["a"])[0][0], "warn")
+
+    def test_generated_counter_must_be_checked_against_real_entries(self):
+        intro = "списка литературы (#metrics.stats.sources наименований)"
+        self.assertEqual(check_bib_count(intro, ["a", "b"], generated_count=2), [])
+        self.assertEqual(check_bib_count(intro, ["a", "b"], generated_count=3)[0][0], "error")
+        self.assertEqual(check_bib_count(intro, ["a", "b"])[0][0], "error")
 
 
 if __name__ == "__main__":

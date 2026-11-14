@@ -1,35 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550">
-<circle cx="430" cy="32" r="8" fill="#142D45" stroke="#142D45" stroke-width="3"/>
-<text x="452" y="39" font-family="Arial" font-size="23" font-weight="400" fill="#142D45" text-anchor="start"><tspan x="452" dy="0">Строгая оценка</tspan></text>
-<circle cx="755" cy="32" r="8" fill="#137D82" stroke="#137D82" stroke-width="3"/>
-<text x="777" y="39" font-family="Arial" font-size="23" font-weight="400" fill="#142D45" text-anchor="start"><tspan x="777" dy="0">Чувствительность</tspan></text>
-<polyline points="355.0,83 355.0,444" fill="none" stroke="#D4DEE3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<text x="355.0" y="482" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="355.0" dy="0">0%</tspan></text>
-<polyline points="517.5,83 517.5,444" fill="none" stroke="#D4DEE3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<text x="517.5" y="482" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="517.5" dy="0">25%</tspan></text>
-<polyline points="680.0,83 680.0,444" fill="none" stroke="#D4DEE3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<text x="680.0" y="482" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="680.0" dy="0">50%</tspan></text>
-<polyline points="842.5,83 842.5,444" fill="none" stroke="#D4DEE3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<text x="842.5" y="482" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="842.5" dy="0">75%</tspan></text>
-<polyline points="1005.0,83 1005.0,444" fill="none" stroke="#D4DEE3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<text x="1005.0" y="482" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="1005.0" dy="0">100%</tspan></text>
-<text x="20" y="134" font-family="Arial" font-size="30" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="20" dy="0">Без знания</tspan></text>
-<text x="20" y="168" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="start"><tspan x="20" dy="0">40 решений</tspan></text>
-<rect x="355" y="106" width="149.5" height="28" rx="7" fill="#142D45" stroke="#142D45" stroke-width="2"/>
-<text x="521.5" y="128" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="521.5" dy="0">23</tspan></text>
-<rect x="355" y="148" width="247.0" height="28" rx="7" fill="#137D82" stroke="#137D82" stroke-width="2"/>
-<text x="619.0" y="170" font-family="Arial" font-size="28" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="619.0" dy="0">38</tspan></text>
-<text x="20" y="264" font-family="Arial" font-size="30" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="20" dy="0">Глоссарий</tspan></text>
-<text x="20" y="298" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="start"><tspan x="20" dy="0">40 решений</tspan></text>
-<rect x="355" y="236" width="507.0" height="28" rx="7" fill="#142D45" stroke="#142D45" stroke-width="2"/>
-<text x="879.0" y="258" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="879.0" dy="0">78</tspan></text>
-<rect x="355" y="278" width="617.5" height="28" rx="7" fill="#137D82" stroke="#137D82" stroke-width="2"/>
-<text x="989.5" y="300" font-family="Arial" font-size="28" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="989.5" dy="0">95</tspan></text>
-<text x="20" y="394" font-family="Arial" font-size="30" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="20" dy="0">ADSL-K</tspan></text>
-<text x="20" y="428" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="start"><tspan x="20" dy="0">40 решений</tspan></text>
-<rect x="355" y="366" width="637.0" height="28" rx="7" fill="#142D45" stroke="#142D45" stroke-width="2"/>
-<text x="1009.0" y="388" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="1009.0" dy="0">98</tspan></text>
-<rect x="355" y="408" width="637.0" height="28" rx="7" fill="#137D82" stroke="#137D82" stroke-width="2"/>
-<text x="1009.0" y="430" font-family="Arial" font-size="28" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="1009.0" dy="0">98</tspan></text>
-<text x="600" y="535" font-family="Arial" font-size="25" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="600" dy="0">В ADSL-K два краевых соглашения были закреплены полнее</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="606" viewBox="-28 -28 1256 606">
+<rect x="12" y="40" width="515" height="330" rx="18" fill="#EEF3F4" stroke="#D4DEE3" stroke-width="2"/>
+<text x="43" y="85" font-family="Arial" font-size="23" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="43" dy="0">ОБЛАСТЬ ЗАПИСИ ГЕНЕРАТОРА</tspan></text>
+<rect x="45" y="132" width="450" height="180" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<rect x="45" y="132" width="7" height="180" rx="3" fill="#142D45" stroke="#142D45" stroke-width="2"/>
+<text x="72" y="175" font-family="Arial" font-size="30" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="72" dy="0">Генератор → кандидат</tspan></text>
+<text x="72" y="215" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="start"><tspan x="72" dy="0">Код и разрешённые артефакты</tspan><tspan x="72" dy="28.75">Исправление по протоколу</tspan></text>
+<rect x="685" y="40" width="503" height="330" rx="18" fill="#E3F1EE" stroke="#137D82" stroke-width="2"/>
+<text x="720" y="85" font-family="Arial" font-size="23" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="720" dy="0">ЗАЩИЩЁННЫЙ КОНТУР</tspan></text>
+<rect x="725" y="140" width="423" height="54" rx="18" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2"/>
+<text x="936" y="175" font-family="Arial" font-size="26" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="936" dy="0">Принятая спецификация</tspan></text>
+<rect x="725" y="211" width="423" height="54" rx="18" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2"/>
+<text x="936" y="246" font-family="Arial" font-size="26" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="936" dy="0">Инварианты и оракул</tspan></text>
+<rect x="725" y="282" width="423" height="54" rx="18" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2"/>
+<text x="936" y="317" font-family="Arial" font-size="26" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="936" dy="0">Условия приёмки</tspan></text>
+<polyline points="527,240 685,240" fill="none" stroke="#137D82" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="685.0,240.0 671.5,246.5 671.5,233.5" fill="#137D82"/>
+<text x="608" y="211" font-family="Arial" font-size="22" font-weight="400" fill="#137D82" text-anchor="middle"><tspan x="608" dy="0">Проверка</tspan></text>
+<polyline points="550,120 660,120" fill="none" stroke="#D75C4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<polyline points="590,103 620,137" fill="none" stroke="#D75C4A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="620,103 590,137" fill="none" stroke="#D75C4A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="12" y="419" width="370" height="105" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="197" y="461" font-family="Arial" font-size="26" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="197" dy="0">Независимый</tspan><tspan x="197" dy="32.5">оракул</tspan></text>
+<rect x="415" y="419" width="370" height="105" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="600" y="461" font-family="Arial" font-size="26" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="600" dy="0">Мутационная</tspan><tspan x="600" dy="32.5">проверка</tspan></text>
+<rect x="818" y="419" width="370" height="105" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="1003" y="461" font-family="Arial" font-size="26" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="1003" dy="0">Регенерация</tspan><tspan x="1003" dy="32.5">после слияния</tspan></text>
 </svg>

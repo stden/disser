@@ -22,7 +22,7 @@
 // Сводные числа для автореферата: tools/export_stats.py читает их через typst query
 // и записывает в typst/stats.json (число источников добавляется по списку литературы).
 #context [#metadata((
-  pages: counter(page).final().first(),
+  pages: here().page(),
   figures: query(figure.where(kind: image)).len(),
   tables: query(figure.where(kind: table)).len(),
 )) <disser-stats>]

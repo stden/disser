@@ -3,4 +3,4 @@
 # Схемы и typst/stats.json (объём диссертации) обновляет ./scripts/build_typst.sh.
 cd "$(dirname "$0")/.." || exit 1
 mkdir -p build
-typst compile typst/autoref.typ build/autoref.pdf "$@"
+typst compile --root . typst/autoref.typ build/autoref.pdf "$@"

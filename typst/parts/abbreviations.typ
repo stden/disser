@@ -83,3 +83,25 @@ SQL — Structured Query Language (язык структурированных �
 TDD — Test-Driven Development (разработка через тестирование)
 
 YAML — формат сериализации структурированных данных
+
+CI/CD — Continuous Integration / Continuous Delivery (непрерывная интеграция и поставка)
+
+CQRS — Command Query Responsibility Segregation (разделение моделей изменения и чтения данных)
+
+PRFAQ — Press Release and Frequently Asked Questions (пресс-релиз и ответы на частые вопросы)
+
+AI — Artificial Intelligence (искусственный интеллект)
+
+GPT — Generative Pre-trained Transformer (генеративный предварительно обученный трансформер)
+
+ICSE — International Conference on Software Engineering (Международная конференция по программной инженерии)
+
+SEIP — Software Engineering in Practice (промышленная секция ICSE)
+
+SWE — Software Engineering (программная инженерия; в названиях наборов SWE-bench)
+
+CC — Claude Code (исполнительная обвязка модели на схемах)
+
+MSA — mini-swe-agent (исполнительная обвязка модели на схемах)
+
+OMG — Object Management Group (организация, разрабатывающая стандарты моделирования)
