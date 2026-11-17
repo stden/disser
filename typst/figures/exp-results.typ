@@ -1,5 +1,5 @@
 // Диаграмма итогов вычислительного эксперимента (данные — experiment/analyze.py).
-// а) доли правильных решений с 95 % ДИ Уилсона; б) объём артефактов для рецензирования (медиана лексем).
+// а) историческая корректность; б) объём артефактов и отдельное post-hoc перекодирование.
 #import "@preview/cetz:0.3.4": canvas, draw
 #import "style.typ": fig-page, ink, muted, grid-ink, bar-main, bar-alt, accent
 
@@ -7,6 +7,10 @@
 
 #let s1 = json("exp_summary.json")
 #let s2 = json("exp_summary_k.json")
+// Снимок experiment/derived/compactness.json, conditions.K_C_dsl:
+// 40 сохранённых JSON AST, compact_median = 84.0; новых прогонов ИИ нет.
+// Источник вне корня сборки typst; исходные сводки не изменяются.
+#let compact = (records: 40, median: 84)
 #let rows = (
   ("Серия 1", "Python", s1.by_condition.A_python),
   ("Серия 1", "Markdown-спецификация + Python", s1.by_condition.B_spec),
@@ -49,16 +53,29 @@
     let (ser, name, d) = r
     let y = top - 0.5 - (i + 0.5) * step - (if i >= 3 { 0.25 } else { 0 })
     let v = d.review_tokens_median
-    content((-0.15, y), anchor: "east", text(size: 9pt)[#name])
+    let label = if i == 5 { "ADSL-K (исторический JSON)" } else { name }
+    content((-0.15, y), anchor: "east", text(size: 9pt)[#label])
     rect((0, y - 0.17), (v / maxv * w, y + 0.17), fill: if i == 2 or i == 5 { bar-main } else { bar-alt }, stroke: none)
-    content((v / maxv * w + 0.12, y), anchor: "west", text(size: 8.5pt)[#calc.round(v)])
+    let value = if i == 5 { "385,5 (≈386)" } else { str(calc.round(v)) }
+    content((v / maxv * w + 0.12, y), anchor: "west", text(size: 8.5pt)[#value])
   }
+  let y = top - 0.5 - (rows.len() + 0.5) * step - 0.65
+  line((-4.8, y + 0.45), (w + 0.7, y + 0.45), stroke: 0.5pt + grid-ink)
+  content((-0.15, y), anchor: "east", text(size: 9pt)[ADSL-K (текст, post-hoc)])
+  rect((0, y - 0.17), (compact.median / maxv * w, y + 0.17), fill: accent, stroke: none)
+  content((compact.median / maxv * w + 0.12, y), anchor: "west", text(size: 8.5pt)[#compact.median])
 })
 
 #text(weight: "bold")[а) Доля правильных решений на скрытых данных, 95~% доверительный интервал]
 #v(1mm)
 #panel-a
 #v(4mm)
-#text(weight: "bold")[б) Объём артефактов, подлежащих рецензированию человеком (медиана, лексем)]
+#text(weight: "bold")[б) Объём сохранённых артефактов (медиана, лексем)]
 #v(1mm)
 #panel-b
+#v(2mm)
+#block(width: 145mm, text(size: 8.5pt, fill: muted)[
+  Post-hoc: детерминированное перекодирование #compact.records сохранённых программ ADSL-K из JSON в текст.
+  Новых генераций ИИ и повторной оценки корректности не проводилось.
+  Для условия Markdown учтены спецификация и код; трудозатраты не измерялись.
+])

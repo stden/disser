@@ -41,7 +41,7 @@
   columns: (5.8cm, 1fr),
   row-gutter: 1.4em,
   [#meta.supervisor-role:],
-  [#meta.supervisor-degree \ #meta.supervisor-regalia \ *#meta.supervisor-name*],
+  [#meta.supervisor-degree \ #meta.supervisor-position \ *#meta.supervisor-name*],
 
   [Официальные оппоненты:],
   if meta.opponents.len() == 0 [#gap(10cm) \ #gap(10cm)] else { meta.opponents.map(o => [#o]).join(linebreak()) },

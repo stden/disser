@@ -20,13 +20,17 @@
 
 ПОЯ — предметно-ориентированный язык
 
-СУБД — система управления базами данных
+РБНФ — расширенная форма Бэкуса — Наура
 
-ТЗ — техническое задание
+СУБД — система управления базами данных
 
 A2A — Agent2Agent Protocol (протокол взаимодействия агентов)
 
 ADR — Architecture Decision Record (запись архитектурного решения)
+
+ADSL — экспериментальный предметно-ориентированный язык аналитических конвейеров
+
+ADSL-K — версия ADSL со встроенным предметным знанием
 
 AI-DLC — AI-Driven Development Life Cycle (жизненный цикл разработки, управляемый искусственным интеллектом)
 
@@ -37,8 +41,6 @@ ARS — Autonomy Risk Score (показатель риска автономно�
 AWS — Amazon Web Services (облачная платформа компании Amazon)
 
 BDD — Behavior-Driven Development (разработка через поведение)
-
-CI/CD — Continuous Integration / Continuous Delivery (непрерывная интеграция и непрерывная поставка)
 
 CLI — Command-Line Interface (интерфейс командной строки)
 
@@ -52,15 +54,11 @@ DSL — Domain-Specific Language (предметно-ориентированн�
 
 EARS — Easy Approach to Requirements Syntax (шаблонная нотация записи требований)
 
-IDE — Integrated Development Environment (интегрированная среда разработки)
-
 JSON — JavaScript Object Notation (текстовый формат обмена данными)
 
 KISS — Keep It Simple, Stupid (принцип предпочтения простейшего достаточного решения)
 
 LLM — Large Language Model (большая языковая модель)
-
-MBSE — Model-Based Systems Engineering (системная инженерия на основе моделей)
 
 MCP — Model Context Protocol (протокол контекста модели)
 
@@ -72,24 +70,38 @@ METR — Model Evaluation and Threat Research (организация по оц�
 
 MPS — Meta Programming System (языковой воркбенч компании JetBrains)
 
-NER — Named Entity Recognition (распознавание именованных сущностей)
-
-NLP — Natural Language Processing (обработка естественного языка)
-
 OCL — Object Constraint Language (язык объектных ограничений)
 
 RAG — Retrieval-Augmented Generation (генерация, дополненная поиском)
 
 REPL — Read-Eval-Print Loop (цикл «чтение — вычисление — вывод»)
 
-RLHF — Reinforcement Learning from Human Feedback (обучение с подкреплением на основе обратной связи от человека)
-
 SDD — Spec-Driven Development (спецификационно-управляемая разработка)
-
-SOLID — акроним пяти принципов объектно-ориентированного проектирования (единственная ответственность, открытость/закрытость, подстановка Лисков, разделение интерфейсов, инверсия зависимостей)
 
 SQL — Structured Query Language (язык структурированных запросов)
 
 TDD — Test-Driven Development (разработка через тестирование)
 
 YAML — формат сериализации структурированных данных
+
+CI/CD — Continuous Integration / Continuous Delivery (непрерывная интеграция и поставка)
+
+CQRS — Command Query Responsibility Segregation (разделение моделей изменения и чтения данных)
+
+PRFAQ — Press Release and Frequently Asked Questions (пресс-релиз и ответы на частые вопросы)
+
+AI — Artificial Intelligence (искусственный интеллект)
+
+GPT — Generative Pre-trained Transformer (генеративный предварительно обученный трансформер)
+
+ICSE — International Conference on Software Engineering (Международная конференция по программной инженерии)
+
+SEIP — Software Engineering in Practice (промышленная секция ICSE)
+
+SWE — Software Engineering (программная инженерия; в названиях наборов SWE-bench)
+
+CC — Claude Code (исполнительная обвязка модели на схемах)
+
+MSA — mini-swe-agent (исполнительная обвязка модели на схемах)
+
+OMG — Object Management Group (организация, разрабатывающая стандарты моделирования)

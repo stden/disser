@@ -37,7 +37,6 @@
   #box(width: 8.5cm)[
     #align(center)[
       #meta.supervisor-role \
-      #meta.supervisor-regalia \
       #meta.supervisor-degree \
       #meta.supervisor-name
     ]

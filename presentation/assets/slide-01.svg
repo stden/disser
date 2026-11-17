@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="606" viewBox="-28 -28 1256 606">
+<circle cx="170" cy="195" r="115" fill="#E3F1EE" stroke="#E3F1EE" stroke-width="3"/>
+<circle cx="600" cy="195" r="115" fill="#F9EAE5" stroke="#F9EAE5" stroke-width="3"/>
+<circle cx="1030" cy="195" r="115" fill="#EEF3F4" stroke="#EEF3F4" stroke-width="3"/>
+<circle cx="170" cy="164" r="23" fill="none" stroke="#137D82" stroke-width="3"/>
+<path d="M 127,232 Q 127,190 170,190 Q 213,190 213,232" fill="none" stroke="#137D82" stroke-width="6"/>
+<circle cx="560" cy="170" r="13" fill="#D75C4A" stroke="#D75C4A" stroke-width="3"/>
+<circle cx="640" cy="170" r="13" fill="#D75C4A" stroke="#D75C4A" stroke-width="3"/>
+<circle cx="600" cy="225" r="13" fill="#D75C4A" stroke="#D75C4A" stroke-width="3"/>
+<polyline points="560,170 640,170 600,225 560,170" fill="none" stroke="#D75C4A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="961" y="143" width="138" height="100" rx="12" fill="#FFFFFF" stroke="#142D45" stroke-width="2"/>
+<text x="1030" y="208" font-family="Arial" font-size="51" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="1030" dy="0">&lt;/&gt;</tspan></text>
+<polyline points="300,195 465,195" fill="none" stroke="#137D82" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="465.0,195.0 451.5,201.5 451.5,188.5" fill="#137D82"/>
+<polyline points="735,195 900,195" fill="none" stroke="#D75C4A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="900.0,195.0 886.5,201.5 886.5,188.5" fill="#D75C4A"/>
+<text x="170" y="350" font-family="Arial" font-size="34" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="170" dy="0">Эксперт</tspan></text>
+<text x="170" y="390" font-family="Arial" font-size="24" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="170" dy="0">Предметный смысл</tspan></text>
+<text x="600" y="350" font-family="Arial" font-size="34" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="600" dy="0">Общее знание</tspan></text>
+<text x="600" y="390" font-family="Arial" font-size="24" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="600" dy="0">Модель и язык</tspan></text>
+<text x="1030" y="350" font-family="Arial" font-size="34" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="1030" dy="0">Программа</tspan></text>
+<text x="1030" y="390" font-family="Arial" font-size="24" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="1030" dy="0">Проверяемый артефакт</tspan></text>
+<rect x="120" y="450" width="960" height="64" rx="18" fill="#EEF3F4" stroke="#EEF3F4" stroke-width="2"/>
+<text x="600" y="491" font-family="Arial" font-size="26" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="600" dy="0">Согласовать смысл  →  задать границы  →  проверить результат</tspan></text>
+</svg>

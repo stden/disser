@@ -18,6 +18,8 @@
 from __future__ import annotations
 
 import argparse
+from collections import Counter
+import json
 import re
 import sys
 import unicodedata
@@ -32,6 +34,7 @@ ABBREV_WHITELIST = {
     "РФ", "США", "СССР", "НАТО", "ГОСТ", "УДК", "ВАК", "IBM", "SQL",
     "CSV", "PDF", "PNG", "URL", "API", "HTML", "CSS", "XML", "JSON",
     "YAML", "UML", "CACM", "ACM", "IEEE", "MIT", "ГИБДД", "ДТП",
+    "COBOL", "HARD",  # имя языка и имя подмножества эталонного набора
 }
 
 LATEX_REMNANTS = re.compile(r"\\(textbf|textit|item\b|begin\{|section\{|cite\b)|<<|>>")
@@ -82,12 +85,38 @@ def check_dash(path: Path, text: str) -> list[tuple[str, str]]:
     """Дефис с пробелами вместо тире; маркеры списков и код в `...` не считаются."""
     findings = []
     for i, line in enumerate(strip_comments(text).splitlines(), 1):
-        prose = re.sub(r"`[^`]*`", "", line)
+        prose = strip_inline_code(line)
         if prose.lstrip().startswith(("- ", "+ ")):
             prose = prose.lstrip()[2:]
         if " - " in prose:
             findings.append(("warn", f"{path.name}:{i}: дефис вместо тире: {line.strip()[:60]}"))
     return findings
+
+
+def strip_inline_code(text):
+    text = re.sub(r"`+[^`]*`+", " ", text, flags=re.S)
+    while match := re.search(r"#\(", text):
+        depth, cursor, quoted, escaped = 1, match.end(), False, False
+        while cursor < len(text) and depth:
+            char = text[cursor]
+            if char == '"' and not escaped:
+                quoted = not quoted
+            if not quoted:
+                depth += (char == "(") - (char == ")")
+            escaped = char == "\\" and not escaped
+            cursor += 1
+        text = text[:match.start()] + " " + text[cursor:]
+    return text
+
+
+def abbreviation_counts(corpus, declared):
+    corpus = strip_inline_code(corpus)
+    corpus = re.sub(r"\b[A-Z][A-Z0-9_-]*\.(?:md|py|json|yml|yaml|feature|typ)\b", " ", corpus)
+    corpus = re.sub(r"(?<=[A-Z])\s*/\s*(?=[A-Z])", "/", corpus)
+    for abbreviation in sorted(declared, key=len, reverse=True):
+        if "-" in abbreviation or "/" in abbreviation:
+            corpus = re.sub(rf"\b{re.escape(abbreviation)}\b", " ", corpus)
+    return Counter(CAPS_TOKEN.findall(corpus))
 
 
 def parse_abbreviations(text: str) -> list[str]:
@@ -110,8 +139,7 @@ def check_abbreviations(corpus: str) -> list[tuple[str, str]]:
         # употребление ищем вне списка сокращений
         if len(re.findall(rf"\b{re.escape(abbr)}\b", corpus)) == 0:
             findings.append(("warn", f"abbreviations.typ: «{abbr}» не употребляется в тексте"))
-    used = {t for t in CAPS_TOKEN.findall(corpus) if len(t) >= 2}
-    frequent = {t for t in used if len(re.findall(rf"\b{re.escape(t)}\b", corpus)) >= 3}
+    frequent = {token for token, count in abbreviation_counts(corpus, declared).items() if count >= 3}
     for token in sorted(frequent - set(declared) - ABBREV_WHITELIST):
         findings.append(("warn", f"«{token}» употребляется ≥3 раз, но нет в списке сокращений"))
     return findings
@@ -153,7 +181,7 @@ def check_bib_mentions(entries: list[str], corpus: str) -> list[tuple[str, str]]
     """
     findings = []
     for e in entries:
-        surname = re.split(r"[ ,.]", e, 1)[0]
+        surname = re.split(r"[ ,.]", e, maxsplit=1)[0]
         if not re.match(r"[А-ЯЁ]", surname):
             continue
         if len(surname) >= 3 and surname not in corpus:
@@ -161,12 +189,17 @@ def check_bib_mentions(entries: list[str], corpus: str) -> list[tuple[str, str]]
     return findings
 
 
-def check_bib_count(intro: str, entries: list[str]) -> list[tuple[str, str]]:
+def check_bib_count(intro: str, entries: list[str], generated_count: int | None = None) -> list[tuple[str, str]]:
     """Число источников, заявленное во введении, должно совпадать со списком литературы."""
     m = re.search(r"списка литературы \((\d+) наименовани", intro)
-    if not m:
+    if not m and "#metrics.stats.sources наименовани" in intro:
+        if generated_count is None:
+            return [("error", "Не прочитан источник генерируемого числа библиографии")]
+        stated = generated_count
+    elif not m:
         return [("warn", "introduction.typ: не найдено указание числа источников («(N наименований)»)")]
-    stated = int(m.group(1))
+    else:
+        stated = int(m.group(1))
     if stated != len(entries):
         return [("error", f"introduction.typ: заявлено {stated} источников, в списке литературы {len(entries)}")]
     return []
@@ -200,7 +233,9 @@ def main() -> int:
         findings += check_bib_mentions(entries, corpus)
         intro = PARTS / "introduction.typ"
         if intro.exists():
-            findings += check_bib_count(intro.read_text(encoding="utf-8"), entries)
+            metrics_path = ROOT / "generated/metrics.json"
+            count = json.loads(metrics_path.read_text())["stats"]["sources"] if metrics_path.exists() else None
+            findings += check_bib_count(intro.read_text(encoding="utf-8"), entries, count)
     else:
         findings.append(("error", "нет файла bibliography.typ"))
 

@@ -20,17 +20,20 @@
 
 // Шкала 50–100 % шириной w (см)
 #let w = 8.5
-#let x(v) = (v - 50) / 50 * w
 #let fmt(v) = {
   let t = str(calc.round(v, digits: 1))
   (if t.contains(".") { t } else { t + ".0" }).replace(".", ",")
 }
 
-#canvas(length: 1cm, {
+#context canvas(length: 1cm, {
   import draw: *
   let n = rows.len()
   let step = 0.52
   let top = n * step
+  // Полная самая длинная подпись определяет левую колонку холста.
+  let label-width = calc.max(..rows.map(r => measure(text(size: 9.5pt)[#r.at(0)]).width))
+  let plot-start = label-width / 1cm + 0.3
+  let x(v) = plot-start + (v - 50) / 50 * w
   for v in (50, 60, 70, 80, 90, 100) {
     line((x(v), -0.1), (x(v), top), stroke: 0.4pt + grid-ink)
     content((x(v), -0.35), text(size: 9pt, fill: muted)[#v~%])
@@ -38,7 +41,7 @@
   for (i, r) in rows.enumerate() {
     let (name, full, hard) = r
     let y = top - (i + 0.5) * step
-    content((-0.15, y), anchor: "east", text(size: 9.5pt)[#name])
+    content((0.15, y), anchor: "west", box(width: label-width, align(right, text(size: 9.5pt)[#name])))
     line((x(hard), y), (x(full), y), stroke: 1.6pt + bar-alt)
     circle((x(hard), y), radius: 0.11, fill: white, stroke: 1.4pt + bar-main)
     circle((x(full), y), radius: 0.11, fill: bar-main, stroke: none)

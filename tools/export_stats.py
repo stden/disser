@@ -25,7 +25,7 @@ OUT = ROOT / "typst" / "stats.json"
 
 def query_document() -> dict:
     """Числа, которые диссертация сама публикует в метаданных <disser-stats>."""
-    command = ["typst", "query", str(ENTRY), "<disser-stats>", "--field", "value", "--one"]
+    command = ["typst", "eval", "query(<disser-stats>).first().value", "--root", str(ROOT), "--in", str(ENTRY)]
     result = subprocess.run(command, capture_output=True, text=True)
     if result.returncode != 0:
         sys.exit(f"typst query завершился с ошибкой:\n{result.stderr}")

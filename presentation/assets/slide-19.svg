@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="606" viewBox="-28 -28 1256 606">
+<rect x="15" y="40" width="360" height="330" rx="18" fill="#EEF3F4" stroke="#EEF3F4" stroke-width="2"/>
+<text x="45" y="100" font-family="Arial" font-size="35" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="45" dy="0">01</tspan></text>
+<text x="45" y="175" font-family="Arial" font-size="38" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="45" dy="0">Теория</tspan></text>
+<text x="45" y="235" font-family="Arial" font-size="24" font-weight="400" fill="#526678" text-anchor="start"><tspan x="45" dy="0">5 утверждений</tspan><tspan x="45" dy="30.0">3 леммы</tspan><tspan x="45" dy="30.0">Явные предпосылки</tspan></text>
+<rect x="420" y="40" width="360" height="330" rx="18" fill="#E3F1EE" stroke="#E3F1EE" stroke-width="2"/>
+<text x="450" y="100" font-family="Arial" font-size="35" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="450" dy="0">02</tspan></text>
+<text x="450" y="175" font-family="Arial" font-size="38" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="450" dy="0">Стенд</tspan></text>
+<text x="450" y="235" font-family="Arial" font-size="24" font-weight="400" fill="#526678" text-anchor="start"><tspan x="450" dy="0">264 прогона ИИ-агента</tspan><tspan x="450" dy="30.0">Сохранённые программы</tspan><tspan x="450" dy="30.0">Повторная оценка</tspan></text>
+<rect x="825" y="40" width="360" height="330" rx="18" fill="#F9EAE5" stroke="#F9EAE5" stroke-width="2"/>
+<text x="855" y="100" font-family="Arial" font-size="35" font-weight="700" fill="#D75C4A" text-anchor="start"><tspan x="855" dy="0">03</tspan></text>
+<text x="855" y="175" font-family="Arial" font-size="38" font-weight="700" fill="#D75C4A" text-anchor="start"><tspan x="855" dy="0">Пилот</tspan></text>
+<text x="855" y="235" font-family="Arial" font-size="24" font-weight="400" fill="#526678" text-anchor="start"><tspan x="855" dy="0">Один учебный проект</tspan><tspan x="855" dy="30.0">Связанные артефакты</tspan><tspan x="855" dy="30.0">Автоматические проверки</tspan></text>
+<rect x="15" y="415" width="1170" height="115" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="600" y="460" font-family="Arial" font-size="31" font-weight="700" fill="#137D82" text-anchor="middle"><tspan x="600" dy="0">Локальный стенд готов к воспроизведению</tspan></text>
+<text x="600" y="503" font-family="Arial" font-size="25" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="600" dy="0">Дальнейшая проверка: независимые команды и контролируемые сравнения</tspan></text>
+</svg>
