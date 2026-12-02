@@ -1,0 +1,25 @@
+\babel@toc {russian}{}\relax 
+\contentsline {section}{Список сокращений}{4}{section*.2}%
+\contentsline {section}{Введение}{5}{section*.3}%
+\contentsline {section}{\numberline {1.\relax }Анализ моделей и методов компьютерной поддержки взаимодействия эксперта и программиста}{10}{section.1}%
+\contentsline {subsection}{\numberline {1.1.\relax }Предпосылки и драйверы компьютерной поддержки совместной работы}{10}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2.\relax }Языково-ориентированное программирование как основа согласования знаний}{10}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3.\relax }Анализ существующих моделей и инструментов взаимодействия}{12}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4.\relax }Постановка задачи исследования}{13}{subsection.1.4}%
+\contentsline {section}{\numberline {2.\relax }Модель представления знаний и согласования артефактов}{15}{section.2}%
+\contentsline {subsection}{\numberline {2.1.\relax }Требования к модели компьютерной поддержки}{15}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2.\relax }Многоуровневая модель представления знаний}{16}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3.\relax }Модель жизненного цикла артефактов}{17}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4.\relax }Формальные преобразования и проверка согласованности}{18}{subsection.2.4}%
+\contentsline {section}{\numberline {3.\relax }Методы проектирования предметно-ориентированных языков и инструментальной поддержки}{20}{section.3}%
+\contentsline {subsection}{\numberline {3.1.\relax }Процесс совместного проектирования DSL}{20}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2.\relax }Интеграция языковых моделей и интеллектуальных ассистентов}{21}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3.\relax }Методы верификации и тестирования}{22}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4.\relax }Методы автоматизации генерации и сопровождения}{23}{subsection.3.4}%
+\contentsline {section}{\numberline {4.\relax }Архитектура платформы поддержки и оценка эффективности}{25}{section.4}%
+\contentsline {subsection}{\numberline {4.1.\relax }Общая архитектура платформы}{25}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2.\relax }Компоненты и технологический стек}{25}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3.\relax }Процесс эксплуатации и DevOps-практики}{26}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4.\relax }Оценка эффективности}{27}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5.\relax }Направления внедрения и развития}{28}{subsection.4.5}%
+\contentsline {section}{ЗАКЛЮЧЕНИЕ}{30}{section*.8}%

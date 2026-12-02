@@ -1,0 +1,72 @@
+{
+ "steps": [
+  {
+   "filter": {
+    "table": "accidents",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2023
+     }
+    ],
+    "as": "a"
+   }
+  },
+  {
+   "group": {
+    "table": "a",
+    "by": [
+     "region",
+     "month"
+    ],
+    "agg": {
+     "dead": [
+      "sum",
+      "dead"
+     ]
+    },
+    "as": "g"
+   }
+  },
+  {
+   "derive": {
+    "table": "g",
+    "cols": {
+     "has": {
+      "op": ">",
+      "args": [
+       {
+        "col": "dead"
+       },
+       0
+      ]
+     }
+    },
+    "as": "d"
+   }
+  },
+  {
+   "group": {
+    "table": "d",
+    "by": [
+     "region"
+    ],
+    "agg": {
+     "months_with_deaths": [
+      "sum",
+      "has"
+     ]
+    },
+    "as": "r"
+   }
+  }
+ ],
+ "output": {
+  "table": "r",
+  "columns": [
+   "region",
+   "months_with_deaths"
+  ]
+ }
+}

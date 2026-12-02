@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {"filter": {"table": "accidents", "where": [{"col": "year", "op": "==", "value": 2023}], "as": "a2023"}},
+    {"group": {"table": "a2023", "by": ["region"], "agg": {"dead": ["sum", "dead"]}, "as": "deaths_by_region"}},
+    {"filter": {"table": "population", "where": [{"col": "year", "op": "==", "value": 2023}], "as": "pop2023"}},
+    {"join": {"left": "deaths_by_region", "right": "pop2023", "on": ["region"], "how": "inner", "as": "joined"}},
+    {"derive": {"table": "joined", "cols": {"dead_per_100k": {"op": "/", "args": [{"op": "*", "args": [{"col": "dead"}, 100000]}, {"col": "population"}]}}, "as": "with_rate"}},
+    {"group": {"table": "with_rate", "by": [], "agg": {"avg_rate": ["mean", "dead_per_100k"]}, "as": "avg"}},
+    {"join": {"left": "with_rate", "right": "avg", "on": [], "how": "cross", "as": "with_avg"}},
+    {"derive": {"table": "with_avg", "cols": {"is_above": {"op": "if", "args": [{"op": ">", "args": [{"col": "dead_per_100k"}, {"col": "avg_rate"}]}, 1, 0]}}, "as": "with_flag"}},
+    {"filter": {"table": "with_flag", "where": [{"col": "is_above", "op": "==", "value": 1}], "as": "above_avg"}}
+  ],
+  "output": {"table": "above_avg", "columns": ["region", "dead_per_100k"], "sort": [["dead_per_100k", "desc"]]}
+}

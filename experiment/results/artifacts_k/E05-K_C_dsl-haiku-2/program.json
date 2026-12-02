@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {"filter": {"table": "accidents", "where": [{"col": "year", "op": "==", "value": 2022}], "as": "a22"}},
+    {"group": {"table": "a22", "by": ["region"], "agg": {"dead": ["sum", "dead"]}, "as": "g22"}},
+    {"derive": {"table": "g22", "cols": {"year": 2022}, "as": "g22y"}},
+    {"join": {"left": "g22y", "right": "population", "on": ["region", "year"], "how": "inner", "as": "j22"}},
+    {"select": {"table": "j22", "columns": ["region", {"col": "dead", "as": "dead_2022"}, {"col": "population", "as": "pop_2022"}], "as": "r22"}},
+
+    {"filter": {"table": "accidents", "where": [{"col": "year", "op": "==", "value": 2023}], "as": "a23"}},
+    {"group": {"table": "a23", "by": ["region"], "agg": {"dead": ["sum", "dead"]}, "as": "g23"}},
+    {"derive": {"table": "g23", "cols": {"year": 2023}, "as": "g23y"}},
+    {"join": {"left": "g23y", "right": "population", "on": ["region", "year"], "how": "inner", "as": "j23"}},
+    {"select": {"table": "j23", "columns": ["region", {"col": "dead", "as": "dead_2023"}, {"col": "population", "as": "pop_2023"}], "as": "r23"}},
+
+    {"join": {"left": "r22", "right": "r23", "on": ["region"], "how": "inner", "as": "both"}},
+
+    {"derive": {"table": "both", "cols": {
+      "risk_2022": {"op": "/", "args": [{"col": "dead_2022"}, {"col": "pop_2022"}]},
+      "risk_2023": {"op": "/", "args": [{"col": "dead_2023"}, {"col": "pop_2023"}]}
+    }, "as": "risks"}},
+
+    {"derive": {"table": "risks", "cols": {
+      "change_pct": {"op": "change_pct", "args": [{"col": "risk_2023"}, {"col": "risk_2022"}]}
+    }, "as": "result"}},
+
+    {"select": {"table": "result", "columns": ["region", "change_pct"], "as": "output"}}
+  ],
+  "output": {"table": "output", "columns": ["region", "change_pct"]}
+}

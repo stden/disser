@@ -1,0 +1,266 @@
+{
+ "n_runs": 144,
+ "by_condition": {
+  "A_python": {
+   "n": 48,
+   "pass": 45,
+   "rate": 0.9375,
+   "ci": [
+    0.8316430233725778,
+    0.9785171568687727
+   ],
+   "outcomes": {
+    "pass": 45,
+    "wrong_rows": 2,
+    "wrong_values": 1
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 193.5,
+   "review_lines_median": 13.0,
+   "cost_median": 0.07020685,
+   "cost_total": 3.3839829,
+   "turns_median": 7.0
+  },
+  "C_dsl": {
+   "n": 48,
+   "pass": 44,
+   "rate": 0.9166666666666666,
+   "ci": [
+    0.8044643483893369,
+    0.9671167756500444
+   ],
+   "outcomes": {
+    "pass": 44,
+    "wrong_values": 3,
+    "wrong_rows": 1
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 365.0,
+   "review_lines_median": 10.0,
+   "cost_median": 0.07543,
+   "cost_total": 3.6263293,
+   "turns_median": 6.5
+  },
+  "B_spec": {
+   "n": 48,
+   "pass": 46,
+   "rate": 0.9583333333333334,
+   "ci": [
+    0.8602408885222853,
+    0.9884983479210344
+   ],
+   "outcomes": {
+    "pass": 46,
+    "wrong_rows": 2
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 803.5,
+   "review_lines_median": 49.0,
+   "cost_median": 0.1075827,
+   "cost_total": 5.3955041,
+   "turns_median": 8.0
+  }
+ },
+ "by_condition_model": {
+  "A_python|haiku": {
+   "n": 24,
+   "pass": 23,
+   "rate": 0.9583333333333334,
+   "ci": [
+    0.7975777375115778,
+    0.992606734645195
+   ],
+   "outcomes": {
+    "pass": 23,
+    "wrong_values": 1
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 234.5,
+   "review_lines_median": 23.0,
+   "cost_median": 0.0655142,
+   "cost_total": 1.5998057,
+   "turns_median": 9.0
+  },
+  "C_dsl|haiku": {
+   "n": 24,
+   "pass": 21,
+   "rate": 0.875,
+   "ci": [
+    0.6899571185214243,
+    0.9565574496068442
+   ],
+   "outcomes": {
+    "pass": 21,
+    "wrong_values": 3
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 369.5,
+   "review_lines_median": 40.5,
+   "cost_median": 0.0663899,
+   "cost_total": 1.7582241,
+   "turns_median": 9.0
+  },
+  "B_spec|haiku": {
+   "n": 24,
+   "pass": 24,
+   "rate": 1.0,
+   "ci": [
+    0.8620194241710247,
+    1.0
+   ],
+   "outcomes": {
+    "pass": 24
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 901.5,
+   "review_lines_median": 80.5,
+   "cost_median": 0.1078668,
+   "cost_total": 2.7865513,
+   "turns_median": 13.5
+  },
+  "A_python|sonnet": {
+   "n": 24,
+   "pass": 22,
+   "rate": 0.9166666666666666,
+   "ci": [
+    0.741507847985494,
+    0.9768416721570266
+   ],
+   "outcomes": {
+    "pass": 22,
+    "wrong_rows": 2
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 179.0,
+   "review_lines_median": 9.0,
+   "cost_median": 0.07276099999999999,
+   "cost_total": 1.7841772,
+   "turns_median": 5.0
+  },
+  "C_dsl|sonnet": {
+   "n": 24,
+   "pass": 23,
+   "rate": 0.9583333333333334,
+   "ci": [
+    0.7975777375115778,
+    0.992606734645195
+   ],
+   "outcomes": {
+    "pass": 23,
+    "wrong_rows": 1
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 350.5,
+   "review_lines_median": 6.0,
+   "cost_median": 0.0769176,
+   "cost_total": 1.8681052,
+   "turns_median": 5.0
+  },
+  "B_spec|sonnet": {
+   "n": 24,
+   "pass": 22,
+   "rate": 0.9166666666666666,
+   "ci": [
+    0.741507847985494,
+    0.9768416721570266
+   ],
+   "outcomes": {
+    "pass": 22,
+    "wrong_rows": 2
+   },
+   "ghost_ref": 0,
+   "review_tokens_median": 612.5,
+   "review_lines_median": 34.0,
+   "cost_median": 0.1075827,
+   "cost_total": 2.6089528,
+   "turns_median": 7.0
+  }
+ },
+ "pairs": {
+  "C_dsl vs A_python": {
+   "n_pairs": 48,
+   "only_first": 1,
+   "only_second": 2,
+   "p_mcnemar": 1.0
+  },
+  "C_dsl vs B_spec": {
+   "n_pairs": 48,
+   "only_first": 1,
+   "only_second": 3,
+   "p_mcnemar": 0.625
+  },
+  "B_spec vs A_python": {
+   "n_pairs": 48,
+   "only_first": 1,
+   "only_second": 0,
+   "p_mcnemar": 1.0
+  }
+ },
+ "by_task": {
+  "T01": {
+   "A_python": "4/4",
+   "B_spec": "4/4",
+   "C_dsl": "4/4"
+  },
+  "T02": {
+   "A_python": "4/4",
+   "B_spec": "4/4",
+   "C_dsl": "4/4"
+  },
+  "T03": {
+   "A_python": "4/4",
+   "B_spec": "4/4",
+   "C_dsl": "4/4"
+  },
+  "T04": {
+   "A_python": "4/4",
+   "B_spec": "4/4",
+   "C_dsl": "4/4"
+  },
+  "T05": {
+   "A_python": "4/4",
+   "B_spec": "4/4",
+   "C_dsl": "4/4"
+  },
+  "T06": {
+   "A_python": "4/4",
+   "B_spec": "4/4",
+   "C_dsl": "4/4"
+  },
+  "T07": {
+   "A_python": "2/4",
+   "B_spec": "2/4",
+   "C_dsl": "3/4"
+  },
+  "T08": {
+   "A_python": "3/4",
+   "B_spec": "4/4",
+   "C_dsl": "2/4"
+  },
+  "T09": {
+   "A_python": "4/4",
+   "B_spec": "4/4",
+   "C_dsl": "4/4"
+  },
+  "T10": {
+   "A_python": "4/4",
+   "B_spec": "4/4",
+   "C_dsl": "4/4"
+  },
+  "T11": {
+   "A_python": "4/4",
+   "B_spec": "4/4",
+   "C_dsl": "3/4"
+  },
+  "T12": {
+   "A_python": "4/4",
+   "B_spec": "4/4",
+   "C_dsl": "4/4"
+  }
+ },
+ "conditions": [
+  "A_python",
+  "B_spec",
+  "C_dsl"
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "steps": [
+  {
+   "filter": {
+    "table": "accidents",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2022
+     }
+    ],
+    "as": "xa"
+   }
+  },
+  {
+   "group": {
+    "table": "xa",
+    "by": [
+     "region"
+    ],
+    "agg": {
+     "dead": [
+      "sum",
+      "dead"
+     ]
+    },
+    "as": "xg"
+   }
+  },
+  {
+   "filter": {
+    "table": "population",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2022
+     }
+    ],
+    "as": "xp_f"
+   }
+  },
+  {
+   "select": {
+    "table": "xp_f",
+    "columns": [
+     "region",
+     "population"
+    ],
+    "as": "xp"
+   }
+  },
+  {
+   "join": {
+    "left": "xg",
+    "right": "xp",
+    "on": [
+     "region"
+    ],
+    "how": "inner",
+    "as": "xj"
+   }
+  },
+  {
+   "metric": {
+    "table": "xj",
+    "name": "social_risk",
+    "col": "r",
+    "as": "xm"
+   }
+  },
+  {
+   "select": {
+    "table": "xm",
+    "columns": [
+     "region",
+     {
+      "col": "r",
+      "as": "rx"
+     }
+    ],
+    "as": "x"
+   }
+  },
+  {
+   "filter": {
+    "table": "accidents",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2023
+     }
+    ],
+    "as": "za"
+   }
+  },
+  {
+   "group": {
+    "table": "za",
+    "by": [
+     "region"
+    ],
+    "agg": {
+     "dead": [
+      "sum",
+      "dead"
+     ]
+    },
+    "as": "zg"
+   }
+  },
+  {
+   "filter": {
+    "table": "population",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2023
+     }
+    ],
+    "as": "zp_f"
+   }
+  },
+  {
+   "select": {
+    "table": "zp_f",
+    "columns": [
+     "region",
+     "population"
+    ],
+    "as": "zp"
+   }
+  },
+  {
+   "join": {
+    "left": "zg",
+    "right": "zp",
+    "on": [
+     "region"
+    ],
+    "how": "inner",
+    "as": "zj"
+   }
+  },
+  {
+   "metric": {
+    "table": "zj",
+    "name": "social_risk",
+    "col": "r",
+    "as": "zm"
+   }
+  },
+  {
+   "select": {
+    "table": "zm",
+    "columns": [
+     "region",
+     {
+      "col": "r",
+      "as": "rz"
+     }
+    ],
+    "as": "z"
+   }
+  },
+  {
+   "join": {
+    "left": "x",
+    "right": "z",
+    "on": [
+     "region"
+    ],
+    "how": "inner",
+    "as": "j"
+   }
+  },
+  {
+   "derive": {
+    "table": "j",
+    "cols": {
+     "change_pct": {
+      "op": "change_pct",
+      "args": [
+       {
+        "col": "rz"
+       },
+       {
+        "col": "rx"
+       }
+      ]
+     }
+    },
+    "as": "d"
+   }
+  }
+ ],
+ "output": {
+  "table": "d",
+  "columns": [
+   "region",
+   "change_pct"
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+  "steps": [
+    {
+      "group": {
+        "table": "accidents",
+        "by": ["region"],
+        "agg": {
+          "total_dead": ["sum", "dead"],
+          "total_injured": ["sum", "injured"]
+        },
+        "as": "grouped"
+      }
+    },
+    {
+      "derive": {
+        "table": "grouped",
+        "cols": {
+          "total_casualties": {
+            "op": "+",
+            "args": [{"col": "total_dead"}, {"col": "total_injured"}]
+          },
+          "severity_index": {
+            "op": "round",
+            "args": [
+              {
+                "op": "*",
+                "args": [
+                  {"op": "/", "args": [{"col": "total_dead"}, {"col": "total_casualties"}]},
+                  100
+                ]
+              },
+              1
+            ]
+          }
+        },
+        "as": "calculated"
+      }
+    },
+    {
+      "filter": {
+        "table": "calculated",
+        "where": [
+          {"col": "total_casualties", "op": ">", "value": 0}
+        ],
+        "as": "filtered"
+      }
+    },
+    {
+      "select": {
+        "table": "filtered",
+        "columns": ["region", "severity_index"],
+        "as": "result"
+      }
+    }
+  ],
+  "output": {
+    "table": "result",
+    "columns": ["region", "severity_index"]
+  }
+}

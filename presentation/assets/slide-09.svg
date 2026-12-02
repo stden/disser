@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="606" viewBox="-28 -28 1256 606">
+<rect x="35" y="5" width="215" height="58" rx="18" fill="#EEF3F4" stroke="#EEF3F4" stroke-width="2"/>
+<text x="142" y="43" font-family="Times New Roman" font-size="25" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="142" dy="0">T = 10 000</tspan></text>
+<rect x="340" y="5" width="215" height="58" rx="18" fill="#EEF3F4" stroke="#EEF3F4" stroke-width="2"/>
+<text x="447" y="43" font-family="Times New Roman" font-size="25" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="447" dy="0">q₀ = 100</tspan></text>
+<rect x="645" y="5" width="215" height="58" rx="18" fill="#EEF3F4" stroke="#EEF3F4" stroke-width="2"/>
+<text x="752" y="43" font-family="Times New Roman" font-size="25" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="752" dy="0">q₁ = 200</tspan></text>
+<rect x="950" y="5" width="215" height="58" rx="18" fill="#EEF3F4" stroke="#EEF3F4" stroke-width="2"/>
+<text x="1057" y="43" font-family="Times New Roman" font-size="25" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="1057" dy="0">Q = 10 000</tspan></text>
+<text x="600" y="91" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="600" dy="0">Контрольные расчётные точки T − 1, T, T + 1</tspan></text>
+<rect x="505" y="95" width="150" height="350" rx="18" fill="#F9EAE5" stroke="#F9EAE5" stroke-width="2"/>
+<polyline points="130,376 1035,376" fill="none" stroke="#D4DEE3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="105" y="385" font-family="Arial" font-size="24" font-weight="400" fill="#526678" text-anchor="end"><tspan x="105" dy="0">100</tspan></text>
+<polyline points="130,150 1035,150" fill="none" stroke="#D4DEE3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="105" y="159" font-family="Arial" font-size="24" font-weight="400" fill="#526678" text-anchor="end"><tspan x="105" dy="0">200</tspan></text>
+<polyline points="130,425 1075,425" fill="none" stroke="#526678" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="1075.0,425.0 1061.5,431.5 1061.5,418.5" fill="#526678"/>
+<polyline points="130,425 130,93" fill="none" stroke="#526678" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="130.0,93.0 136.5,106.5 123.5,106.5" fill="#526678"/>
+<text x="135" y="92" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="start"><tspan x="135" dy="0">Бонус</tspan></text>
+<polyline points="210,378.26 580,150.0 950,150.0" fill="none" stroke="#137D82" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="210,378.26 580,376.0 950,150.0" fill="none" stroke="#142D45" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<circle cx="210" cy="378.26" r="10" fill="#142D45" stroke="#142D45" stroke-width="3"/>
+<circle cx="580" cy="376.0" r="10" fill="#142D45" stroke="#142D45" stroke-width="3"/>
+<circle cx="950" cy="150.0" r="10" fill="#142D45" stroke="#142D45" stroke-width="3"/>
+<text x="210" y="350" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="210" dy="0">99</tspan></text>
+<circle cx="580" cy="150" r="12" fill="#137D82" stroke="#137D82" stroke-width="3"/>
+<rect x="610" y="105" width="235" height="62" rx="18" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2"/>
+<text x="630" y="147" font-family="Arial" font-size="31" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="630" dy="0">≥  →  200</tspan></text>
+<rect x="610" y="327" width="235" height="62" rx="18" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2"/>
+<text x="630" y="370" font-family="Arial" font-size="31" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="630" dy="0">&gt;  →  100</tspan></text>
+<text x="210" y="463" font-family="Times New Roman" font-size="26" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="210" dy="0">T − 1</tspan></text>
+<text x="580" y="463" font-family="Times New Roman" font-size="26" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="580" dy="0">T</tspan></text>
+<text x="950" y="463" font-family="Times New Roman" font-size="26" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="950" dy="0">T + 1</tspan></text>
+<text x="600" y="523" font-family="Arial" font-size="25" font-weight="400" fill="#D75C4A" text-anchor="middle"><tspan x="600" dy="0">В частичной <tspan font-family="Times New Roman" font-style="italic">σ<tspan baseline-shift="sub" font-size="65%">0</tspan></tspan> равенство открыто: обе интерпретации допустимы</tspan></text>
+</svg>

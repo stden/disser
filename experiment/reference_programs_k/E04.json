@@ -1,0 +1,136 @@
+{
+ "steps": [
+  {
+   "filter": {
+    "table": "accidents",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2023
+     }
+    ],
+    "as": "a"
+   }
+  },
+  {
+   "filter": {
+    "table": "a",
+    "where": [
+     {
+      "col": "month",
+      "op": "in_set",
+      "value": "summer"
+     }
+    ],
+    "as": "s_a"
+   }
+  },
+  {
+   "group": {
+    "table": "s_a",
+    "by": [
+     "region"
+    ],
+    "agg": {
+     "dead": [
+      "sum",
+      "dead"
+     ],
+     "injured": [
+      "sum",
+      "injured"
+     ]
+    },
+    "as": "s_g"
+   }
+  },
+  {
+   "metric": {
+    "table": "s_g",
+    "name": "severity",
+    "col": "severity_summer",
+    "as": "s_m"
+   }
+  },
+  {
+   "select": {
+    "table": "s_m",
+    "columns": [
+     "region",
+     "severity_summer"
+    ],
+    "as": "s"
+   }
+  },
+  {
+   "filter": {
+    "table": "a",
+    "where": [
+     {
+      "col": "month",
+      "op": "in_set",
+      "value": "winter"
+     }
+    ],
+    "as": "w_a"
+   }
+  },
+  {
+   "group": {
+    "table": "w_a",
+    "by": [
+     "region"
+    ],
+    "agg": {
+     "dead": [
+      "sum",
+      "dead"
+     ],
+     "injured": [
+      "sum",
+      "injured"
+     ]
+    },
+    "as": "w_g"
+   }
+  },
+  {
+   "metric": {
+    "table": "w_g",
+    "name": "severity",
+    "col": "severity_winter",
+    "as": "w_m"
+   }
+  },
+  {
+   "select": {
+    "table": "w_m",
+    "columns": [
+     "region",
+     "severity_winter"
+    ],
+    "as": "w"
+   }
+  },
+  {
+   "join": {
+    "left": "s",
+    "right": "w",
+    "on": [
+     "region"
+    ],
+    "how": "inner",
+    "as": "j"
+   }
+  }
+ ],
+ "output": {
+  "table": "j",
+  "columns": [
+   "region",
+   "severity_summer",
+   "severity_winter"
+  ]
+ }
+}

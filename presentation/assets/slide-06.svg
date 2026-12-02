@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="606" viewBox="-28 -28 1256 606">
+<text x="600" y="35" font-family="Times New Roman" font-size="37" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="600" dy="0">M = ⟨<tspan font-family="Times New Roman" font-style="italic">L<tspan baseline-shift="sub" font-size="65%">D</tspan></tspan>, <tspan font-family="Times New Roman" font-style="italic">L<tspan baseline-shift="sub" font-size="65%">P</tspan></tspan>, <tspan font-family="Times New Roman" font-style="italic">L<tspan baseline-shift="sub" font-size="65%">S</tspan></tspan>, Φ, Ψ⟩</tspan></text>
+<rect x="105" y="65" width="880" height="85" rx="18" fill="#E3F1EE" stroke="#E3F1EE" stroke-width="2"/>
+<text x="140" y="123" font-family="Times New Roman" font-size="40" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="140" dy="0"><tspan font-family="Times New Roman" font-style="italic">L<tspan baseline-shift="sub" font-size="65%">D</tspan></tspan></tspan></text>
+<text x="295" y="99" font-family="Arial" font-size="29" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="295" dy="0">Предметные понятия</tspan></text>
+<text x="295" y="132" font-family="Arial" font-size="22" font-weight="400" fill="#526678" text-anchor="start"><tspan x="295" dy="0">Клиент · покупка · политика</tspan></text>
+<rect x="105" y="165" width="880" height="85" rx="18" fill="#F9EAE5" stroke="#F9EAE5" stroke-width="2"/>
+<text x="140" y="223" font-family="Times New Roman" font-size="40" font-weight="700" fill="#D75C4A" text-anchor="start"><tspan x="140" dy="0"><tspan font-family="Times New Roman" font-style="italic">L<tspan baseline-shift="sub" font-size="65%">P</tspan></tspan></tspan></text>
+<text x="295" y="199" font-family="Arial" font-size="29" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="295" dy="0">Сценарии P и навыки K</tspan></text>
+<text x="295" y="232" font-family="Arial" font-size="22" font-weight="400" fill="#526678" text-anchor="start"><tspan x="295" dy="0">Цели · условия · контракты действий</tspan></text>
+<rect x="105" y="265" width="880" height="85" rx="18" fill="#EEF3F4" stroke="#EEF3F4" stroke-width="2"/>
+<text x="140" y="323" font-family="Times New Roman" font-size="40" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="140" dy="0"><tspan font-family="Times New Roman" font-style="italic">L<tspan baseline-shift="sub" font-size="65%">S</tspan></tspan></tspan></text>
+<text x="295" y="299" font-family="Arial" font-size="29" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="295" dy="0">Программные конструкции</tspan></text>
+<text x="295" y="332" font-family="Arial" font-size="22" font-weight="400" fill="#526678" text-anchor="start"><tspan x="295" dy="0">Типы · шаблоны · интерпретаторы</tspan></text>
+<rect x="105" y="365" width="880" height="85" rx="18" fill="#E3F1EE" stroke="#E3F1EE" stroke-width="2"/>
+<text x="140" y="423" font-family="Times New Roman" font-size="40" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="140" dy="0">Art</tspan></text>
+<text x="295" y="399" font-family="Arial" font-size="29" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="295" dy="0">Программные артефакты</tspan></text>
+<text x="295" y="432" font-family="Arial" font-size="22" font-weight="400" fill="#526678" text-anchor="start"><tspan x="295" dy="0">Код · тесты · документация</tspan></text>
+<polyline points="550,165 550,150" fill="none" stroke="#137D82" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="550.0,150.0 556.5,163.5 543.5,163.5" fill="#137D82"/>
+<text x="1030" y="164" font-family="Times New Roman" font-size="28" font-weight="400" fill="#137D82" text-anchor="start"><tspan x="1030" dy="0"><tspan font-family="Times New Roman" font-style="italic">Φ<tspan baseline-shift="sub" font-size="65%">D</tspan></tspan></tspan></text>
+<polyline points="550,265 550,250" fill="none" stroke="#137D82" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="550.0,250.0 556.5,263.5 543.5,263.5" fill="#137D82"/>
+<text x="1030" y="264" font-family="Times New Roman" font-size="28" font-weight="400" fill="#137D82" text-anchor="start"><tspan x="1030" dy="0"><tspan font-family="Times New Roman" font-style="italic">Φ<tspan baseline-shift="sub" font-size="65%">P</tspan></tspan></tspan></text>
+<polyline points="550,365 550,350" fill="none" stroke="#137D82" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="550.0,350.0 556.5,363.5 543.5,363.5" fill="#137D82"/>
+<text x="1030" y="364" font-family="Times New Roman" font-size="28" font-weight="400" fill="#137D82" text-anchor="start"><tspan x="1030" dy="0"><tspan font-family="Times New Roman" font-style="italic">Φ<tspan baseline-shift="sub" font-size="65%">S</tspan></tspan></tspan></text>
+<rect x="105" y="475" width="1000" height="60" rx="18" fill="#142D45" stroke="#142D45" stroke-width="2"/>
+<text x="605" y="515" font-family="Times New Roman" font-size="29" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="605" dy="0"><tspan font-family="Times New Roman" font-style="italic">L<tspan baseline-shift="sub" font-size="65%">P</tspan></tspan> = P ∪ K,  P ∩ K = ∅   ·   Ψ: версии и происхождение</tspan></text>
+</svg>

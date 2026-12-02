@@ -1,0 +1,50 @@
+{
+  "steps": [
+    {
+      "filter": {
+        "table": "accidents",
+        "where": [{"col": "year", "op": "==", "value": 2023}],
+        "as": "a2023"
+      }
+    },
+    {
+      "group": {
+        "table": "a2023",
+        "by": ["region"],
+        "agg": {
+          "dead": ["sum", "dead"]
+        },
+        "as": "deaths"
+      }
+    },
+    {
+      "filter": {
+        "table": "population",
+        "where": [{"col": "year", "op": "==", "value": 2023}],
+        "as": "pop2023"
+      }
+    },
+    {
+      "join": {
+        "left": "deaths",
+        "right": "pop2023",
+        "on": ["region"],
+        "how": "inner",
+        "as": "joined"
+      }
+    },
+    {
+      "metric": {
+        "table": "joined",
+        "name": "social_risk",
+        "as": "with_risk"
+      }
+    }
+  ],
+  "output": {
+    "table": "with_risk",
+    "columns": ["region", "social_risk"],
+    "sort": [["social_risk", "desc"], ["region", "asc"]],
+    "limit": 5
+  }
+}
