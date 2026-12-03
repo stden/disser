@@ -1,5 +1,5 @@
 // «Лестница абстракции»: соотношение «что» и «как» (схематично, раздел 1.6).
-#import "@preview/cetz:0.3.4": canvas, draw
+#import "@preview/cetz:0.5.3": canvas, draw
 #import "style.typ": fig-page, ink, muted, grid-ink, bar-main, bar-alt, accent
 
 #show: fig-page

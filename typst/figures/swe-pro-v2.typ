@@ -1,6 +1,6 @@
 // Диаграмма «гантели»: SWE-Bench Pro V2 (Scale AI, 22.09.2026), полный набор и подмножество HARD.
 // Данные: labs.scale.com/leaderboard/swe_bench_pro_public_v2 (дата обращения 03.10.2026).
-#import "@preview/cetz:0.3.4": canvas, draw
+#import "@preview/cetz:0.5.3": canvas, draw
 #import "style.typ": fig-page, ink, muted, grid-ink, bar-main, bar-alt
 
 #show: fig-page

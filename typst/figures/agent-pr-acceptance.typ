@@ -1,6 +1,6 @@
 // Доля принятых запросов на изменение: люди и кодовые агенты.
 // Данные: Li, Zhang, Hassan, arXiv:2507.15003 v1, табл. 5 (подмножество AIDev-pop, репозитории >500 звёзд).
-#import "@preview/cetz:0.3.4": canvas, draw
+#import "@preview/cetz:0.5.3": canvas, draw
 #import "style.typ": fig-page, ink, muted, grid-ink, bar-main, bar-alt
 
 #show: fig-page

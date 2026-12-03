@@ -1,5 +1,5 @@
 // Схема: спектр формализации канала «намерение → код» и уровни SDD по Б. Бёккелер.
-#import "@preview/cetz:0.3.4": canvas, draw
+#import "@preview/cetz:0.5.3": canvas, draw
 #import "style.typ": fig-page, ink, muted, soft, accent, bar-main, bar-alt
 
 #show: fig-page

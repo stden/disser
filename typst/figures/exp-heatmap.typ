@@ -1,5 +1,5 @@
 // Тепловая карта результатов эксперимента по задачам: число правильных решений из 4 (2 модели × 2 повтора).
-#import "@preview/cetz:0.3.4": canvas, draw
+#import "@preview/cetz:0.5.3": canvas, draw
 #import "style.typ": fig-page, ink, muted
 
 #show: fig-page

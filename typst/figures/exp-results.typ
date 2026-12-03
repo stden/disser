@@ -1,6 +1,6 @@
 // Диаграмма итогов вычислительного эксперимента (данные — experiment/analyze.py).
 // а) историческая корректность; б) объём артефактов и отдельное post-hoc перекодирование.
-#import "@preview/cetz:0.3.4": canvas, draw
+#import "@preview/cetz:0.5.3": canvas, draw
 #import "style.typ": fig-page, ink, muted, grid-ink, bar-main, bar-alt, accent
 
 #show: fig-page

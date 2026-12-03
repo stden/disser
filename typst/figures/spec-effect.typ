@@ -1,7 +1,7 @@
 // Диаграмма: влияние полноты спецификации на результат агента.
 // (а) абляция SWE-Bench Pro (Deng et al., 2025, табл. 3; лимит 50 ходов и 2 долл.);
 // (б) разрыв суждения HiL-Bench (Trinh et al., 2026): диапазоны по фронтирным моделям.
-#import "@preview/cetz:0.3.4": canvas, draw
+#import "@preview/cetz:0.5.3": canvas, draw
 #import "style.typ": fig-page, ink, muted, grid-ink, bar-main, bar-alt
 
 #show: fig-page

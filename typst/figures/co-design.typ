@@ -1,5 +1,5 @@
 // Совместное проектирование ПОЯ: роли эксперта, программиста, ИИ-ассистента и платформы по шагам (разделы 3.1–3.2).
-#import "@preview/cetz:0.3.4": canvas, draw
+#import "@preview/cetz:0.5.3": canvas, draw
 #import "style.typ": fig-page, ink, muted, soft, accent, bar-main, grid-ink
 
 #show: fig-page

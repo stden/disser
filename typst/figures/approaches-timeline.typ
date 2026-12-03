@@ -1,5 +1,5 @@
 // Хронология: сближение траекторий языковых средств и ИИ (раздел 1.12).
-#import "@preview/cetz:0.3.4": canvas, draw
+#import "@preview/cetz:0.5.3": canvas, draw
 #import "style.typ": fig-page, ink, muted, grid-ink, soft, accent, bar-main, bar-alt
 
 #show: fig-page
