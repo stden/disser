@@ -1,0 +1,62 @@
+{
+  "steps": [
+    {
+      "filter": {
+        "table": "accidents",
+        "where": [{"col": "year", "op": "==", "value": 2023}],
+        "as": "accidents_2023"
+      }
+    },
+    {
+      "group": {
+        "table": "accidents_2023",
+        "by": ["region"],
+        "agg": {"accidents": ["sum", "accidents"]},
+        "as": "accidents_by_region"
+      }
+    },
+    {
+      "filter": {
+        "table": "population",
+        "where": [{"col": "year", "op": "==", "value": 2023}],
+        "as": "population_2023"
+      }
+    },
+    {
+      "join": {
+        "left": "accidents_by_region",
+        "right": "population_2023",
+        "on": ["region"],
+        "how": "left",
+        "as": "data_with_population"
+      }
+    },
+    {
+      "filter": {
+        "table": "data_with_population",
+        "where": [{"col": "population", "op": "above_threshold", "value": "large_region"}],
+        "as": "large_regions"
+      }
+    },
+    {
+      "metric": {
+        "table": "large_regions",
+        "name": "accident_rate",
+        "col": "accident_rate",
+        "as": "with_metric"
+      }
+    },
+    {
+      "select": {
+        "table": "with_metric",
+        "columns": ["region", "accident_rate"],
+        "as": "result"
+      }
+    }
+  ],
+  "output": {
+    "table": "result",
+    "columns": ["region", "accident_rate"],
+    "sort": [["accident_rate", "desc"], ["region", "asc"]]
+  }
+}

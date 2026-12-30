@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="606" viewBox="-28 -28 1256 606">
+<rect x="135" y="75" width="930" height="340" rx="18" fill="#EEF3F4" stroke="#D4DEE3" stroke-width="2"/>
+<text x="165" y="120" font-family="Arial" font-size="24" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="165" dy="0">АПРОБИРОВАННОЕ ЯДРО</tspan></text>
+<rect x="165" y="150" width="390" height="105" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<rect x="165" y="150" width="7" height="105" rx="3" fill="#137D82" stroke="#137D82" stroke-width="2"/>
+<text x="192" y="193" font-family="Arial" font-size="30" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="192" dy="0">Git + спецификации</tspan></text>
+<text x="192" y="233" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="start"><tspan x="192" dy="0">Источники и версии</tspan></text>
+<rect x="655" y="150" width="390" height="105" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<rect x="655" y="150" width="7" height="105" rx="3" fill="#137D82" stroke="#137D82" stroke-width="2"/>
+<text x="682" y="193" font-family="Arial" font-size="30" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="682" dy="0">Регенератор</tspan></text>
+<text x="682" y="233" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="start"><tspan x="682" dy="0">Детерминированные проекции</tspan></text>
+<rect x="165" y="285" width="390" height="105" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<rect x="165" y="285" width="7" height="105" rx="3" fill="#137D82" stroke="#137D82" stroke-width="2"/>
+<text x="192" y="328" font-family="Arial" font-size="30" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="192" dy="0">Проверки</tspan></text>
+<text x="192" y="368" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="start"><tspan x="192" dy="0">Дрейф · правила · сценарии</tspan></text>
+<rect x="655" y="285" width="390" height="105" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<rect x="655" y="285" width="7" height="105" rx="3" fill="#137D82" stroke="#137D82" stroke-width="2"/>
+<text x="682" y="328" font-family="Arial" font-size="30" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="682" dy="0">Typst + MCP</tspan></text>
+<text x="682" y="368" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="start"><tspan x="682" dy="0">Документ · операции агента</tspan></text>
+<polyline points="555,200 655,200" fill="none" stroke="#137D82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="655.0,200.0 641.5,206.5 641.5,193.5" fill="#137D82"/>
+<polyline points="850,255 850,285" fill="none" stroke="#137D82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="850.0,285.0 843.5,271.5 856.5,271.5" fill="#137D82"/>
+<polyline points="655,335 555,335" fill="none" stroke="#137D82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="555.0,335.0 568.5,328.5 568.5,341.5" fill="#137D82"/>
+<polyline points="360,285 360,255" fill="none" stroke="#137D82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="360.0,255.0 366.5,268.5 353.5,268.5" fill="#137D82"/>
+<rect x="15" y="465" width="370" height="65" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="200" y="506" font-family="Arial" font-size="26" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="200" dy="0">Хранилище</tspan></text>
+<rect x="415" y="465" width="370" height="65" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="600" y="506" font-family="Arial" font-size="26" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="600" dy="0">Правила и события</tspan></text>
+<rect x="815" y="465" width="370" height="65" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="1000" y="506" font-family="Arial" font-size="26" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="1000" dy="0">Развёртывание</tspan></text>
+<polyline points="200,415 200,465" fill="none" stroke="#526678" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<polygon points="200.0,465.0 193.5,451.5 206.5,451.5" fill="#526678"/>
+<polyline points="600,415 600,465" fill="none" stroke="#526678" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<polygon points="600.0,465.0 593.5,451.5 606.5,451.5" fill="#526678"/>
+<polyline points="1000,415 1000,465" fill="none" stroke="#526678" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<polygon points="1000.0,465.0 993.5,451.5 1006.5,451.5" fill="#526678"/>
+<text x="600" y="38" font-family="Arial" font-size="26" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="600" dy="0">Ядро сохраняет единые источники, адаптеры сменяются за портами</tspan></text>
+</svg>

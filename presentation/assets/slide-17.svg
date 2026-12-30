@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="606" viewBox="-28 -28 1256 606">
+<text x="15" y="125" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="15" dy="0">ADSL-K · JSON</tspan></text>
+<rect x="375" y="95" width="650.53125" height="64" rx="10" fill="#142D45" stroke="#142D45" stroke-width="2"/>
+<text x="1042.53125" y="139" font-family="Arial" font-size="35" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="1042.53125" dy="0">385,5</tspan></text>
+<text x="15" y="258" font-family="Arial" font-size="28" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="15" dy="0">ADSL-K · текст</tspan></text>
+<rect x="375" y="228" width="141.75" height="64" rx="10" fill="#137D82" stroke="#137D82" stroke-width="2"/>
+<text x="533.75" y="272" font-family="Arial" font-size="35" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="533.75" dy="0">84</tspan></text>
+<text x="15" y="452" font-family="Arial" font-size="28" font-weight="700" fill="#526678" text-anchor="start"><tspan x="15" dy="0">Python + глоссарий</tspan></text>
+<rect x="375" y="422" width="405.0" height="64" rx="10" fill="#526678" stroke="#526678" stroke-width="2"/>
+<text x="797.0" y="466" font-family="Arial" font-size="35" font-weight="700" fill="#526678" text-anchor="start"><tspan x="797.0" dy="0">240</tspan></text>
+<polyline points="1110,130 1140,130 1140,260 1110,260" fill="none" stroke="#D75C4A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="1110.0,260.0 1123.5,253.5 1123.5,266.5" fill="#D75C4A"/>
+<text x="600" y="40" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="600" dy="0">Медиана числа лексем программы</tspan></text>
+<rect x="250" y="319" width="900" height="56" rx="18" fill="#F9EAE5" stroke="#F9EAE5" stroke-width="2"/>
+<text x="700" y="355" font-family="Arial" font-size="22" font-weight="700" fill="#D75C4A" text-anchor="middle"><tspan x="700" dy="0">Те же 40 сохранённых программ · последующее перекодирование</tspan></text>
+<text x="600" y="535" font-family="Arial" font-size="25" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="600" dy="0">Измерена запись программы; история прогонов не изменена</tspan></text>
+</svg>

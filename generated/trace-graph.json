@@ -1,0 +1,2127 @@
+{
+  "edges": [
+    {
+      "kind": "metric",
+      "source": "document.structure",
+      "target": "metric.document.figures"
+    },
+    {
+      "kind": "metric",
+      "source": "document.structure",
+      "target": "metric.document.pages"
+    },
+    {
+      "kind": "metric",
+      "source": "document.structure",
+      "target": "metric.document.sources"
+    },
+    {
+      "kind": "metric",
+      "source": "document.structure",
+      "target": "metric.document.tables"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "chapter.1"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "chapter.2"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "chapter.3"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "chapter.4"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "source:document.appendix"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "source:document.autoref"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "source:document.bibliography"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "source:document.checks"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "source:document.conclusion"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "source:document.figures"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "source:document.general"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "source:document.intro"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "source:document.main"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "source:document.metadata"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "source:document.stats_export"
+    },
+    {
+      "kind": "source",
+      "source": "document.structure",
+      "target": "source:document.template"
+    },
+    {
+      "kind": "chapter",
+      "source": "formal.m",
+      "target": "chapter.2"
+    },
+    {
+      "kind": "source",
+      "source": "formal.m",
+      "target": "source:formal.model"
+    },
+    {
+      "kind": "chapter",
+      "source": "formal.skill",
+      "target": "chapter.2"
+    },
+    {
+      "kind": "source",
+      "source": "formal.skill",
+      "target": "source:formal.model"
+    },
+    {
+      "kind": "chapter",
+      "source": "method.generate",
+      "target": "chapter.3"
+    },
+    {
+      "kind": "requires",
+      "source": "method.generate",
+      "target": "formal.skill"
+    },
+    {
+      "kind": "requires",
+      "source": "method.generate",
+      "target": "proof.l1"
+    },
+    {
+      "kind": "requires",
+      "source": "method.generate",
+      "target": "proof.p5"
+    },
+    {
+      "kind": "source",
+      "source": "method.generate",
+      "target": "source:method.generate"
+    },
+    {
+      "kind": "chapter",
+      "source": "method.guard",
+      "target": "chapter.3"
+    },
+    {
+      "kind": "requires",
+      "source": "method.guard",
+      "target": "proof.p5"
+    },
+    {
+      "kind": "source",
+      "source": "method.guard",
+      "target": "source:document.appendix"
+    },
+    {
+      "kind": "source",
+      "source": "method.guard",
+      "target": "source:method.guard"
+    },
+    {
+      "kind": "source",
+      "source": "metric.compact.json",
+      "target": "source:study.compactness"
+    },
+    {
+      "kind": "study",
+      "source": "metric.compact.json",
+      "target": "study.compactness"
+    },
+    {
+      "kind": "source",
+      "source": "metric.compact.reference",
+      "target": "source:study.compactness"
+    },
+    {
+      "kind": "study",
+      "source": "metric.compact.reference",
+      "target": "study.compactness"
+    },
+    {
+      "kind": "source",
+      "source": "metric.compact.text",
+      "target": "source:study.compactness"
+    },
+    {
+      "kind": "study",
+      "source": "metric.compact.text",
+      "target": "study.compactness"
+    },
+    {
+      "kind": "source",
+      "source": "metric.document.figures",
+      "target": "source:document.stats"
+    },
+    {
+      "kind": "source",
+      "source": "metric.document.pages",
+      "target": "source:document.stats"
+    },
+    {
+      "kind": "source",
+      "source": "metric.document.sources",
+      "target": "source:document.stats"
+    },
+    {
+      "kind": "source",
+      "source": "metric.document.tables",
+      "target": "source:document.stats"
+    },
+    {
+      "kind": "source",
+      "source": "metric.sensitivity.both.dsl",
+      "target": "source:study.sensitivity_results"
+    },
+    {
+      "kind": "study",
+      "source": "metric.sensitivity.both.dsl",
+      "target": "study.sensitivity"
+    },
+    {
+      "kind": "source",
+      "source": "metric.sensitivity.both.glossary",
+      "target": "source:study.sensitivity_results"
+    },
+    {
+      "kind": "study",
+      "source": "metric.sensitivity.both.glossary",
+      "target": "study.sensitivity"
+    },
+    {
+      "kind": "source",
+      "source": "metric.sensitivity.both.none",
+      "target": "source:study.sensitivity_results"
+    },
+    {
+      "kind": "study",
+      "source": "metric.sensitivity.both.none",
+      "target": "study.sensitivity"
+    },
+    {
+      "kind": "source",
+      "source": "metric.sensitivity.one.dsl",
+      "target": "source:study.sensitivity_results"
+    },
+    {
+      "kind": "study",
+      "source": "metric.sensitivity.one.dsl",
+      "target": "study.sensitivity"
+    },
+    {
+      "kind": "source",
+      "source": "metric.sensitivity.one.glossary",
+      "target": "source:study.sensitivity_results"
+    },
+    {
+      "kind": "study",
+      "source": "metric.sensitivity.one.glossary",
+      "target": "study.sensitivity"
+    },
+    {
+      "kind": "source",
+      "source": "metric.sensitivity.one.none",
+      "target": "source:study.sensitivity_results"
+    },
+    {
+      "kind": "study",
+      "source": "metric.sensitivity.one.none",
+      "target": "study.sensitivity"
+    },
+    {
+      "kind": "source",
+      "source": "metric.series1.dsl",
+      "target": "source:study.summary1"
+    },
+    {
+      "kind": "study",
+      "source": "metric.series1.dsl",
+      "target": "study.series1"
+    },
+    {
+      "kind": "source",
+      "source": "metric.series1.n",
+      "target": "source:study.summary1"
+    },
+    {
+      "kind": "study",
+      "source": "metric.series1.n",
+      "target": "study.series1"
+    },
+    {
+      "kind": "source",
+      "source": "metric.series1.python",
+      "target": "source:study.summary1"
+    },
+    {
+      "kind": "study",
+      "source": "metric.series1.python",
+      "target": "study.series1"
+    },
+    {
+      "kind": "source",
+      "source": "metric.series1.spec",
+      "target": "source:study.summary1"
+    },
+    {
+      "kind": "study",
+      "source": "metric.series1.spec",
+      "target": "study.series1"
+    },
+    {
+      "kind": "source",
+      "source": "metric.series2.dsl",
+      "target": "source:study.summary2"
+    },
+    {
+      "kind": "study",
+      "source": "metric.series2.dsl",
+      "target": "study.series2"
+    },
+    {
+      "kind": "source",
+      "source": "metric.series2.glossary",
+      "target": "source:study.summary2"
+    },
+    {
+      "kind": "study",
+      "source": "metric.series2.glossary",
+      "target": "study.series2"
+    },
+    {
+      "kind": "source",
+      "source": "metric.series2.none",
+      "target": "source:study.summary2"
+    },
+    {
+      "kind": "study",
+      "source": "metric.series2.none",
+      "target": "study.series2"
+    },
+    {
+      "kind": "source",
+      "source": "metric.series2.p",
+      "target": "source:study.summary2"
+    },
+    {
+      "kind": "study",
+      "source": "metric.series2.p",
+      "target": "study.series2"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.1",
+      "target": "proof.l1"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.1",
+      "target": "proof.l2"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.1",
+      "target": "proof.l3"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.1",
+      "target": "proof.p1"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.1",
+      "target": "proof.p2"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.1",
+      "target": "proof.p3"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.1",
+      "target": "proof.p4"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.1",
+      "target": "proof.p5"
+    },
+    {
+      "kind": "object",
+      "source": "position.1",
+      "target": "formal.m"
+    },
+    {
+      "kind": "object",
+      "source": "position.1",
+      "target": "formal.skill"
+    },
+    {
+      "kind": "source",
+      "source": "position.1",
+      "target": "source:intro.positions"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.2",
+      "target": "study.pilot"
+    },
+    {
+      "kind": "source",
+      "source": "position.2",
+      "target": "source:intro.positions"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.3",
+      "target": "proof.p5"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.3",
+      "target": "study.pilot"
+    },
+    {
+      "kind": "object",
+      "source": "position.3",
+      "target": "method.generate"
+    },
+    {
+      "kind": "object",
+      "source": "position.3",
+      "target": "method.guard"
+    },
+    {
+      "kind": "source",
+      "source": "position.3",
+      "target": "source:intro.positions"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.4",
+      "target": "study.compactness"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.4",
+      "target": "study.pilot"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.4",
+      "target": "study.sensitivity"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.4",
+      "target": "study.series1"
+    },
+    {
+      "kind": "evidence",
+      "source": "position.4",
+      "target": "study.series2"
+    },
+    {
+      "kind": "source",
+      "source": "position.4",
+      "target": "source:intro.positions"
+    },
+    {
+      "kind": "chapter",
+      "source": "proof.l1",
+      "target": "chapter.2"
+    },
+    {
+      "kind": "source",
+      "source": "proof.l1",
+      "target": "source:formal.proofs"
+    },
+    {
+      "kind": "chapter",
+      "source": "proof.l2",
+      "target": "chapter.2"
+    },
+    {
+      "kind": "requires",
+      "source": "proof.l2",
+      "target": "proof.p4"
+    },
+    {
+      "kind": "source",
+      "source": "proof.l2",
+      "target": "source:formal.proofs"
+    },
+    {
+      "kind": "chapter",
+      "source": "proof.l3",
+      "target": "chapter.2"
+    },
+    {
+      "kind": "source",
+      "source": "proof.l3",
+      "target": "source:formal.proofs"
+    },
+    {
+      "kind": "chapter",
+      "source": "proof.p1",
+      "target": "chapter.2"
+    },
+    {
+      "kind": "source",
+      "source": "proof.p1",
+      "target": "source:formal.proofs"
+    },
+    {
+      "kind": "chapter",
+      "source": "proof.p2",
+      "target": "chapter.2"
+    },
+    {
+      "kind": "requires",
+      "source": "proof.p2",
+      "target": "proof.p1"
+    },
+    {
+      "kind": "source",
+      "source": "proof.p2",
+      "target": "source:formal.proofs"
+    },
+    {
+      "kind": "chapter",
+      "source": "proof.p3",
+      "target": "chapter.2"
+    },
+    {
+      "kind": "requires",
+      "source": "proof.p3",
+      "target": "proof.p1"
+    },
+    {
+      "kind": "source",
+      "source": "proof.p3",
+      "target": "source:formal.proofs"
+    },
+    {
+      "kind": "chapter",
+      "source": "proof.p4",
+      "target": "chapter.2"
+    },
+    {
+      "kind": "source",
+      "source": "proof.p4",
+      "target": "source:formal.proofs"
+    },
+    {
+      "kind": "chapter",
+      "source": "proof.p5",
+      "target": "chapter.2"
+    },
+    {
+      "kind": "requires",
+      "source": "proof.p5",
+      "target": "proof.p1"
+    },
+    {
+      "kind": "requires",
+      "source": "proof.p5",
+      "target": "proof.p2"
+    },
+    {
+      "kind": "source",
+      "source": "proof.p5",
+      "target": "source:formal.proofs"
+    },
+    {
+      "kind": "source",
+      "source": "research.goal",
+      "target": "source:intro.tasks"
+    },
+    {
+      "kind": "task",
+      "source": "research.goal",
+      "target": "task.1"
+    },
+    {
+      "kind": "task",
+      "source": "research.goal",
+      "target": "task.2"
+    },
+    {
+      "kind": "task",
+      "source": "research.goal",
+      "target": "task.3"
+    },
+    {
+      "kind": "task",
+      "source": "research.goal",
+      "target": "task.4"
+    },
+    {
+      "kind": "task",
+      "source": "research.goal",
+      "target": "task.5"
+    },
+    {
+      "kind": "goal",
+      "source": "research.problem",
+      "target": "research.goal"
+    },
+    {
+      "kind": "source",
+      "source": "research.problem",
+      "target": "source:intro.problem"
+    },
+    {
+      "kind": "chapter",
+      "source": "result.method",
+      "target": "chapter.3"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.method",
+      "target": "study.pilot"
+    },
+    {
+      "kind": "position",
+      "source": "result.method",
+      "target": "position.2"
+    },
+    {
+      "kind": "source",
+      "source": "result.method",
+      "target": "source:intro.novelty"
+    },
+    {
+      "kind": "source",
+      "source": "result.method",
+      "target": "source:method.codesign"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.model",
+      "target": "proof.l1"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.model",
+      "target": "proof.l2"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.model",
+      "target": "proof.l3"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.model",
+      "target": "proof.p1"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.model",
+      "target": "proof.p2"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.model",
+      "target": "proof.p3"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.model",
+      "target": "proof.p4"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.model",
+      "target": "proof.p5"
+    },
+    {
+      "kind": "object",
+      "source": "result.model",
+      "target": "formal.m"
+    },
+    {
+      "kind": "object",
+      "source": "result.model",
+      "target": "formal.skill"
+    },
+    {
+      "kind": "position",
+      "source": "result.model",
+      "target": "position.1"
+    },
+    {
+      "kind": "source",
+      "source": "result.model",
+      "target": "source:intro.novelty"
+    },
+    {
+      "kind": "chapter",
+      "source": "result.platform",
+      "target": "chapter.4"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.platform",
+      "target": "study.compactness"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.platform",
+      "target": "study.pilot"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.platform",
+      "target": "study.sensitivity"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.platform",
+      "target": "study.series1"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.platform",
+      "target": "study.series2"
+    },
+    {
+      "kind": "position",
+      "source": "result.platform",
+      "target": "position.4"
+    },
+    {
+      "kind": "source",
+      "source": "result.platform",
+      "target": "source:intro.novelty"
+    },
+    {
+      "kind": "source",
+      "source": "result.platform",
+      "target": "source:platform.architecture"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.synthesis",
+      "target": "proof.p5"
+    },
+    {
+      "kind": "evidence",
+      "source": "result.synthesis",
+      "target": "study.pilot"
+    },
+    {
+      "kind": "object",
+      "source": "result.synthesis",
+      "target": "method.generate"
+    },
+    {
+      "kind": "object",
+      "source": "result.synthesis",
+      "target": "method.guard"
+    },
+    {
+      "kind": "position",
+      "source": "result.synthesis",
+      "target": "position.3"
+    },
+    {
+      "kind": "source",
+      "source": "result.synthesis",
+      "target": "source:intro.novelty"
+    },
+    {
+      "kind": "chapter",
+      "source": "source:formal.model",
+      "target": "chapter.2"
+    },
+    {
+      "kind": "chapter",
+      "source": "source:formal.proofs",
+      "target": "chapter.2"
+    },
+    {
+      "kind": "chapter",
+      "source": "source:formal.transformations",
+      "target": "chapter.2"
+    },
+    {
+      "kind": "chapter",
+      "source": "source:method.codesign",
+      "target": "chapter.3"
+    },
+    {
+      "kind": "chapter",
+      "source": "source:method.generate",
+      "target": "chapter.3"
+    },
+    {
+      "kind": "chapter",
+      "source": "source:method.guard",
+      "target": "chapter.3"
+    },
+    {
+      "kind": "chapter",
+      "source": "source:method.verify",
+      "target": "chapter.3"
+    },
+    {
+      "kind": "chapter",
+      "source": "source:platform.architecture",
+      "target": "chapter.4"
+    },
+    {
+      "kind": "chapter",
+      "source": "source:study.evaluation",
+      "target": "chapter.4"
+    },
+    {
+      "kind": "chapter",
+      "source": "source:study.pilot",
+      "target": "chapter.4"
+    },
+    {
+      "kind": "based_on",
+      "source": "study.ambiguity_and_transfer",
+      "target": "method.generate"
+    },
+    {
+      "kind": "based_on",
+      "source": "study.ambiguity_and_transfer",
+      "target": "proof.l1"
+    },
+    {
+      "kind": "based_on",
+      "source": "study.ambiguity_and_transfer",
+      "target": "study.series2"
+    },
+    {
+      "kind": "chapter",
+      "source": "study.ambiguity_and_transfer",
+      "target": "chapter.4"
+    },
+    {
+      "kind": "source",
+      "source": "study.ambiguity_and_transfer",
+      "target": "source:study.evaluation"
+    },
+    {
+      "kind": "source",
+      "source": "study.ambiguity_and_transfer",
+      "target": "source:study.protocol"
+    },
+    {
+      "kind": "based_on",
+      "source": "study.compactness",
+      "target": "study.series2"
+    },
+    {
+      "kind": "chapter",
+      "source": "study.compactness",
+      "target": "chapter.4"
+    },
+    {
+      "kind": "metric",
+      "source": "study.compactness",
+      "target": "metric.compact.json"
+    },
+    {
+      "kind": "metric",
+      "source": "study.compactness",
+      "target": "metric.compact.reference"
+    },
+    {
+      "kind": "metric",
+      "source": "study.compactness",
+      "target": "metric.compact.text"
+    },
+    {
+      "kind": "source",
+      "source": "study.compactness",
+      "target": "source:study.compactness"
+    },
+    {
+      "kind": "source",
+      "source": "study.compactness",
+      "target": "source:study.evaluation"
+    },
+    {
+      "kind": "source",
+      "source": "study.compactness",
+      "target": "source:study.protocol"
+    },
+    {
+      "kind": "based_on",
+      "source": "study.direct_text_dsl",
+      "target": "proof.p2"
+    },
+    {
+      "kind": "based_on",
+      "source": "study.direct_text_dsl",
+      "target": "study.compactness"
+    },
+    {
+      "kind": "chapter",
+      "source": "study.direct_text_dsl",
+      "target": "chapter.4"
+    },
+    {
+      "kind": "source",
+      "source": "study.direct_text_dsl",
+      "target": "source:study.evaluation"
+    },
+    {
+      "kind": "source",
+      "source": "study.direct_text_dsl",
+      "target": "source:study.protocol"
+    },
+    {
+      "kind": "based_on",
+      "source": "study.full_glossary",
+      "target": "study.sensitivity"
+    },
+    {
+      "kind": "source",
+      "source": "study.full_glossary",
+      "target": "source:study.future"
+    },
+    {
+      "kind": "source",
+      "source": "study.full_glossary",
+      "target": "source:study.protocol"
+    },
+    {
+      "kind": "chapter",
+      "source": "study.people",
+      "target": "chapter.4"
+    },
+    {
+      "kind": "source",
+      "source": "study.people",
+      "target": "source:study.evaluation"
+    },
+    {
+      "kind": "chapter",
+      "source": "study.pilot",
+      "target": "chapter.4"
+    },
+    {
+      "kind": "source",
+      "source": "study.pilot",
+      "target": "source:study.pilot"
+    },
+    {
+      "kind": "chapter",
+      "source": "study.projects",
+      "target": "chapter.4"
+    },
+    {
+      "kind": "source",
+      "source": "study.projects",
+      "target": "source:study.evaluation"
+    },
+    {
+      "kind": "based_on",
+      "source": "study.sensitivity",
+      "target": "study.series2"
+    },
+    {
+      "kind": "chapter",
+      "source": "study.sensitivity",
+      "target": "chapter.4"
+    },
+    {
+      "kind": "metric",
+      "source": "study.sensitivity",
+      "target": "metric.sensitivity.both.dsl"
+    },
+    {
+      "kind": "metric",
+      "source": "study.sensitivity",
+      "target": "metric.sensitivity.both.glossary"
+    },
+    {
+      "kind": "metric",
+      "source": "study.sensitivity",
+      "target": "metric.sensitivity.both.none"
+    },
+    {
+      "kind": "metric",
+      "source": "study.sensitivity",
+      "target": "metric.sensitivity.one.dsl"
+    },
+    {
+      "kind": "metric",
+      "source": "study.sensitivity",
+      "target": "metric.sensitivity.one.glossary"
+    },
+    {
+      "kind": "metric",
+      "source": "study.sensitivity",
+      "target": "metric.sensitivity.one.none"
+    },
+    {
+      "kind": "source",
+      "source": "study.sensitivity",
+      "target": "source:study.evaluation"
+    },
+    {
+      "kind": "source",
+      "source": "study.sensitivity",
+      "target": "source:study.sensitivity"
+    },
+    {
+      "kind": "source",
+      "source": "study.sensitivity",
+      "target": "source:study.sensitivity_results"
+    },
+    {
+      "kind": "chapter",
+      "source": "study.series1",
+      "target": "chapter.4"
+    },
+    {
+      "kind": "metric",
+      "source": "study.series1",
+      "target": "metric.series1.dsl"
+    },
+    {
+      "kind": "metric",
+      "source": "study.series1",
+      "target": "metric.series1.n"
+    },
+    {
+      "kind": "metric",
+      "source": "study.series1",
+      "target": "metric.series1.python"
+    },
+    {
+      "kind": "metric",
+      "source": "study.series1",
+      "target": "metric.series1.spec"
+    },
+    {
+      "kind": "source",
+      "source": "study.series1",
+      "target": "source:study.evaluation"
+    },
+    {
+      "kind": "source",
+      "source": "study.series1",
+      "target": "source:study.protocol"
+    },
+    {
+      "kind": "source",
+      "source": "study.series1",
+      "target": "source:study.runs1"
+    },
+    {
+      "kind": "source",
+      "source": "study.series1",
+      "target": "source:study.summary1"
+    },
+    {
+      "kind": "chapter",
+      "source": "study.series2",
+      "target": "chapter.4"
+    },
+    {
+      "kind": "metric",
+      "source": "study.series2",
+      "target": "metric.series2.dsl"
+    },
+    {
+      "kind": "metric",
+      "source": "study.series2",
+      "target": "metric.series2.glossary"
+    },
+    {
+      "kind": "metric",
+      "source": "study.series2",
+      "target": "metric.series2.none"
+    },
+    {
+      "kind": "metric",
+      "source": "study.series2",
+      "target": "metric.series2.p"
+    },
+    {
+      "kind": "source",
+      "source": "study.series2",
+      "target": "source:study.evaluation"
+    },
+    {
+      "kind": "source",
+      "source": "study.series2",
+      "target": "source:study.protocol"
+    },
+    {
+      "kind": "source",
+      "source": "study.series2",
+      "target": "source:study.runs2"
+    },
+    {
+      "kind": "source",
+      "source": "study.series2",
+      "target": "source:study.summary2"
+    },
+    {
+      "kind": "chapter",
+      "source": "task.1",
+      "target": "chapter.1"
+    },
+    {
+      "kind": "result",
+      "source": "task.1",
+      "target": "result.model"
+    },
+    {
+      "kind": "source",
+      "source": "task.1",
+      "target": "source:intro.tasks"
+    },
+    {
+      "kind": "chapter",
+      "source": "task.2",
+      "target": "chapter.2"
+    },
+    {
+      "kind": "result",
+      "source": "task.2",
+      "target": "result.model"
+    },
+    {
+      "kind": "source",
+      "source": "task.2",
+      "target": "source:intro.tasks"
+    },
+    {
+      "kind": "chapter",
+      "source": "task.3",
+      "target": "chapter.3"
+    },
+    {
+      "kind": "result",
+      "source": "task.3",
+      "target": "result.method"
+    },
+    {
+      "kind": "source",
+      "source": "task.3",
+      "target": "source:intro.tasks"
+    },
+    {
+      "kind": "chapter",
+      "source": "task.4",
+      "target": "chapter.3"
+    },
+    {
+      "kind": "result",
+      "source": "task.4",
+      "target": "result.synthesis"
+    },
+    {
+      "kind": "source",
+      "source": "task.4",
+      "target": "source:intro.tasks"
+    },
+    {
+      "kind": "chapter",
+      "source": "task.5",
+      "target": "chapter.4"
+    },
+    {
+      "kind": "result",
+      "source": "task.5",
+      "target": "result.platform"
+    },
+    {
+      "kind": "source",
+      "source": "task.5",
+      "target": "source:intro.tasks"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "chapter.1",
+      "kind": "chapter",
+      "label": "Глава 1",
+      "sources": [
+        "typst/parts/section1.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "chapter.2",
+      "kind": "chapter",
+      "label": "Глава 2",
+      "sources": [
+        "typst/parts/section2.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "chapter.3",
+      "kind": "chapter",
+      "label": "Глава 3",
+      "sources": [
+        "typst/parts/section3.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "chapter.4",
+      "kind": "chapter",
+      "label": "Глава 4",
+      "sources": [
+        "typst/parts/section4.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "document.structure",
+      "kind": "document_structure",
+      "label": "Источники и производные представления документа",
+      "sources": [
+        "typst/disser.typ",
+        "typst/autoref.typ",
+        "typst/parts/introduction.typ",
+        "typst/autoref/general.typ",
+        "typst/parts/section1.typ",
+        "typst/parts/section2.typ",
+        "typst/parts/section3.typ",
+        "typst/parts/section4.typ",
+        "typst/parts/conclusion.typ",
+        "typst/parts/appendix-a.typ",
+        "typst/parts/bibliography.typ",
+        "typst/metadata.typ",
+        "typst/template.typ",
+        "typst/figures/model-m.typ",
+        "tools/export_stats.py",
+        "tools/check_typst.py"
+      ],
+      "status": null
+    },
+    {
+      "id": "formal.m",
+      "kind": "model",
+      "label": "M = ⟨L_D, L_P, L_S, Φ, Ψ⟩",
+      "sources": [
+        "typst/parts/section2/02-knowledge-model.typ"
+      ],
+      "status": "предложено"
+    },
+    {
+      "id": "formal.skill",
+      "kind": "skill_contract",
+      "label": "Навык k = ⟨p, I_k, O_k, pre_k, A_k, post_k, stop_k⟩",
+      "sources": [
+        "typst/parts/section2/02-knowledge-model.typ"
+      ],
+      "status": "предложено"
+    },
+    {
+      "id": "method.generate",
+      "kind": "method",
+      "label": "Generate: четыре исхода и конечный бюджет",
+      "sources": [
+        "typst/parts/section3/02-llm-integration.typ"
+      ],
+      "status": "предложено"
+    },
+    {
+      "id": "method.guard",
+      "kind": "method",
+      "label": "Защищённый проверяющий контур",
+      "sources": [
+        "typst/parts/section3/05-guarded-process.typ",
+        "typst/parts/appendix-a.typ"
+      ],
+      "status": "предложено"
+    },
+    {
+      "id": "metric.compact.json",
+      "kind": "metric",
+      "label": "Сохранённые программы агента: медиана исходного JSON",
+      "sources": [
+        "experiment/derived/compactness.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.compact.reference",
+      "kind": "metric",
+      "label": "Эталоны отдельно: медиана текстового представления",
+      "sources": [
+        "experiment/derived/compactness.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.compact.text",
+      "kind": "metric",
+      "label": "Те же программы агента: медиана текстового представления",
+      "sources": [
+        "experiment/derived/compactness.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.document.figures",
+      "kind": "metric",
+      "label": "Рисунки диссертации",
+      "sources": [
+        "typst/stats.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.document.pages",
+      "kind": "metric",
+      "label": "Страницы диссертации",
+      "sources": [
+        "typst/stats.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.document.sources",
+      "kind": "metric",
+      "label": "Источники библиографии",
+      "sources": [
+        "typst/stats.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.document.tables",
+      "kind": "metric",
+      "label": "Таблицы диссертации",
+      "sources": [
+        "typst/stats.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.sensitivity.both.dsl",
+      "kind": "metric",
+      "label": "Оба соглашения: доля правильных решений K_C_dsl",
+      "sources": [
+        "experiment/results/sensitivity_k.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.sensitivity.both.glossary",
+      "kind": "metric",
+      "label": "Оба соглашения: доля правильных решений K_B_glossary",
+      "sources": [
+        "experiment/results/sensitivity_k.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.sensitivity.both.none",
+      "kind": "metric",
+      "label": "Оба соглашения: доля правильных решений K_A_none",
+      "sources": [
+        "experiment/results/sensitivity_k.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.sensitivity.one.dsl",
+      "kind": "metric",
+      "label": "Одно соглашение: доля правильных решений K_C_dsl",
+      "sources": [
+        "experiment/results/sensitivity_k.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.sensitivity.one.glossary",
+      "kind": "metric",
+      "label": "Одно соглашение: доля правильных решений K_B_glossary",
+      "sources": [
+        "experiment/results/sensitivity_k.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.sensitivity.one.none",
+      "kind": "metric",
+      "label": "Одно соглашение: доля правильных решений K_A_none",
+      "sources": [
+        "experiment/results/sensitivity_k.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.series1.dsl",
+      "kind": "metric",
+      "label": "Доля правильных решений C_dsl",
+      "sources": [
+        "typst/figures/exp_summary.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.series1.n",
+      "kind": "metric",
+      "label": "Число прогонов серии 1",
+      "sources": [
+        "typst/figures/exp_summary.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.series1.python",
+      "kind": "metric",
+      "label": "Доля правильных решений A_python",
+      "sources": [
+        "typst/figures/exp_summary.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.series1.spec",
+      "kind": "metric",
+      "label": "Доля правильных решений B_spec",
+      "sources": [
+        "typst/figures/exp_summary.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.series2.dsl",
+      "kind": "metric",
+      "label": "Доля правильных решений K_C_dsl",
+      "sources": [
+        "typst/figures/exp_summary_k.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.series2.glossary",
+      "kind": "metric",
+      "label": "Доля правильных решений K_B_glossary",
+      "sources": [
+        "typst/figures/exp_summary_k.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.series2.none",
+      "kind": "metric",
+      "label": "Доля правильных решений K_A_none",
+      "sources": [
+        "typst/figures/exp_summary_k.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "metric.series2.p",
+      "kind": "metric",
+      "label": "Исторический строгий Мак-Немар: язык / глоссарий",
+      "sources": [
+        "typst/figures/exp_summary_k.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "position.1",
+      "kind": "defense_position",
+      "label": "Многоуровневая модель представления знаний и согласования артефактов $M = chevron.l L_D, L_P, L_S, Phi, Psi chevron.r$ с контрактами навыков агентов, критерием граничной неоднозначности и типизированным распространением изменений, обеспечивающая двунаправленную трассировку и проверку согласованности в пределах заданной формализации (глава~2).",
+      "sources": [
+        "typst/parts/intro/positions.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "position.2",
+      "kind": "defense_position",
+      "label": "Методика совместного проектирования и эволюции предметно-ориентированных языков с участием эксперта, программиста и интеллектуальных ассистентов (глава~3).",
+      "sources": [
+        "typst/parts/intro/positions.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "position.3",
+      "kind": "defense_position",
+      "label": "Методы автоматизированного синтеза и верификации программных артефактов из предметных описаний, сочетающие большие языковые модели с формальными ограничениями ПОЯ, обращением к эксперту при содержательных пробелах и защитой проверяющего контура (глава~3).",
+      "sources": [
+        "typst/parts/intro/positions.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "position.4",
+      "kind": "defense_position",
+      "label": "Эталонная архитектура платформы с апробированным в пилотном проекте ядром, включая принцип «документ как программа», и результаты вычислительного эксперимента о влиянии полноты предметного знания и формы его представления на корректность работы ИИ-агента (глава~4).",
+      "sources": [
+        "typst/parts/intro/positions.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "proof.l1",
+      "kind": "lemma",
+      "label": "Лемма 1: проверка граничной неоднозначности",
+      "sources": [
+        "typst/parts/section2/05-formal-properties.typ"
+      ],
+      "status": "доказано"
+    },
+    {
+      "id": "proof.l2",
+      "kind": "lemma",
+      "label": "Лемма 2: точность типизированного обхода",
+      "sources": [
+        "typst/parts/section2/05-formal-properties.typ"
+      ],
+      "status": "доказано"
+    },
+    {
+      "id": "proof.l3",
+      "kind": "lemma",
+      "label": "Лемма 3: согласованность параметрической регенерации",
+      "sources": [
+        "typst/parts/section2/05-formal-properties.typ"
+      ],
+      "status": "доказано"
+    },
+    {
+      "id": "proof.p1",
+      "kind": "proposition",
+      "label": "Утверждение 1: разрешимость и сложность проверки",
+      "sources": [
+        "typst/parts/section2/05-formal-properties.typ"
+      ],
+      "status": "доказано"
+    },
+    {
+      "id": "proof.p2",
+      "kind": "proposition",
+      "label": "Утверждение 2: точность журнала нарушений",
+      "sources": [
+        "typst/parts/section2/05-formal-properties.typ"
+      ],
+      "status": "доказано"
+    },
+    {
+      "id": "proof.p3",
+      "kind": "proposition",
+      "label": "Утверждение 3: трассируемость при композиции отображений",
+      "sources": [
+        "typst/parts/section2/05-formal-properties.typ"
+      ],
+      "status": "доказано"
+    },
+    {
+      "id": "proof.p4",
+      "kind": "proposition",
+      "label": "Утверждение 4: завершаемость и точность анализа влияния",
+      "sources": [
+        "typst/parts/section2/05-formal-properties.typ"
+      ],
+      "status": "доказано"
+    },
+    {
+      "id": "proof.p5",
+      "kind": "proposition",
+      "label": "Утверждение 5: сохранение фиксированных инвариантов",
+      "sources": [
+        "typst/parts/section2/05-formal-properties.typ"
+      ],
+      "status": "доказано"
+    },
+    {
+      "id": "research.goal",
+      "kind": "goal",
+      "label": "разработке моделей и методов компьютерной поддержки взаимодействия эксперта и программиста, которые обеспечивают согласование знаний и автоматизацию преобразования предметных описаний в программные артефакты.",
+      "sources": [
+        "typst/parts/intro/goal-tasks.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "research.problem",
+      "kind": "problem",
+      "label": "Разрыв между автоматическим созданием артефактов и согласованием их предметного смысла",
+      "sources": [
+        "typst/parts/intro/problem.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "result.method",
+      "kind": "result",
+      "label": "Разработана методика совместного проектирования и эволюции ПОЯ, включающая интеллектуальных агентов в извлечение концептов, подготовку грамматик и выработку предложений по изменению языка при согласовании решений экспертом и программистом.",
+      "sources": [
+        "typst/parts/intro/novelty.typ",
+        "typst/parts/section3/01-co-design.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "result.model",
+      "kind": "result",
+      "label": "Разработана модель $M = chevron.l L_D, L_P, L_S, Phi, Psi chevron.r$, объединяющая предметные понятия, сценарии, контракты навыков агентов и программные конструкции. Отображения $Phi$ и $Psi$ обеспечивают двунаправленную трассировку. Граничная неоднозначность определена через две допустимые интерпретации, а распространение изменений разделено на параметрическое и семантическое относительно локальных контрактов. Доказаны разрешимость проверки ограничений и её полиномиальная сложность по размеру состояния при фиксированных формулах, точность журнала нарушений и типизированного обхода, вычислимость трассировки и сохранение фиксированных инвариантов при независимой проверке. Разрешимость проверки неоднозначности установлена для конечных таблиц, согласованность регенерации — для полного ациклического графа фиксированных тотальных преобразований; гарантии ограничены заданной формализацией.",
+      "sources": [
+        "typst/parts/intro/novelty.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "result.platform",
+      "kind": "result",
+      "label": "Разработаны эталонная архитектура платформы с апробированным в пилоте ядром и методика оценки эффективности. Принцип «документ как программа» связывает порождение кода, текстов и проверок с единой спецификацией. Эксперимент показал существенное влияние доступного агенту предметного знания; преимущество его формализации в ПОЯ перед текстовой передачей чувствительно к неоднозначности постановки задачи.",
+      "sources": [
+        "typst/parts/intro/novelty.typ",
+        "typst/parts/section4/01-architecture.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "result.synthesis",
+      "kind": "result",
+      "label": "Предложены методы синтеза и верификации артефактов с контролем формы по грамматике ПОЯ через ограниченное декодирование либо независимый валидатор с обратной связью, проверкой соответствий по модели и навыками агентов как представлением операционных знаний. Алгоритм генерации различает принятие, вопрос эксперту, установленное нарушение и неизвестность при конечном бюджете. Защита проверяющего контура включает области записи, независимый оракул, мутационную проверку и повторную регенерацию после слияния исходных спецификаций.",
+      "sources": [
+        "typst/parts/intro/novelty.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:document.appendix",
+      "kind": "source",
+      "label": "document.appendix",
+      "sources": [
+        "typst/parts/appendix-a.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:document.autoref",
+      "kind": "source",
+      "label": "document.autoref",
+      "sources": [
+        "typst/autoref.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:document.bibliography",
+      "kind": "source",
+      "label": "document.bibliography",
+      "sources": [
+        "typst/parts/bibliography.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:document.checks",
+      "kind": "source",
+      "label": "document.checks",
+      "sources": [
+        "tools/check_typst.py"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:document.conclusion",
+      "kind": "conclusion",
+      "label": "Заключение",
+      "sources": [
+        "typst/parts/conclusion.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:document.figures",
+      "kind": "source",
+      "label": "document.figures",
+      "sources": [
+        "typst/figures/model-m.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:document.general",
+      "kind": "source",
+      "label": "document.general",
+      "sources": [
+        "typst/autoref/general.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:document.intro",
+      "kind": "source",
+      "label": "document.intro",
+      "sources": [
+        "typst/parts/introduction.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:document.main",
+      "kind": "source",
+      "label": "document.main",
+      "sources": [
+        "typst/disser.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:document.metadata",
+      "kind": "source",
+      "label": "document.metadata",
+      "sources": [
+        "typst/metadata.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:document.stats",
+      "kind": "source",
+      "label": "document.stats",
+      "sources": [
+        "typst/stats.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:document.stats_export",
+      "kind": "source",
+      "label": "document.stats_export",
+      "sources": [
+        "tools/export_stats.py"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:document.template",
+      "kind": "source",
+      "label": "document.template",
+      "sources": [
+        "typst/template.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:formal.model",
+      "kind": "source",
+      "label": "formal.model",
+      "sources": [
+        "typst/parts/section2/02-knowledge-model.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:formal.proofs",
+      "kind": "source",
+      "label": "formal.proofs",
+      "sources": [
+        "typst/parts/section2/05-formal-properties.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:formal.transformations",
+      "kind": "source",
+      "label": "formal.transformations",
+      "sources": [
+        "typst/parts/section2/04-transformations.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:intro.novelty",
+      "kind": "source",
+      "label": "intro.novelty",
+      "sources": [
+        "typst/parts/intro/novelty.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:intro.positions",
+      "kind": "source",
+      "label": "intro.positions",
+      "sources": [
+        "typst/parts/intro/positions.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:intro.problem",
+      "kind": "source",
+      "label": "intro.problem",
+      "sources": [
+        "typst/parts/intro/problem.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:intro.reliability",
+      "kind": "source",
+      "label": "intro.reliability",
+      "sources": [
+        "typst/parts/intro/reliability.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:intro.tasks",
+      "kind": "source",
+      "label": "intro.tasks",
+      "sources": [
+        "typst/parts/intro/goal-tasks.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:method.codesign",
+      "kind": "source",
+      "label": "method.codesign",
+      "sources": [
+        "typst/parts/section3/01-co-design.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:method.generate",
+      "kind": "source",
+      "label": "method.generate",
+      "sources": [
+        "typst/parts/section3/02-llm-integration.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:method.guard",
+      "kind": "source",
+      "label": "method.guard",
+      "sources": [
+        "typst/parts/section3/05-guarded-process.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:method.verify",
+      "kind": "source",
+      "label": "method.verify",
+      "sources": [
+        "typst/parts/section3/03-verification.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:platform.architecture",
+      "kind": "source",
+      "label": "platform.architecture",
+      "sources": [
+        "typst/parts/section4/01-architecture.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:study.compactness",
+      "kind": "source",
+      "label": "study.compactness",
+      "sources": [
+        "experiment/derived/compactness.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:study.evaluation",
+      "kind": "source",
+      "label": "study.evaluation",
+      "sources": [
+        "typst/parts/section4/04-evaluation.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:study.future",
+      "kind": "source",
+      "label": "study.future",
+      "sources": [
+        "experiment/FULL_GLOSSARY_PROTOCOL.md"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:study.pilot",
+      "kind": "source",
+      "label": "study.pilot",
+      "sources": [
+        "typst/parts/section4/05-case-study.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:study.protocol",
+      "kind": "source",
+      "label": "study.protocol",
+      "sources": [
+        "experiment/README.md"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:study.runs1",
+      "kind": "source",
+      "label": "study.runs1",
+      "sources": [
+        "experiment/results/runs.jsonl"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:study.runs2",
+      "kind": "source",
+      "label": "study.runs2",
+      "sources": [
+        "experiment/results/runs_k.jsonl"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:study.sensitivity",
+      "kind": "source",
+      "label": "study.sensitivity",
+      "sources": [
+        "experiment/sensitivity_k.py"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:study.sensitivity_results",
+      "kind": "source",
+      "label": "study.sensitivity_results",
+      "sources": [
+        "experiment/results/sensitivity_k.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:study.summary1",
+      "kind": "source",
+      "label": "study.summary1",
+      "sources": [
+        "typst/figures/exp_summary.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "source:study.summary2",
+      "kind": "source",
+      "label": "study.summary2",
+      "sources": [
+        "typst/figures/exp_summary_k.json"
+      ],
+      "status": null
+    },
+    {
+      "id": "study.ambiguity_and_transfer",
+      "kind": "study",
+      "label": "Проверка эскалации граничной неоднозначности и межвендорной переносимости (H8, H10)",
+      "sources": [
+        "experiment/README.md",
+        "typst/parts/section4/04-evaluation.typ"
+      ],
+      "status": "план"
+    },
+    {
+      "id": "study.compactness",
+      "kind": "study",
+      "label": "Последующее перекодирование сохранённых AST в текстовый ADSL-K",
+      "sources": [
+        "experiment/derived/compactness.json",
+        "experiment/README.md",
+        "typst/parts/section4/04-evaluation.typ"
+      ],
+      "status": "измерено"
+    },
+    {
+      "id": "study.direct_text_dsl",
+      "kind": "study",
+      "label": "Прямая генерация компактного текстового синтаксиса ADSL-K и ремонт по журналу нарушений (H7, H9)",
+      "sources": [
+        "experiment/README.md",
+        "typst/parts/section4/04-evaluation.typ"
+      ],
+      "status": "план"
+    },
+    {
+      "id": "study.full_glossary",
+      "kind": "study",
+      "label": "Новый контроль с полным текстовым глоссарием",
+      "sources": [
+        "experiment/FULL_GLOSSARY_PROTOCOL.md",
+        "experiment/README.md"
+      ],
+      "status": "план"
+    },
+    {
+      "id": "study.people",
+      "kind": "study",
+      "label": "Исследование усилий рецензирования с участием людей",
+      "sources": [
+        "typst/parts/section4/04-evaluation.typ"
+      ],
+      "status": "план"
+    },
+    {
+      "id": "study.pilot",
+      "kind": "study",
+      "label": "Пилот: аналитическое приложение и квалификационная работа",
+      "sources": [
+        "typst/parts/section4/05-case-study.typ"
+      ],
+      "status": "пилот"
+    },
+    {
+      "id": "study.projects",
+      "kind": "study",
+      "label": "Программа сравнения серии проектов",
+      "sources": [
+        "typst/parts/section4/04-evaluation.typ"
+      ],
+      "status": "план"
+    },
+    {
+      "id": "study.sensitivity",
+      "kind": "study",
+      "label": "Последующий анализ чувствительности двух краевых соглашений",
+      "sources": [
+        "experiment/sensitivity_k.py",
+        "experiment/results/sensitivity_k.json",
+        "typst/parts/section4/04-evaluation.typ"
+      ],
+      "status": "измерено"
+    },
+    {
+      "id": "study.series1",
+      "kind": "study",
+      "label": "Историческая серия 1: полная постановка",
+      "sources": [
+        "experiment/README.md",
+        "experiment/results/runs.jsonl",
+        "typst/figures/exp_summary.json",
+        "typst/parts/section4/04-evaluation.typ"
+      ],
+      "status": "измерено"
+    },
+    {
+      "id": "study.series2",
+      "kind": "study",
+      "label": "Историческая серия 2: краткая постановка и доступное знание",
+      "sources": [
+        "experiment/README.md",
+        "experiment/results/runs_k.jsonl",
+        "typst/figures/exp_summary_k.json",
+        "typst/parts/section4/04-evaluation.typ"
+      ],
+      "status": "измерено"
+    },
+    {
+      "id": "task.1",
+      "kind": "task",
+      "label": "Проанализировать процессы обмена знаниями между экспертом и программистом, выявить типовые разрывы коммуникации и формализовать их в виде требований к информационной поддержке.",
+      "sources": [
+        "typst/parts/intro/goal-tasks.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "task.2",
+      "kind": "task",
+      "label": "Построить многоуровневую модель представления знаний, включающую онтологию предметной области, модель задач и модель программных конструкций и обеспечивающую переход от естественного языка к формальным описаниям на ПОЯ.",
+      "sources": [
+        "typst/parts/intro/goal-tasks.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "task.3",
+      "kind": "task",
+      "label": "Разработать методику проектирования и эволюции предметно-ориентированных языков, интегрированную с процессом совместной работы и поддерживающую роль интеллектуальных ассистентов.",
+      "sources": [
+        "typst/parts/intro/goal-tasks.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "task.4",
+      "kind": "task",
+      "label": "Создать методы автоматизированного синтеза и проверки решений, позволяющие из моделей эксперта генерировать программные компоненты, тесты и документацию с контролем корректности.",
+      "sources": [
+        "typst/parts/intro/goal-tasks.typ"
+      ],
+      "status": null
+    },
+    {
+      "id": "task.5",
+      "kind": "task",
+      "label": "Разработать критерии оценки компьютерной поддержки, сопоставить корректность и объём артефактов при разных способах передачи предметного знания в вычислительном эксперименте и проверить реализуемость подхода на пилотном проекте.",
+      "sources": [
+        "typst/parts/intro/goal-tasks.typ"
+      ],
+      "status": null
+    }
+  ]
+}

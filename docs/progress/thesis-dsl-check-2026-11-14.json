@@ -1,0 +1,26 @@
+{
+  "bibliography": {
+    "catalogue_entries": 223,
+    "citation_calls": 101,
+    "cited_entries": 223,
+    "entries": 223,
+    "errors": [],
+    "limitation": "Содержательная привязка проверена редакционно; наличие ссылки не доказывает истинности внешнего исследования.",
+    "method": "typed_compiled_metadata"
+  },
+  "figure_pages_rendered": 45,
+  "geometry": {
+    "computed": "SVG layout bounds against declared padding",
+    "heuristic": "PNG background bounding box with ImageMagick fuzz 3%; not a proof of text readability"
+  },
+  "limits": "Проверяются зарегистрированные ограничения; полнота знаний и отсутствие всех потенциальных ошибок не доказаны. Область записи — протокол, не ОС-песочница.",
+  "managed_files": 178,
+  "mode": "check",
+  "pages": {
+    "abstract": 20,
+    "dissertation": 190
+  },
+  "target": "all",
+  "violation_count": 0,
+  "violations": []
+}

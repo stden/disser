@@ -1,0 +1,3 @@
+# Python 3.10+; только стандартная библиотека, pip install не требуется.
+# Системные инструменты: typst, pdftoppm, pdftotext, montage (ImageMagick).
+# Шрифт: Arial. Проверка: fc-match Arial

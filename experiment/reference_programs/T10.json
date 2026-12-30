@@ -1,0 +1,63 @@
+{
+ "steps": [
+  {
+   "filter": {
+    "table": "accidents",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2023
+     }
+    ],
+    "as": "a"
+   }
+  },
+  {
+   "group": {
+    "table": "a",
+    "by": [
+     "month"
+    ],
+    "agg": {
+     "dead": [
+      "sum",
+      "dead"
+     ]
+    },
+    "as": "g"
+   }
+  },
+  {
+   "window": {
+    "table": "g",
+    "cols": {
+     "dead_cumulative": {
+      "fn": "cumsum",
+      "col": "dead",
+      "order": [
+       [
+        "month",
+        "asc"
+       ]
+      ]
+     }
+    },
+    "as": "w"
+   }
+  }
+ ],
+ "output": {
+  "table": "w",
+  "columns": [
+   "month",
+   "dead_cumulative"
+  ],
+  "sort": [
+   [
+    "month",
+    "asc"
+   ]
+  ]
+ }
+}

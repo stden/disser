@@ -1,0 +1,1096 @@
+{
+  "schema_version": 1,
+  "scope": "Расширяемая заготовка декларативного описания структур диссертации; не полная формализация текста и доказательств.",
+  "statuses": {
+    "доказано": "Формальный результат при перечисленных предпосылках; доказательство остаётся авторским текстом.",
+    "измерено": "Выполненное измерение или анализ с указанным источником и областью вывода.",
+    "пилот": "Наблюдение реализуемости на одном учебном проекте.",
+    "предложено": "Описанная модель, метод или контракт; статус не утверждает измеренную эффективность.",
+    "план": "Протокол или программа будущего исследования; результатов нет."
+  },
+  "sources": {
+    "intro.problem": {
+      "path": "typst/parts/intro/problem.typ"
+    },
+    "intro.tasks": {
+      "path": "typst/parts/intro/goal-tasks.typ"
+    },
+    "intro.novelty": {
+      "path": "typst/parts/intro/novelty.typ"
+    },
+    "intro.positions": {
+      "path": "typst/parts/intro/positions.typ"
+    },
+    "intro.reliability": {
+      "path": "typst/parts/intro/reliability.typ"
+    },
+    "formal.model": {
+      "path": "typst/parts/section2/02-knowledge-model.typ"
+    },
+    "formal.transformations": {
+      "path": "typst/parts/section2/04-transformations.typ"
+    },
+    "formal.proofs": {
+      "path": "typst/parts/section2/05-formal-properties.typ"
+    },
+    "method.codesign": {
+      "path": "typst/parts/section3/01-co-design.typ"
+    },
+    "method.generate": {
+      "path": "typst/parts/section3/02-llm-integration.typ"
+    },
+    "method.verify": {
+      "path": "typst/parts/section3/03-verification.typ"
+    },
+    "method.guard": {
+      "path": "typst/parts/section3/05-guarded-process.typ"
+    },
+    "platform.architecture": {
+      "path": "typst/parts/section4/01-architecture.typ"
+    },
+    "study.evaluation": {
+      "path": "typst/parts/section4/04-evaluation.typ"
+    },
+    "study.pilot": {
+      "path": "typst/parts/section4/05-case-study.typ"
+    },
+    "study.protocol": {
+      "path": "experiment/README.md"
+    },
+    "study.runs1": {
+      "path": "experiment/results/runs.jsonl"
+    },
+    "study.runs2": {
+      "path": "experiment/results/runs_k.jsonl"
+    },
+    "study.summary1": {
+      "path": "typst/figures/exp_summary.json"
+    },
+    "study.summary2": {
+      "path": "typst/figures/exp_summary_k.json"
+    },
+    "study.sensitivity": {
+      "path": "experiment/sensitivity_k.py"
+    },
+    "study.sensitivity_results": {
+      "path": "experiment/results/sensitivity_k.json"
+    },
+    "study.compactness": {
+      "path": "experiment/derived/compactness.json"
+    },
+    "study.future": {
+      "path": "experiment/FULL_GLOSSARY_PROTOCOL.md"
+    },
+    "document.main": {
+      "path": "typst/disser.typ"
+    },
+    "document.autoref": {
+      "path": "typst/autoref.typ"
+    },
+    "document.intro": {
+      "path": "typst/parts/introduction.typ"
+    },
+    "document.general": {
+      "path": "typst/autoref/general.typ"
+    },
+    "document.chapter1": {
+      "path": "typst/parts/section1.typ"
+    },
+    "document.chapter2": {
+      "path": "typst/parts/section2.typ"
+    },
+    "document.chapter3": {
+      "path": "typst/parts/section3.typ"
+    },
+    "document.chapter4": {
+      "path": "typst/parts/section4.typ"
+    },
+    "document.conclusion": {
+      "path": "typst/parts/conclusion.typ"
+    },
+    "document.appendix": {
+      "path": "typst/parts/appendix-a.typ"
+    },
+    "document.bibliography": {
+      "path": "typst/parts/bibliography.typ"
+    },
+    "document.metadata": {
+      "path": "typst/metadata.typ"
+    },
+    "document.template": {
+      "path": "typst/template.typ"
+    },
+    "document.figures": {
+      "path": "typst/figures/model-m.typ"
+    },
+    "document.stats": {
+      "path": "typst/stats.json"
+    },
+    "document.stats_export": {
+      "path": "tools/export_stats.py"
+    },
+    "document.checks": {
+      "path": "tools/check_typst.py"
+    }
+  },
+  "nodes": [
+    {
+      "id": "research.problem",
+      "kind": "problem",
+      "title": "Разрыв между автоматическим созданием артефактов и согласованием их предметного смысла",
+      "source_refs": [
+        "intro.problem"
+      ],
+      "goal_refs": [
+        "research.goal"
+      ]
+    },
+    {
+      "id": "research.goal",
+      "kind": "goal",
+      "title": "Согласование знаний и автоматизация преобразования предметных описаний в программные артефакты",
+      "source_refs": [
+        "intro.tasks"
+      ],
+      "task_refs": [
+        "task.1",
+        "task.2",
+        "task.3",
+        "task.4",
+        "task.5"
+      ]
+    },
+    {
+      "id": "task.1",
+      "kind": "task",
+      "title": "Выявить разрывы коммуникации и требования к поддержке",
+      "source_refs": [
+        "intro.tasks"
+      ],
+      "result_refs": [
+        "result.model"
+      ]
+    },
+    {
+      "id": "task.2",
+      "kind": "task",
+      "title": "Построить многоуровневую модель представления знаний",
+      "source_refs": [
+        "intro.tasks"
+      ],
+      "result_refs": [
+        "result.model"
+      ]
+    },
+    {
+      "id": "task.3",
+      "kind": "task",
+      "title": "Разработать методику проектирования и эволюции ПОЯ",
+      "source_refs": [
+        "intro.tasks"
+      ],
+      "result_refs": [
+        "result.method"
+      ]
+    },
+    {
+      "id": "task.4",
+      "kind": "task",
+      "title": "Создать методы синтеза и проверки решений",
+      "source_refs": [
+        "intro.tasks"
+      ],
+      "result_refs": [
+        "result.synthesis"
+      ]
+    },
+    {
+      "id": "task.5",
+      "kind": "task",
+      "title": "Разработать критерии оценки, провести эксперимент и пилот",
+      "source_refs": [
+        "intro.tasks"
+      ],
+      "result_refs": [
+        "result.platform"
+      ]
+    },
+    {
+      "id": "result.model",
+      "kind": "result",
+      "title": "Модель M, неоднозначность и типизированное распространение изменений",
+      "source_refs": [
+        "intro.novelty"
+      ],
+      "object_refs": [
+        "formal.m",
+        "formal.skill"
+      ],
+      "position_refs": [
+        "position.1"
+      ],
+      "evidence_refs": [
+        "proof.p1",
+        "proof.p2",
+        "proof.p3",
+        "proof.p4",
+        "proof.p5",
+        "proof.l1",
+        "proof.l2",
+        "proof.l3"
+      ]
+    },
+    {
+      "id": "result.method",
+      "kind": "result",
+      "title": "Методика совместного проектирования и эволюции ПОЯ",
+      "source_refs": [
+        "intro.novelty",
+        "method.codesign"
+      ],
+      "position_refs": [
+        "position.2"
+      ],
+      "evidence_refs": [
+        "study.pilot"
+      ]
+    },
+    {
+      "id": "result.synthesis",
+      "kind": "result",
+      "title": "Синтез и верификация с обращением к эксперту и защитой проверки",
+      "source_refs": [
+        "intro.novelty"
+      ],
+      "object_refs": [
+        "method.generate",
+        "method.guard"
+      ],
+      "position_refs": [
+        "position.3"
+      ],
+      "evidence_refs": [
+        "proof.p5",
+        "study.pilot"
+      ]
+    },
+    {
+      "id": "result.platform",
+      "kind": "result",
+      "title": "Эталонная архитектура, пилотное ядро и методика оценки",
+      "source_refs": [
+        "intro.novelty",
+        "platform.architecture"
+      ],
+      "position_refs": [
+        "position.4"
+      ],
+      "evidence_refs": [
+        "study.series1",
+        "study.series2",
+        "study.sensitivity",
+        "study.compactness",
+        "study.pilot"
+      ]
+    },
+    {
+      "id": "position.1",
+      "kind": "defense_position",
+      "title": "Многоуровневая модель и проверка согласованности в пределах формализации",
+      "source_refs": [
+        "intro.positions"
+      ],
+      "object_refs": [
+        "formal.m",
+        "formal.skill"
+      ],
+      "evidence_refs": [
+        "proof.p1",
+        "proof.p2",
+        "proof.p3",
+        "proof.p4",
+        "proof.p5",
+        "proof.l1",
+        "proof.l2",
+        "proof.l3"
+      ]
+    },
+    {
+      "id": "position.2",
+      "kind": "defense_position",
+      "title": "Методика совместного проектирования и эволюции ПОЯ",
+      "source_refs": [
+        "intro.positions"
+      ],
+      "evidence_refs": [
+        "study.pilot"
+      ]
+    },
+    {
+      "id": "position.3",
+      "kind": "defense_position",
+      "title": "Синтез и верификация с формальными ограничениями и защитой проверки",
+      "source_refs": [
+        "intro.positions"
+      ],
+      "object_refs": [
+        "method.generate",
+        "method.guard"
+      ],
+      "evidence_refs": [
+        "proof.p5",
+        "study.pilot"
+      ]
+    },
+    {
+      "id": "position.4",
+      "kind": "defense_position",
+      "title": "Архитектура с пилотным ядром и результаты вычислительного эксперимента",
+      "source_refs": [
+        "intro.positions"
+      ],
+      "evidence_refs": [
+        "study.series1",
+        "study.series2",
+        "study.sensitivity",
+        "study.compactness",
+        "study.pilot"
+      ]
+    },
+    {
+      "id": "formal.m",
+      "kind": "model",
+      "title": "M = ⟨L_D, L_P, L_S, Φ, Ψ⟩",
+      "status": "предложено",
+      "source_refs": [
+        "formal.model"
+      ],
+      "fields": [
+        "L_D",
+        "L_P",
+        "L_S",
+        "Phi",
+        "Psi"
+      ],
+      "invariants": [
+        "L_P = P ∪ K; P ∩ K = ∅",
+        "Phi_D: L_P → 2^C; Phi_P: L_S → 2^L_P; Phi_S: Art → L_S"
+      ],
+      "bounds": [
+        "Сохранённая обратная трассировка не восстанавливает замысел из произвольного кода."
+      ]
+    },
+    {
+      "id": "formal.skill",
+      "kind": "skill_contract",
+      "title": "Навык k = ⟨p, I_k, O_k, pre_k, A_k, post_k, stop_k⟩",
+      "status": "предложено",
+      "source_refs": [
+        "formal.model"
+      ],
+      "fields": [
+        "p",
+        "I_k",
+        "O_k",
+        "pre_k",
+        "A_k",
+        "post_k",
+        "stop_k"
+      ],
+      "invariants": [
+        "p ∈ P; входы и выходы типизированы",
+        "Конечные действия и ограниченные повторения; конечный бюджет N_k",
+        "Принятие только при post_k; содержательный вопрос передаётся эксперту",
+        "Проверки и правила принятия вне области записи генератора"
+      ],
+      "bounds": [
+        "Контракт проверяется в выбранном разрешимом фрагменте; произвольный код внутри контракта не получает гарантии завершения."
+      ]
+    },
+    {
+      "id": "proof.p1",
+      "kind": "proposition",
+      "title": "Утверждение 1: разрешимость и сложность проверки",
+      "status": "доказано",
+      "source_refs": [
+        "formal.proofs"
+      ],
+      "anchor": "*Утверждение 1 (",
+      "assumptions": [
+        "Непустой конечный структурный снимок (n ≥ 1) с попарно непересекающимися уровнями",
+        "Формулы первого порядка над заданной сигнатурой",
+        "Для оценки времени: индексированный доступ к атомарным предикатам за O(1)"
+      ],
+      "bounds": [
+        "O(|φ| · n^qr(φ)); полиномиальность по данным при фиксированной формуле."
+      ]
+    },
+    {
+      "id": "proof.p2",
+      "kind": "proposition",
+      "title": "Утверждение 2: точность журнала нарушений",
+      "status": "доказано",
+      "source_refs": [
+        "formal.proofs"
+      ],
+      "anchor": "*Утверждение 2 (",
+      "requires_refs": [
+        "proof.p1"
+      ],
+      "assumptions": [
+        "Ограничение ∀x(α ⇒ β)",
+        "Полное точное вычисление всех наборов"
+      ],
+      "bounds": [
+        "Журнал точен относительно записанной формальной семантики; незаписанные правила не охвачены."
+      ]
+    },
+    {
+      "id": "proof.p3",
+      "kind": "proposition",
+      "title": "Утверждение 3: трассируемость при композиции отображений",
+      "status": "доказано",
+      "source_refs": [
+        "formal.proofs"
+      ],
+      "anchor": "*Утверждение 3 (",
+      "requires_refs": [
+        "proof.p1"
+      ],
+      "assumptions": [
+        "Сохранены отношения Phi_S, Phi_P, Phi_D",
+        "Для покрытия каждого артефакта: непустые связи на каждом переходе"
+      ],
+      "bounds": [
+        "Композиция и её обращение согласованы; предметная корректность кода проверяется отдельно."
+      ]
+    },
+    {
+      "id": "proof.p4",
+      "kind": "proposition",
+      "title": "Утверждение 4: завершаемость и точность анализа влияния",
+      "status": "доказано",
+      "source_refs": [
+        "formal.proofs"
+      ],
+      "anchor": "*Утверждение 4 (",
+      "assumptions": [
+        "Конечный граф D на конечном U",
+        "Изменённые элементы δ заданы"
+      ],
+      "bounds": [
+        "Наименьшая неподвижная точка равна достижимой области заданного D; полнота реальных зависимостей не доказана."
+      ]
+    },
+    {
+      "id": "proof.p5",
+      "kind": "proposition",
+      "title": "Утверждение 5: сохранение фиксированных инвариантов",
+      "status": "доказано",
+      "source_refs": [
+        "formal.proofs"
+      ],
+      "anchor": "*Утверждение 5 (",
+      "requires_refs": [
+        "proof.p1",
+        "proof.p2"
+      ],
+      "assumptions": [
+        "Исходное состояние удовлетворяет конечному фиксированному Phi_hard",
+        "Каждый переход принимается только после точной независимой проверки ограничений, синтаксиса и типов"
+      ],
+      "bounds": [
+        "Гарантия условна относительно неизменных инвариантов и проверяющего контура; существование подходящего кандидата не следует."
+      ]
+    },
+    {
+      "id": "proof.l1",
+      "kind": "lemma",
+      "title": "Лемма 1: проверка граничной неоднозначности",
+      "status": "доказано",
+      "source_refs": [
+        "formal.proofs"
+      ],
+      "anchor": "*Лемма 1 (",
+      "assumptions": [
+        "X и Y конечны и непусты; B ⊆ X",
+        "Проверка σ и конечного H разрешима на каждой табличной функции X → Y"
+      ],
+      "bounds": [
+        "Конечный перебор не заявлен полиномиальным; неполный поиск без свидетеля не доказывает однозначности."
+      ]
+    },
+    {
+      "id": "proof.l2",
+      "kind": "lemma",
+      "title": "Лемма 2: точность типизированного обхода",
+      "status": "доказано",
+      "source_refs": [
+        "formal.proofs"
+      ],
+      "anchor": "*Лемма 2 (",
+      "requires_refs": [
+        "proof.p4"
+      ],
+      "assumptions": [
+        "Конечный D_eta с параметрическими и семантическими рёбрами",
+        "Корни изменения типизированы; семантическая метка сохраняется"
+      ],
+      "bounds": [
+        "Семантический путь имеет приоритет; точность относится к заданным зависимостям и их типам."
+      ]
+    },
+    {
+      "id": "proof.l3",
+      "kind": "lemma",
+      "title": "Лемма 3: согласованность параметрической регенерации",
+      "status": "доказано",
+      "source_refs": [
+        "formal.proofs"
+      ],
+      "anchor": "*Лемма 3 (",
+      "assumptions": [
+        "Конечный DAG; сохранены все непосредственные входные зависимости",
+        "Преобразования фиксированы, тотальны и вычислимы",
+        "Комплект исходно согласован; меняются только исходные параметры",
+        "Все потомки регенерируются в топологическом порядке"
+      ],
+      "bounds": [
+        "Для циклов нужен отдельный механизм; предметная корректность преобразований и инварианты проверяются отдельно."
+      ]
+    },
+    {
+      "id": "method.generate",
+      "kind": "method",
+      "title": "Generate: четыре исхода и конечный бюджет",
+      "status": "предложено",
+      "source_refs": [
+        "method.generate"
+      ],
+      "anchor": "=== Алгоритм генерации с обращением к эксперту",
+      "requires_refs": [
+        "formal.skill",
+        "proof.l1",
+        "proof.p5"
+      ],
+      "context_fields": [
+        "spec_version",
+        "model_version",
+        "grammar",
+        "semantics",
+        "fixed_invariants",
+        "X",
+        "Y",
+        "B",
+        "independent_expected_results",
+        "check_versions",
+        "write_scope",
+        "attempt_budget",
+        "time_budget"
+      ],
+      "outcomes": {
+        "Done": [
+          "candidate",
+          "postcondition_record"
+        ],
+        "Ask": [
+          "question",
+          "evidence_or_witness"
+        ],
+        "Reject": [
+          "established_violation"
+        ],
+        "Unknown": [
+          "resource_or_check_failure"
+        ]
+      },
+      "invariants": [
+        "Done ⇒ pre(spec, context) ∧ post(candidate, spec, context)",
+        "Единый срок по монотонным часам; доверенный исполнитель прерывает операции",
+        "Проверки выполняются вне области записи генератора",
+        "Истечение бюджета даёт Unknown и не доказывает невозможность решения"
+      ],
+      "bounds": [
+        "Алгоритм предложен; приведённый пример не является новой серией ИИ-прогонов."
+      ]
+    },
+    {
+      "id": "method.guard",
+      "kind": "method",
+      "title": "Защищённый проверяющий контур",
+      "status": "предложено",
+      "source_refs": [
+        "method.guard",
+        "document.appendix"
+      ],
+      "qualitative_basis": "Приложение А: наблюдения инструкций, сценариев и проверок портфеля проектов; качественное основание состава процедуры, без сравнительного измерения её эффективности.",
+      "requires_refs": [
+        "proof.p5"
+      ],
+      "contract_fields": [
+        "accepted_specification",
+        "layer_dependencies",
+        "preconditions",
+        "postconditions",
+        "write_scope",
+        "protected_oracle",
+        "mandatory_checks",
+        "version_snapshot"
+      ],
+      "invariants": [
+        "Исходные спецификации, оракул, проверки и правила приёмки защищены от генератора",
+        "Мутационная проверка: успешная база → неэквивалентная мутация → обнаружение нарушения → восстановление → повторная база",
+        "Сохраняются base/current/proposed; смысловой конфликт передаётся эксперту",
+        "Сливаются исходные спецификации; производные регенерируются и принимаются заново"
+      ],
+      "bounds": [
+        "Наличие инструкции не доказывает её программного исполнения.",
+        "Полнота требований, точность оракула и достаточность мутаций остаются предпосылками; эффект процедуры не измерен."
+      ]
+    },
+    {
+      "id": "study.series1",
+      "kind": "study",
+      "title": "Историческая серия 1: полная постановка",
+      "status": "измерено",
+      "execution": "completed",
+      "mode": "historical_runs",
+      "source_refs": [
+        "study.protocol",
+        "study.runs1",
+        "study.summary1",
+        "study.evaluation"
+      ],
+      "conditions": [
+        "A_python",
+        "B_spec",
+        "C_dsl"
+      ],
+      "metric_refs": [
+        "metric.series1.n",
+        "metric.series1.python",
+        "metric.series1.spec",
+        "metric.series1.dsl"
+      ],
+      "bounds": [
+        "Одна предметная область, синтетические данные, эффект потолка; отсутствие значимых различий не доказывает эквивалентности."
+      ]
+    },
+    {
+      "id": "study.series2",
+      "kind": "study",
+      "title": "Историческая серия 2: краткая постановка и доступное знание",
+      "status": "измерено",
+      "execution": "completed",
+      "mode": "historical_runs",
+      "source_refs": [
+        "study.protocol",
+        "study.runs2",
+        "study.summary2",
+        "study.evaluation"
+      ],
+      "conditions": [
+        "K_A_none",
+        "K_B_glossary",
+        "K_C_dsl"
+      ],
+      "metric_refs": [
+        "metric.series2.none",
+        "metric.series2.glossary",
+        "metric.series2.dsl",
+        "metric.series2.p"
+      ],
+      "bounds": [
+        "В исходном глоссарии отсутствовали два соглашения; строгое различие не изолирует эффект формы знания."
+      ]
+    },
+    {
+      "id": "study.sensitivity",
+      "kind": "study",
+      "title": "Последующий анализ чувствительности двух краевых соглашений",
+      "status": "измерено",
+      "execution": "completed",
+      "mode": "sensitivity",
+      "source_refs": [
+        "study.sensitivity",
+        "study.sensitivity_results",
+        "study.evaluation"
+      ],
+      "anchor": "*Анализ чувствительности.*",
+      "based_on_refs": [
+        "study.series2"
+      ],
+      "metric_refs": [
+        "metric.sensitivity.one.none",
+        "metric.sensitivity.one.glossary",
+        "metric.sensitivity.one.dsl",
+        "metric.sensitivity.both.none",
+        "metric.sensitivity.both.glossary",
+        "metric.sensitivity.both.dsl"
+      ],
+      "bounds": [
+        "Не новые прогоны; исходная зарегистрированная строгая оценка сохраняется. Одна краевая трактовка и обе трактовки имеют отдельные поля JSON."
+      ]
+    },
+    {
+      "id": "study.compactness",
+      "kind": "study",
+      "title": "Последующее перекодирование сохранённых AST в текстовый ADSL-K",
+      "status": "измерено",
+      "execution": "completed",
+      "mode": "post_hoc_reencoding",
+      "source_refs": [
+        "study.compactness",
+        "study.protocol",
+        "study.evaluation"
+      ],
+      "based_on_refs": [
+        "study.series2"
+      ],
+      "metric_refs": [
+        "metric.compact.json",
+        "metric.compact.text",
+        "metric.compact.reference"
+      ],
+      "bounds": [
+        "Все исторические записи учитываются, ошибочные решения не исключаются.",
+        "Измеряются лексемы, не токены модели и не усилия человека; историческая корректность не переоценивается."
+      ]
+    },
+    {
+      "id": "study.pilot",
+      "kind": "study",
+      "title": "Пилот: аналитическое приложение и квалификационная работа",
+      "status": "пилот",
+      "execution": "completed",
+      "mode": "single_project_pilot",
+      "source_refs": [
+        "study.pilot"
+      ],
+      "bounds": [
+        "Один учебный проект; реализуемость согласованных артефактов, без контрольной группы и измеренного ускорения.",
+        "Промышленное внедрение и воспроизводимость эффекта на серии организаций не заявлены."
+      ]
+    },
+    {
+      "id": "study.full_glossary",
+      "kind": "study",
+      "title": "Новый контроль с полным текстовым глоссарием",
+      "status": "план",
+      "execution": "not_run",
+      "mode": "future_control",
+      "source_refs": [
+        "study.future",
+        "study.protocol"
+      ],
+      "based_on_refs": [
+        "study.sensitivity"
+      ],
+      "bounds": [
+        "Подготовка стенда не является запуском ИИ; результатов ещё нет.",
+        "До запуска фиксируются протокол, версии, контрольные суммы и новый каталог; прежние данные не заменяются."
+      ]
+    },
+    {
+      "id": "study.direct_text_dsl",
+      "kind": "study",
+      "title": "Прямая генерация компактного текстового синтаксиса ADSL-K и ремонт по журналу нарушений (H7, H9)",
+      "status": "план",
+      "execution": "not_run",
+      "mode": "future_direct_dsl",
+      "source_refs": [
+        "study.protocol",
+        "study.evaluation"
+      ],
+      "based_on_refs": [
+        "study.compactness",
+        "proof.p2"
+      ],
+      "anchor": "==== Проверяемые гипотезы дальнейших серий",
+      "planned_metrics": [
+        "Доля верных решений текстового ПОЯ",
+        "Выходные токены модели",
+        "Стоимость верного решения",
+        "Число шагов ремонта до схождения"
+      ],
+      "bounds": [
+        "Гипотезы H7 и H9 зафиксированы до запусков; прогоны прямой генерации текстового ADSL-K пока не выполнялись."
+      ]
+    },
+    {
+      "id": "study.ambiguity_and_transfer",
+      "kind": "study",
+      "title": "Проверка эскалации граничной неоднозначности и межвендорной переносимости (H8, H10)",
+      "status": "план",
+      "execution": "not_run",
+      "mode": "future_ambiguity_transfer",
+      "source_refs": [
+        "study.protocol",
+        "study.evaluation"
+      ],
+      "based_on_refs": [
+        "proof.l1",
+        "method.generate",
+        "study.series2"
+      ],
+      "anchor": "==== Проверяемые гипотезы дальнейших серий",
+      "planned_metrics": [
+        "Точность и полнота эскалации Ask",
+        "Доля молчаливых ложных принятий",
+        "Точность на независимых семействах моделей",
+        "Воспроизводимость повторов"
+      ],
+      "bounds": [
+        "Гипотезы H8 и H10 предварительно зарегистрированы; измерения на корпусе неоднозначностей и внешних семействах моделей не проводились."
+      ]
+    },
+    {
+      "id": "study.projects",
+      "kind": "study",
+      "title": "Программа сравнения серии проектов",
+      "status": "план",
+      "execution": "not_run",
+      "mode": "future_projects",
+      "source_refs": [
+        "study.evaluation"
+      ],
+      "anchor": "==== Оценка на серии проектов",
+      "planned_metrics": [
+        "Время разработки",
+        "Итерации согласования",
+        "Плотность дефектов",
+        "Доля порождённых артефактов",
+        "Расхождения со спецификацией",
+        "Время освоения",
+        "Удовлетворённость"
+      ]
+    },
+    {
+      "id": "study.people",
+      "kind": "study",
+      "title": "Исследование усилий рецензирования с участием людей",
+      "status": "план",
+      "execution": "not_run",
+      "mode": "future_human_study",
+      "source_refs": [
+        "study.evaluation"
+      ],
+      "anchor": "==== Исследование с участием людей: протокол",
+      "planned_metrics": [
+        "Время рецензирования",
+        "Обнаруженные внедрённые дефекты",
+        "Ошибочно принятые результаты",
+        "NASA-TLX"
+      ],
+      "bounds": [
+        "Гипотезы и анализ регистрируются до набора участников; уменьшение трудозатрат пока не подтверждено."
+      ]
+    },
+    {
+      "id": "document.structure",
+      "kind": "document_structure",
+      "title": "Источники и производные представления документа",
+      "source_refs": [
+        "document.main",
+        "document.autoref",
+        "document.intro",
+        "document.general",
+        "document.chapter1",
+        "document.chapter2",
+        "document.chapter3",
+        "document.chapter4",
+        "document.conclusion",
+        "document.appendix",
+        "document.bibliography",
+        "document.metadata",
+        "document.template",
+        "document.figures",
+        "document.stats_export",
+        "document.checks"
+      ],
+      "metric_refs": [
+        "metric.document.pages",
+        "metric.document.figures",
+        "metric.document.tables",
+        "metric.document.sources"
+      ],
+      "rules": [
+        "Порядок включений глав читается из typst/disser.typ; порядок подразделов — из обёрток sectionN.typ.",
+        "После заключения, сокращений и библиографии подключается приложение А с качественными материалами анализа портфеля проектов.",
+        "Общие формулировки введения и автореферата берутся из typst/parts/intro/*.typ; эта модель хранит указатели и краткие названия, не заменяет текст.",
+        "Метаданные — typst/metadata.typ; оформление — typst/template.typ.",
+        "Рисунки: исходники typst/figures/*.typ → SVG/PNG; включение и метки fig:* остаются в подразделах.",
+        "Таблицы: определения и метки tab:* остаются в Typst; отдельной ручной копии таблиц нет.",
+        "Библиография: канонический нумерованный список typst/parts/bibliography.typ; идентификаторы отдельных источников в этот прототип не перенесены.",
+        "Числа объёма читаются из typst/stats.json, обновляемого существующей сборкой."
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "metric.series1.n",
+      "title": "Число прогонов серии 1",
+      "source_ref": "study.summary1",
+      "pointer": "/n_runs",
+      "unit": "прогоны",
+      "study_ref": "study.series1"
+    },
+    {
+      "id": "metric.series1.python",
+      "title": "Доля правильных решений A_python",
+      "source_ref": "study.summary1",
+      "pointer": "/by_condition/A_python/rate",
+      "unit": "доля",
+      "study_ref": "study.series1"
+    },
+    {
+      "id": "metric.series1.spec",
+      "title": "Доля правильных решений B_spec",
+      "source_ref": "study.summary1",
+      "pointer": "/by_condition/B_spec/rate",
+      "unit": "доля",
+      "study_ref": "study.series1"
+    },
+    {
+      "id": "metric.series1.dsl",
+      "title": "Доля правильных решений C_dsl",
+      "source_ref": "study.summary1",
+      "pointer": "/by_condition/C_dsl/rate",
+      "unit": "доля",
+      "study_ref": "study.series1"
+    },
+    {
+      "id": "metric.series2.none",
+      "title": "Доля правильных решений K_A_none",
+      "source_ref": "study.summary2",
+      "pointer": "/by_condition/K_A_none/rate",
+      "unit": "доля",
+      "study_ref": "study.series2"
+    },
+    {
+      "id": "metric.series2.glossary",
+      "title": "Доля правильных решений K_B_glossary",
+      "source_ref": "study.summary2",
+      "pointer": "/by_condition/K_B_glossary/rate",
+      "unit": "доля",
+      "study_ref": "study.series2"
+    },
+    {
+      "id": "metric.series2.dsl",
+      "title": "Доля правильных решений K_C_dsl",
+      "source_ref": "study.summary2",
+      "pointer": "/by_condition/K_C_dsl/rate",
+      "unit": "доля",
+      "study_ref": "study.series2"
+    },
+    {
+      "id": "metric.series2.p",
+      "title": "Исторический строгий Мак-Немар: язык / глоссарий",
+      "source_ref": "study.summary2",
+      "pointer": "/pairs/K_C_dsl vs K_B_glossary/p_mcnemar",
+      "unit": "p",
+      "study_ref": "study.series2"
+    },
+    {
+      "id": "metric.sensitivity.one.none",
+      "title": "Одно соглашение: доля правильных решений K_A_none",
+      "source_ref": "study.sensitivity_results",
+      "pointer": "/by_condition/K_A_none/rate",
+      "unit": "доля",
+      "study_ref": "study.sensitivity"
+    },
+    {
+      "id": "metric.sensitivity.one.glossary",
+      "title": "Одно соглашение: доля правильных решений K_B_glossary",
+      "source_ref": "study.sensitivity_results",
+      "pointer": "/by_condition/K_B_glossary/rate",
+      "unit": "доля",
+      "study_ref": "study.sensitivity"
+    },
+    {
+      "id": "metric.sensitivity.one.dsl",
+      "title": "Одно соглашение: доля правильных решений K_C_dsl",
+      "source_ref": "study.sensitivity_results",
+      "pointer": "/by_condition/K_C_dsl/rate",
+      "unit": "доля",
+      "study_ref": "study.sensitivity"
+    },
+    {
+      "id": "metric.sensitivity.both.none",
+      "title": "Оба соглашения: доля правильных решений K_A_none",
+      "source_ref": "study.sensitivity_results",
+      "pointer": "/both/by_condition/K_A_none/rate",
+      "unit": "доля",
+      "study_ref": "study.sensitivity"
+    },
+    {
+      "id": "metric.sensitivity.both.glossary",
+      "title": "Оба соглашения: доля правильных решений K_B_glossary",
+      "source_ref": "study.sensitivity_results",
+      "pointer": "/both/by_condition/K_B_glossary/rate",
+      "unit": "доля",
+      "study_ref": "study.sensitivity"
+    },
+    {
+      "id": "metric.sensitivity.both.dsl",
+      "title": "Оба соглашения: доля правильных решений K_C_dsl",
+      "source_ref": "study.sensitivity_results",
+      "pointer": "/both/by_condition/K_C_dsl/rate",
+      "unit": "доля",
+      "study_ref": "study.sensitivity"
+    },
+    {
+      "id": "metric.compact.json",
+      "title": "Сохранённые программы агента: медиана исходного JSON",
+      "source_ref": "study.compactness",
+      "pointer": "/conditions/K_C_dsl/original_median",
+      "unit": "лексемы",
+      "study_ref": "study.compactness"
+    },
+    {
+      "id": "metric.compact.text",
+      "title": "Те же программы агента: медиана текстового представления",
+      "source_ref": "study.compactness",
+      "pointer": "/conditions/K_C_dsl/compact_median",
+      "unit": "лексемы",
+      "study_ref": "study.compactness"
+    },
+    {
+      "id": "metric.compact.reference",
+      "title": "Эталоны отдельно: медиана текстового представления",
+      "source_ref": "study.compactness",
+      "pointer": "/reference_summary/compact_median",
+      "unit": "лексемы",
+      "study_ref": "study.compactness"
+    },
+    {
+      "id": "metric.document.pages",
+      "title": "Страницы диссертации",
+      "source_ref": "document.stats",
+      "pointer": "/pages",
+      "unit": "страницы"
+    },
+    {
+      "id": "metric.document.figures",
+      "title": "Рисунки диссертации",
+      "source_ref": "document.stats",
+      "pointer": "/figures",
+      "unit": "рисунки"
+    },
+    {
+      "id": "metric.document.tables",
+      "title": "Таблицы диссертации",
+      "source_ref": "document.stats",
+      "pointer": "/tables",
+      "unit": "таблицы"
+    },
+    {
+      "id": "metric.document.sources",
+      "title": "Источники библиографии",
+      "source_ref": "document.stats",
+      "pointer": "/sources",
+      "unit": "источники"
+    }
+  ],
+  "mapping_note": "Связи задача → результат и результат → положение являются редакционной картой для навигации по исходным формулировкам. Они не заменяют авторское обоснование. Статус доказательства или измерения не наследуется составным результатом либо положением целиком."
+}

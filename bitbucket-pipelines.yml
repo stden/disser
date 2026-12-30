@@ -1,0 +1,12 @@
+# Линтер согласованности, сборка диссертации и автореферата (Typst).
+image: ubuntu:24.04
+
+pipelines:
+  default:
+    - step:
+        script:
+          - ./scripts/ci_deps.sh
+          - ./scripts/ci.sh
+        artifacts:
+          - build/disser.pdf
+          - build/autoref.pdf

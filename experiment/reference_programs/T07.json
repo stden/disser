@@ -1,0 +1,153 @@
+{
+ "steps": [
+  {
+   "filter": {
+    "table": "accidents",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2023
+     }
+    ],
+    "as": "a"
+   }
+  },
+  {
+   "group": {
+    "table": "a",
+    "by": [
+     "region"
+    ],
+    "agg": {
+     "dead": [
+      "sum",
+      "dead"
+     ]
+    },
+    "as": "g"
+   }
+  },
+  {
+   "filter": {
+    "table": "population",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2023
+     }
+    ],
+    "as": "p"
+   }
+  },
+  {
+   "select": {
+    "table": "p",
+    "columns": [
+     "region",
+     "population"
+    ],
+    "as": "p2"
+   }
+  },
+  {
+   "join": {
+    "left": "g",
+    "right": "p2",
+    "on": [
+     "region"
+    ],
+    "how": "inner",
+    "as": "j"
+   }
+  },
+  {
+   "derive": {
+    "table": "j",
+    "cols": {
+     "dead_per_100k": {
+      "op": "*",
+      "args": [
+       {
+        "op": "/",
+        "args": [
+         {
+          "col": "dead"
+         },
+         {
+          "col": "population"
+         }
+        ]
+       },
+       100000
+      ]
+     }
+    },
+    "as": "d"
+   }
+  },
+  {
+   "window": {
+    "table": "d",
+    "cols": {
+     "avg": {
+      "fn": "mean",
+      "col": "dead_per_100k",
+      "partition": []
+     }
+    },
+    "as": "w"
+   }
+  },
+  {
+   "derive": {
+    "table": "w",
+    "cols": {
+     "above": {
+      "op": ">",
+      "args": [
+       {
+        "col": "dead_per_100k"
+       },
+       {
+        "col": "avg"
+       }
+      ]
+     }
+    },
+    "as": "x"
+   }
+  },
+  {
+   "filter": {
+    "table": "x",
+    "where": [
+     {
+      "col": "above",
+      "op": "==",
+      "value": 1
+     }
+    ],
+    "as": "f"
+   }
+  }
+ ],
+ "output": {
+  "table": "f",
+  "columns": [
+   "region",
+   "dead_per_100k"
+  ],
+  "sort": [
+   [
+    "dead_per_100k",
+    "desc"
+   ],
+   [
+    "region",
+    "asc"
+   ]
+  ]
+ }
+}

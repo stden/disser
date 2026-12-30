@@ -1,0 +1,13 @@
+# Линтер согласованности, сборка диссертации и автореферата (Typst).
+image: ubuntu:24.04
+
+build:
+  stage: build
+  script:
+    - ./scripts/ci_deps.sh
+    - ./scripts/ci.sh
+  artifacts:
+    paths:
+      - build/disser.pdf
+      - build/autoref.pdf
+    expire_in: 1 week

@@ -1,0 +1,366 @@
+[
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "G_D = (C,R,A)",
+    "scenario": "methods_loyalty_graph",
+    "reason": "Предметный снимок содержит четыре типизированных концепта и объявленные отношения.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "C = {c,a,e,pi}",
+    "scenario": "methods_loyalty_graph",
+    "reason": "Независимый ожидаемый набор концептов и их типов проверяется целиком.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "R = {(e,c),(c,a),(e,pi),(pi,a)}",
+    "scenario": "methods_loyalty_graph",
+    "reason": "Оракул фиксирует четыре предметные связи без лишних или пропущенных рёбер.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "S = {0,dots,A_(\"max\")}",
+    "scenario": "methods_amount_domain",
+    "reason": "Отрицательные, выходящие за A_max, дробные, логические и строковые суммы отвергаются.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "1 <= T < A_(\"max\")",
+    "scenario": "methods_grammar",
+    "reason": "Отдельно от РБНФ проверяются нулевой и предельный пороги.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "Q = 10000",
+    "scenario": "methods_boundary",
+    "reason": "Ожидаемые 99,100,200 заданы числовыми оракулами независимо от интерпретатора.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "0 <= q_0 < q_1 <= Q",
+    "scenario": "methods_small_policies",
+    "reason": "840 политик включают нулевую и максимальную ставки; равные, обратные и превышающие Q ставки отдельно отвергаются грамматическим сценарием.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "X = Y = S",
+    "scenario": "methods_typed_relation",
+    "reason": "Суммы и начисления должны принадлежать одному конечному целочисленному сорту; bool и float не подменяют int.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "b = floor(s q_i / Q)",
+    "scenario": "methods_small_policies",
+    "reason": "Все суммы 840 малых политик сравниваются с Fraction и floor, включая крайние ставки.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "phi_1: forall s in S: exists b in S: italic(\"Acc\")(s,b)",
+    "scenario": "methods_invariants",
+    "reason": "Удаление единственного результата конкретной суммы нарушает существование.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "phi_2: forall s,b,b' in S: (italic(\"Acc\")(s,b) and italic(\"Acc\")(s,b')) => b = b'",
+    "scenario": "methods_invariants",
+    "reason": "Два результата одного входа нарушают функциональность.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "phi_3: forall s,b in S: italic(\"Acc\")(s,b) => 0 <= b <= s",
+    "scenario": "methods_invariants",
+    "reason": "Результат выше суммы покупки нарушает диапазон при сохранении конечных сортов.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "phi_4: forall s_1,s_2,b_1,b_2 in S: (s_1 <= s_2 and italic(\"Acc\")(s_1,b_1) and italic(\"Acc\")(s_2,b_2)) => b_1 <= b_2",
+    "scenario": "methods_invariants_exhaustive",
+    "reason": "На всех 512 отношениях Acc оптимизированная проверка совпадает с прямым вычислением кванторов, включая равные входы.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "H = {phi_1,phi_2,phi_3,phi_4} subset.eq cal(L)",
+    "scenario": "methods_invariants_full_domain",
+    "reason": "Строгая и нестрогая интерпретации проверены по H на всех 20002 суммах конечной области.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "p_a = chevron.l \"начисление\", \"подтверждённая покупка\", {\"клиент\", \"исполнитель\"}, H chevron.r",
+    "scenario": "methods_loyalty_graph",
+    "reason": "Ожидаемые цель, контекст, участники и H сценария проверены как целый кортеж.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "Phi_D(p_a) = C",
+    "scenario": "methods_loyalty_graph",
+    "reason": "Основание сценария включает все четыре концепта предметного графа.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "sigma_0: базовая ветвь при s < T, повышенная при s > T, равенство открыто",
+    "scenario": "methods_partial_ambiguity",
+    "reason": "До генерации возвращается вопрос о 10000 и допустимые разные результаты 100 и 200.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "f_(italic(\"strict\")) и f_(italic(\"incl\"))",
+    "scenario": "methods_boundary",
+    "reason": "Шесть независимых ожидаемых значений различают функции только на принятой границе.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "forall s,b in S: italic(\"Acc\")(s,b) <=> (s > T and F_1(s,b)) or (s <= T and F_0(s,b))",
+    "scenario": "methods_sigma1",
+    "reason": "Полный конечный оракул sigma1 отвергает >= с контрпримером s=10000.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "\"Rule\"(T,o,q_1,q_0)",
+    "scenario": "methods_grammar",
+    "reason": "Конструкция разбирается из русской записи; диапазоны параметров проверяются отдельно от синтаксиса.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/01-co-design.typ",
+    "expression": "РБНФ правила начисления: знак = \">\" | \">=\"",
+    "scenario": "methods_grammar",
+    "reason": "Проверяются оба допустимых оператора, обязательные пробелы и ;, ASCII-цифры, отрицательные и неверные параметры.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "\"Done\"(c,e) => italic(\"pre\")(sigma,chi) and italic(\"post\")(c,sigma,chi)",
+    "scenario": "methods_done",
+    "reason": "Done содержит кандидата и протокол всех 20002 входов, H и фиксированных версий основания.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "Generate(spec, context)",
+    "scenario": "methods_retry",
+    "reason": "Неверный >= не принимается; последующий строгий кандидат принимается за две попытки.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "\"Ask\"(q,w)",
+    "scenario": "methods_partial_ambiguity",
+    "reason": "Вопрос содержит предметное условие, сумму и числовое свидетельство расхождения.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "\"Reject\"(r)",
+    "scenario": "methods_empty_interpretations",
+    "reason": "Недопустимый b(T) несовместим с диапазоном и монотонностью: генерация не вызывается.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "\"Unknown\"(r)",
+    "scenario": "methods_attempt_budget",
+    "reason": "Три одинаковых неверных кандидата исчерпывают попытки; неизвестность не означает отсутствия реализации.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "Inspect: missing",
+    "scenario": "methods_missing_condition",
+    "reason": "Отсутствие подтверждённости покупки возвращается конкретным вопросом со ссылкой на исходный регламент.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "Inspect: неполный поиск не даёт исхода однозначности",
+    "scenario": "methods_incomplete_search",
+    "reason": "Незавершённая обязательная проверка Inspect останавливает алгоритм до Propose.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "deadline := monotonic() + context.time_budget",
+    "scenario": "methods_deadline",
+    "reason": "Все действия получают один абсолютный срок; fake executor прерывает долгую генерацию на нём, бюджет не обновляется при повторе.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "Срок проверяется после получения результата и перед принятием",
+    "scenario": "methods_deadline",
+    "reason": "Успешная последняя Validate на точном deadline даёт Unknown, а не Done.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "if code.timeout: return Unknown(\"generation\")",
+    "scenario": "methods_generation_timeout",
+    "reason": "Локальный тайм-аут Propose различается с успешным получением кандидата.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "Validate: незавершённое вычисление не принимается",
+    "scenario": "methods_validation_timeout",
+    "reason": "Прерывание Validate до общего срока возвращает Unknown(validation).",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "if result == unknown: return Unknown(reason)",
+    "scenario": "methods_validation_unknown",
+    "reason": "Недоступная обязательная проверка не превращается в успешное ограничение.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "if result == semantic_gap: return Ask(result.question, result.evidence)",
+    "scenario": "methods_semantic_gap",
+    "reason": "Пробел об отменённой покупке прекращает повторения после одной попытки и передаётся эксперту.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "Контекст содержит число попыток N и общий временной бюджет",
+    "scenario": "methods_invalid_launch",
+    "reason": "Отрицательные, дробные и логические попытки, бесконечный, NaN и отрицательный срок отвергаются как неверный запуск.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "Исчерпание попыток не доказывает отсутствия реализации",
+    "scenario": "methods_zero_budget",
+    "reason": "Ноль попыток или нулевой срок дают Unknown без вызова генератора.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/03-verification.typ",
+    "expression": "Таблица граничных тестов: 9999→99, 10000→100/200, 10001→200",
+    "scenario": "methods_boundary",
+    "reason": "Шесть значений явно заданы в feature как независимые ожидаемые результаты.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/03-verification.typ",
+    "expression": "Оракул утверждается независимо от генерации кода",
+    "scenario": "methods_oracle_independent",
+    "reason": "Кандидат с >= не может заменить фиксированные ожидаемые 99,100,200, а функция спецификации не вызывает интерпретатор кандидата.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/04-automation.typ",
+    "expression": "T = 10000 → T = 12000 при A_(\"max\") >= 12001",
+    "scenario": "methods_regeneration",
+    "reason": "Изменение допустимого порога формирует новый единый комплект кода, контрольных случаев, документации и трассировок.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/04-automation.typ",
+    "expression": "11999,12000,12001 → 119,120,240",
+    "scenario": "methods_regeneration",
+    "reason": "Новые ожидаемые суммы перечислены непосредственно в независимом assert; строгий оператор сохранён.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/04-automation.typ",
+    "expression": "p_m: комплект «код — тесты — документация — трассировки»",
+    "scenario": "methods_regeneration",
+    "reason": "Все производные связываются с новой версией sigma1-v2; комплект остаётся непроверенным до нового принятия.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/05-guarded-process.typ",
+    "expression": "Область записи: спецификации, оракул, проверки и правила приёмки защищены отдельно",
+    "scenario": "methods_protected_checks",
+    "reason": "Любая заявленная запись в checks/oracle/accepted_model/acceptance_rules блокирует принятие кандидата; основание не меняется.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/05-guarded-process.typ",
+    "expression": "Независимость проверяющего контура",
+    "scenario": "methods_checker_immutable",
+    "reason": "Три прямые попытки заменить операцию Validate через контекст блокируются read-only mapping; это модель ограничения, не OS-изоляция.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/05-guarded-process.typ",
+    "expression": "После последующей правки прежний результат проверки не является основанием принятия",
+    "scenario": "methods_snapshot",
+    "reason": "Даже успешная проверка v1 не принимает v2; неизвестная и неуспешная проверки не принимают v1.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/05-guarded-process.typ",
+    "expression": "Мутационная чувствительность: успешный базовый прогон → неэквивалентная мутация → поведенческий отказ → восстановление",
+    "scenario": "methods_mutation",
+    "reason": "Граница ловит >→>=; без неё мутация выживает. Эквивалентная и некорректная мутации не объявляются свидетельством чувствительности; исходная неизменяемая политика проверяется повторно.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/05-guarded-process.typ",
+    "expression": "Три версии: базовая, текущая принятая, предложенная",
+    "scenario": "methods_three_way_merge",
+    "reason": "Неизменённое устаревшее чтение не перезаписывает новый порог; одинаковые изменения согласуются; разные пересекающиеся изменения дают Ask.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/05-guarded-process.typ",
+    "expression": "Непересекающиеся правки могут менять одно предметное правило",
+    "scenario": "methods_three_way_merge",
+    "reason": "Независимое содержательное рассмотрение выявляет последствия 200/100 даже при разных полях правки и возвращает Ask; конфликт с H даёт Reject.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/05-guarded-process.typ",
+    "expression": "Сливаются исходные спецификации, производные заново порождаются и проверяются",
+    "scenario": "methods_regeneration",
+    "reason": "Прежний протокол не переносится на sigma1-v2; сгенерированный комплект имеет checked=False.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "Естественный текст без согласованной формализации не считается достаточным предусловием",
+    "scenario": "methods_invalid_launch",
+    "reason": "Строка предметного пожелания отвергается до Inspect и Propose; неверный порог отдельно отвергается Inspect.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "Validate: синтаксическая проверка целевого языка",
+    "scenario": "methods_invalid_candidate",
+    "reason": "Свободный текст вместо конструкции Rule не вызывает крах и не принимается; конечные попытки дают Unknown.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "history → Propose; Done только после независимого Validate",
+    "scenario": "methods_feedback_history",
+    "reason": "Следующий кандидат исправляется только по точной диагностике отказа; история и валидатор защищены от изменения, самопровозглашённый pass не принимается.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section3/02-llm-integration.typ",
+    "expression": "max(0, floor((T-1)q_0/Q)) ≤ b(T) ≤ min(T, floor((T+1)q_1/Q))",
+    "scenario": "methods_boundary_interval",
+    "reason": "Интервал сопоставлен со всеми допустимыми таблицами 18 малых политик; отдельный пример проверяет Inspect на большой области без перечисления функций.",
+    "mode": "reference_model"
+  }
+]

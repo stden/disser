@@ -1,0 +1,260 @@
+{
+  "mutations": [
+    {
+      "id": "fo_quantifiers",
+      "file": "bdd/formal.py",
+      "tag": "formal_fo_forall_exists",
+      "detected": true,
+      "scenarios": 1,
+      "statuses": [
+        "failed"
+      ]
+    },
+    {
+      "id": "semantic_root_lost",
+      "file": "bdd/formal.py",
+      "tag": "formal_typed_semantic_root",
+      "detected": true,
+      "scenarios": 1,
+      "statuses": [
+        "failed"
+      ]
+    },
+    {
+      "id": "empty_models_unique",
+      "file": "bdd/formal.py",
+      "tag": "formal_amb_incompatible",
+      "detected": true,
+      "scenarios": 1,
+      "statuses": [
+        "failed"
+      ]
+    },
+    {
+      "id": "transitive_reach_lost",
+      "file": "bdd/formal.py",
+      "tag": "formal_reach_cycle",
+      "detected": true,
+      "scenarios": 1,
+      "statuses": [
+        "failed"
+      ]
+    },
+    {
+      "id": "regeneration_cycle_ignored",
+      "file": "bdd/formal.py",
+      "tag": "formal_regeneration_cycle",
+      "detected": true,
+      "scenarios": 1,
+      "statuses": [
+        "failed"
+      ]
+    },
+    {
+      "id": "strict_threshold_inclusive",
+      "file": "bdd/methods.py",
+      "tag": "methods_boundary",
+      "detected": true,
+      "scenarios": 6,
+      "statuses": [
+        "passed",
+        "failed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ]
+    },
+    {
+      "id": "floor_replaced_round",
+      "file": "bdd/methods.py",
+      "tag": "methods_boundary",
+      "detected": true,
+      "scenarios": 6,
+      "statuses": [
+        "failed",
+        "passed",
+        "passed",
+        "failed",
+        "passed",
+        "passed"
+      ]
+    },
+    {
+      "id": "last_deadline_removed",
+      "file": "bdd/methods.py",
+      "tag": "methods_deadline",
+      "detected": true,
+      "scenarios": 4,
+      "statuses": [
+        "passed",
+        "passed",
+        "failed",
+        "passed"
+      ]
+    },
+    {
+      "id": "protected_write_allowed",
+      "file": "bdd/methods.py",
+      "tag": "methods_protected_checks",
+      "detected": true,
+      "scenarios": 6,
+      "statuses": [
+        "failed",
+        "failed",
+        "failed",
+        "failed",
+        "passed",
+        "passed"
+      ]
+    },
+    {
+      "id": "stale_snapshot_accepted",
+      "file": "bdd/methods.py",
+      "tag": "methods_snapshot",
+      "detected": true,
+      "scenarios": 4,
+      "statuses": [
+        "passed",
+        "failed",
+        "passed",
+        "passed"
+      ]
+    },
+    {
+      "id": "mcnemar_one_sided",
+      "file": "experiment/analyze.py",
+      "tag": "empirical_mcnemar",
+      "detected": true,
+      "scenarios": 5,
+      "statuses": [
+        "passed",
+        "failed",
+        "failed",
+        "failed",
+        "failed"
+      ]
+    },
+    {
+      "id": "wilson_empty_changed",
+      "file": "experiment/analyze.py",
+      "tag": "empirical_wilson",
+      "detected": true,
+      "scenarios": 4,
+      "statuses": [
+        "failed",
+        "passed",
+        "passed",
+        "passed"
+      ]
+    },
+    {
+      "id": "zero_division_fabricated",
+      "file": "experiment/adsl_run.py",
+      "tag": "empirical_zero_division",
+      "detected": true,
+      "scenarios": 1,
+      "statuses": [
+        "failed"
+      ]
+    },
+    {
+      "id": "undefined_values_differ",
+      "file": "experiment/evaluate.py",
+      "tag": "empirical_compare",
+      "detected": true,
+      "scenarios": 7,
+      "statuses": [
+        "failed",
+        "failed",
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "failed"
+      ]
+    },
+    {
+      "id": "failed_programs_excluded",
+      "file": "experiment/measure_compactness.py",
+      "tag": "empirical_compactness",
+      "detected": true,
+      "scenarios": 1,
+      "statuses": [
+        "failed"
+      ]
+    },
+    {
+      "id": "new_formula_unnoticed",
+      "file": "bdd/inventory.py",
+      "tag": "document_coverage",
+      "detected": true,
+      "scenarios": 3,
+      "statuses": [
+        "passed",
+        "failed",
+        "passed"
+      ]
+    },
+    {
+      "id": "missing_scenario_unnoticed",
+      "file": "bdd/inventory.py",
+      "tag": "document_coverage",
+      "detected": true,
+      "scenarios": 3,
+      "statuses": [
+        "passed",
+        "passed",
+        "failed"
+      ]
+    },
+    {
+      "id": "feedback_history_not_forwarded",
+      "file": "bdd/methods.py",
+      "tag": "methods_feedback_history",
+      "detected": true,
+      "scenarios": 3,
+      "statuses": [
+        "failed",
+        "failed",
+        "passed"
+      ]
+    },
+    {
+      "id": "feedback_reason_corrupted",
+      "file": "bdd/methods.py",
+      "tag": "methods_feedback_history",
+      "detected": true,
+      "scenarios": 3,
+      "statuses": [
+        "failed",
+        "failed",
+        "passed"
+      ]
+    },
+    {
+      "id": "feedback_evidence_mutable",
+      "file": "bdd/methods.py",
+      "tag": "methods_feedback_history",
+      "detected": true,
+      "scenarios": 3,
+      "statuses": [
+        "passed",
+        "failed",
+        "passed"
+      ]
+    }
+  ],
+  "detected": 20,
+  "total": 20,
+  "original_sha256": {
+    "bdd/formal.py": "b2888f1e1ddb314b608fcda6250479a6e3c9faf23b73274363415725a7135370",
+    "bdd/methods.py": "075b03e24e368f73611510635fe44b2e4d4edba676099b6252b906eb44d4d51d",
+    "experiment/analyze.py": "df71d4fada74fc117cd5027cc9fae3c774a2a5cf1751ca601f3360502133e275",
+    "experiment/adsl_run.py": "ca795cfadac7d5ee165ffaa272c12c9c0257450d17629fd6cfc6d005f1c75e80",
+    "experiment/evaluate.py": "858b5cbca057aebb52cae039ef449a6522776747ff6f20a8d10cb29f586bd389",
+    "experiment/measure_compactness.py": "f44fdf3c202821bb0977b0b8114b5ac7cc7d544a1d6d82b7ee02551668190d15",
+    "bdd/inventory.py": "f2b9978d93012ee779dd95b3209237ad76aff420df0e9a2b7f55d0496caa66cc"
+  },
+  "scope": "Выбранные содержательные мутации; не гарантия обнаружения всех возможных ошибок."
+}
