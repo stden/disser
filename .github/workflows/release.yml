@@ -17,8 +17,8 @@ jobs:
       - name: Install Typst and fonts
         run: ./scripts/ci_deps.sh
 
-      - name: Install Pandoc
-        run: sudo apt-get update && sudo apt-get install -y pandoc
+      - name: Install Pandoc and Poppler
+        run: sudo apt-get update && sudo apt-get install -y pandoc poppler-utils
 
       - name: Build dissertation and abstract
         run: |
