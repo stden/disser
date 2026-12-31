@@ -1,0 +1,204 @@
+[
+  {
+    "authors": [
+      "Judy Hanwen Shen",
+      "Alex Tamkin"
+    ],
+    "doi": "10.48550/arXiv.2601.20245",
+    "evidence": "Рандомизированное изучение новой библиотеки Trio с чат-ассистентом GPT-4o; сразу после задания — проверка понимания без ИИ. У участников был опыт Python, но отсутствовал опыт Trio.",
+    "key": "shen_tamkin_2026",
+    "limitations": "Немедленное усвоение, без отсроченного измерения; не автономный агент. Округлённые средние quiz взяты из официального изложения: https://www.anthropic.com/research/AI-assistance-coding-skills. Указанные в PDF баллы и процентная разность арифметически расходятся; исходные баллы не используются для пересчёта.",
+    "publication": "arXiv:2601.20245; Anthropic, 29.01.2026",
+    "title": "How AI Impacts Skill Formation",
+    "url": "https://arxiv.org/pdf/2601.20245v2",
+    "version": "v2, 01.02.2026; официальное изложение Anthropic от 29.01.2026",
+    "year": 2026
+  },
+  {
+    "authors": [
+      "James Prather",
+      "Brent N. Reeves",
+      "Juho Leinonen",
+      "Stephen MacNeil",
+      "Arisoa S. Randrianasolo",
+      "Brett A. Becker",
+      "Bailey Kimmel",
+      "Jared Wright",
+      "Ben Briggs"
+    ],
+    "doi": "10.1145/3632620.3671116",
+    "evidence": "Лабораторное наблюдение за студентами одного вводного курса C++: протокол рассуждения вслух, интервью и отслеживание взгляда; разрешены GitHub Copilot и ChatGPT.",
+    "key": "prather_2024",
+    "limitations": "Качественное исследование одного курса, без рандомизированной группы без ИИ; завершение задачи не является оценкой долговременного обучения.",
+    "publication": "ICER 2024, Vol. 1, pp. 469–486; 13–15.08.2024",
+    "title": "The Widening Gap: The Benefits and Harms of Generative AI for Novice Programmers",
+    "url": "https://acris.aalto.fi/ws/portalfiles/portal/160336106/SCI_Prather_etal_ICER_2024.pdf",
+    "version": "Опубликованная авторская версия ICER 2024; arXiv:2405.17739",
+    "year": 2024
+  },
+  {
+    "authors": [
+      "Yihao Chen",
+      "Shi Chang",
+      "Khaled Chawa",
+      "Feng Lin",
+      "Boyuan Chen",
+      "Shaowei Wang",
+      "Ahmed E. Hassan"
+    ],
+    "doi": "10.48550/arXiv.2607.27167",
+    "evidence": "Сравнение двухэтапного выявления спецификации и прямого синтеза на ProgramBench: документация и исполняемый бинарный эталон; четыре модели, средняя доля пройденных тестов.",
+    "key": "chen_specfirst_2026",
+    "limitations": "Относительный прирост доли тестов, не процентные пункты и не прирост знаний студентов; эталон доступен агенту как чёрный ящик.",
+    "publication": "arXiv:2607.27167, 29.07.2026",
+    "title": "SpecFirst: Behavioral Specification Elicitation as a First-Class Step in Agent-Based Program Synthesis from Scratch",
+    "url": "https://arxiv.org/html/2607.27167v1",
+    "version": "v1, 29.07.2026; Table II",
+    "year": 2026
+  },
+  {
+    "authors": [
+      "Thomas Y. Yeh",
+      "Karena Tran",
+      "Ge Gao",
+      "Tyler Yu",
+      "Wai On Fong",
+      "Tzu-Yi Chen"
+    ],
+    "doi": "10.1145/3641554.3701867",
+    "evidence": "Сравнение интерактивной LLM с базовой LLM у начинающих: точность генерации и качество последующих промптов; DOI подтверждён https://sites.google.com/uci.edu/tomyeh/research.",
+    "key": "yeh_interactivity_2025",
+    "limitations": "Для настоящего обзора проверены первичные метаданные и аннотация; численность выборки, числовой эффект и долговременное усвоение не утверждаются.",
+    "publication": "SIGCSE TS 2025, Vol. 1, pp. 1295–1301; 28.02.2025",
+    "title": "Bridging Novice Programmers and LLMs with Interactivity",
+    "url": "https://sigcse2025.sigcse.org/details/sigcse-ts-2025-Papers/38/Bridging-Novice-Programmers-and-LLMs-with-Interactivity",
+    "version": "Карточка ACM SIGCSE TS 2025 и авторская страница Thomas Yeh",
+    "year": 2025
+  },
+  {
+    "authors": [
+      "Michele Tufano",
+      "James McClure",
+      "José Cambronero",
+      "Runxiang Cheng",
+      "Sherry Y. Shi",
+      "Renyao Wei",
+      "Dorothy Chen",
+      "Franjo Ivančić",
+      "Livio Dalloro",
+      "Pat Rondon"
+    ],
+    "doi": "10.1145/3842652.3843195",
+    "evidence": "Сравнение генерации тестов с предварительными полуформальными контрактами и без них на исторических дефектах Google; один агент на Gemini 3 Flash, оценка detect@k.",
+    "key": "tufano_contracts_2026",
+    "limitations": "Внутренние дефекты одной компании; статистическая значимость разности обнаружения установлена при нескольких попытках, для одной попытки её нет; педагогический эффект не измерялся.",
+    "publication": "SpecOps 2026; arXiv:2608.17177",
+    "title": "Grounding AI Agents in Contracts: An Empirical Evaluation of Spec-Driven Test Generation",
+    "url": "https://arxiv.org/html/2608.17177v2",
+    "version": "v2, 21.08.2026; Tables 2–3",
+    "year": 2026
+  },
+  {
+    "authors": [
+      "Tu Trinh",
+      "Mohamed Elfeki",
+      "Guangze Luo",
+      "Kelvin Luu",
+      "Nathan Hunt",
+      "Ernesto Hernández",
+      "Nandan Marwaha",
+      "Yannis Yiming He",
+      "Charles Wang",
+      "Fernando Carabedo",
+      "Alessa Castillo",
+      "Bing Liu"
+    ],
+    "doi": "10.48550/arXiv.2604.09408",
+    "evidence": "Агентные задачи SWE-Bench Pro и BIRD с введёнными пропусками, неоднозначностями и противоречиями; сравнение полной информации с доступом к ask_human; ответы выдаёт фиксированный LLM-симулятор.",
+    "key": "hil_bench_2026",
+    "limitations": "Искусственно введённые препятствия, отобранные решаемые задачи; не исследование студентов или живого эксперта. Подписи, сводный текст и таблицы версий расходятся; цифры закреплены за конкретными строками Table 1 v4. Текущий leaderboard для этих чисел не используется.",
+    "publication": "arXiv:2604.09408, первая версия 10.04.2026",
+    "title": "HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to Ask for Help?",
+    "url": "https://arxiv.org/html/2604.09408v4",
+    "version": "v4, 04.05.2026; для чисел только Table 1",
+    "year": 2026
+  },
+  {
+    "authors": [
+      "С. Ф. Адлай",
+      "С. Н. Поздняков"
+    ],
+    "doi": "10.32603/2071-2340-2020-1-58-86",
+    "evidence": "Теоретический анализ цифровых репрезентаций, внутренних представлений и превращения артефакта в инструмент деятельности; особенно с. 59.",
+    "key": "adlay_pozdniakov_2020",
+    "limitations": "Математическое образование; перенос к взаимодействию эксперта, программиста и ИИ является авторской интерпретацией.",
+    "publication": "Компьютерные инструменты в образовании. № 1. С. 58–86",
+    "title": "Цифровые представления математических объектов в контексте различных форм представления математического знания",
+    "url": "http://cte.eltech.ru/ojs/index.php/kio/article/download/1642/1630",
+    "version": "Первичный PDF издателя, проверен 14.11.2026",
+    "year": 2020
+  },
+  {
+    "authors": [
+      "Олег Владимирович Перчёнок",
+      "Сергей Николаевич Поздняков",
+      "Илья Александрович Посов"
+    ],
+    "doi": null,
+    "evidence": "Условие геометрической задачи задаётся предметными предикатами, которые используются для проверки построения ученика.",
+    "key": "perchenok_pozdniakov_posov_2012",
+    "limitations": "Конструктивная геометрия; не исследование ИИ и не количественная оценка предлагаемого образовательного практикума.",
+    "publication": "Компьютерные инструменты в образовании. № 1. С. 31–38",
+    "title": "Автоматизация проверки решения геометрических задач по описанию их условий на предметно-ориентированном языке",
+    "url": "http://cte.eltech.ru/ojs/index.php/kio/article/download/1293/1291",
+    "version": "Первичный PDF издателя, проверен 14.11.2026",
+    "year": 2012
+  },
+  {
+    "authors": [
+      "Veracode"
+    ],
+    "doi": null,
+    "evidence": "Специально составленные задания на дополнение функции: четыре языка, четыре класса CWE, без специальных указаний о безопасности; результат оценивает статический анализатор поставщика.",
+    "key": "veracode_security_2025",
+    "limitations": "Узкая проверка заранее известных уязвимостей; показатель не является долей уязвимого промышленного кода, приложений или студентов.",
+    "publication": "Технический отчёт Veracode",
+    "title": "2025 GenAI Code Security Report: Assessing the Security of Using LLMs for Coding",
+    "url": "https://www.veracode.com/wp-content/uploads/2025_GenAI_Code_Security_Report_Final.pdf",
+    "version": "Отчёт 2025 года, с. 3–10; проверен 14.11.2026",
+    "year": 2025
+  },
+  {
+    "authors": [
+      "GitClear"
+    ],
+    "doi": null,
+    "evidence": "Частота дублированных блоков на миллион изменённых строк: сравнение базового года с накопленной частью текущего; блок — не менее пяти последовательных повторённых содержательных строк.",
+    "key": "gitclear_maintainability_2026",
+    "limitations": "Изменение агрегированной частоты, не доля всего кода; публичная страница не устанавливает причинный эффект ИИ и не раскрывает полный протокол популяции. Точная дата публикации не установлена.",
+    "publication": "Наблюдательный отчёт поставщика GitClear",
+    "title": "The Maintainability Gap: AI Code Quality in 2026",
+    "url": "https://www.gitclear.com/the_ai_code_quality_maintainability_gap",
+    "version": "Публичная страница, раздел Block duplication climbing; проверена 14.11.2026",
+    "year": 2026
+  },
+  {
+    "authors": [
+      "Zoe Hitzig",
+      "Maxim Massenkoff",
+      "Eva Lyubich",
+      "Shaoyi Zhang",
+      "Ryan Heller",
+      "Peter McCrory"
+    ],
+    "doi": null,
+    "evidence": "Наблюдение интерактивных сессий Claude Code за октябрь 2025 — апрель 2026; распределение решений приписывается участникам модельным классификатором по транскриптам.",
+    "key": "hitzig_expertise_2026",
+    "limitations": "Классифицированные решения в сессиях одного продукта, не рабочее время, норматив оптимального распределения или причинная оценка результатов обучения; headless-сессии исключены.",
+    "publication": "Anthropic, 16.06.2026",
+    "title": "Agentic coding and persistent returns to expertise",
+    "url": "https://www.anthropic.com/research/claude-code-expertise",
+    "version": "16.06.2026, раздел Who decides what",
+    "year": 2026
+  }
+]

@@ -1,0 +1,6 @@
+{"steps":[
+{"group":{"table":"accidents","by":["month","year"],"agg":{"s":["sum","accidents"]},"as":"my"}},
+{"group":{"table":"my","by":["month"],"agg":{"m":["mean","s"]},"as":"mm"}},
+{"window":{"table":"mm","cols":{"overall":{"fn":"mean","col":"m","partition":[],"order":[]}},"as":"w"}},
+{"derive":{"table":"w","cols":{"seasonal_index":{"op":"round","args":[{"op":"/","args":[{"col":"m"},{"col":"overall"}]},3]}},"as":"d"}}
+],"output":{"table":"d","columns":["month","seasonal_index"],"sort":[["month","asc"]]}}

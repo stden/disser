@@ -1,0 +1,40 @@
+name: Tests
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pytest coverage behave pandas numpy
+
+      - name: Install Typst, fonts, Pandoc, Poppler and ImageMagick
+        run: |
+          ./scripts/ci_deps.sh
+          sudo apt-get install -y pandoc poppler-utils imagemagick
+
+      - name: Check SHA-256 provenance and consistency tools
+        run: |
+          sha256sum --check --quiet docs/progress/defense-protected-2026-11-14.sha256
+          python3 tools/test_check_typst.py
+          python3 tools/test_dissertation_views.py
+          python3 -m tools.thesis_dsl.dossier --check
+          python3 -m bdd.inventory
+
+      - name: Run pytest with 100% coverage and BDD suite
+        run: |
+          COVERAGE_FILE=/tmp/disser.coverage python3 -m coverage run --source=tools,bdd,presentation -m pytest -q
+          COVERAGE_FILE=/tmp/disser.coverage python3 -m coverage report --fail-under=100
+          sh scripts/test_bdd.sh --quick

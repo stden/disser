@@ -1,0 +1,103 @@
+{
+  "steps": [
+    {
+      "filter": {
+        "table": "accidents",
+        "where": [{"col": "year", "op": "==", "value": 2023}],
+        "as": "accidents_2023"
+      }
+    },
+    {
+      "group": {
+        "table": "accidents_2023",
+        "by": ["region"],
+        "agg": {"dead": ["sum", "dead"]},
+        "as": "deaths_by_region"
+      }
+    },
+    {
+      "filter": {
+        "table": "population",
+        "where": [{"col": "year", "op": "==", "value": 2023}],
+        "as": "population_2023"
+      }
+    },
+    {
+      "join": {
+        "left": "deaths_by_region",
+        "right": "population_2023",
+        "on": ["region"],
+        "as": "data_with_population"
+      }
+    },
+    {
+      "derive": {
+        "table": "data_with_population",
+        "cols": {
+          "social_risk": {
+            "op": "*",
+            "args": [
+              {"op": "/", "args": [{"col": "dead"}, {"col": "population"}]},
+              100000
+            ]
+          }
+        },
+        "as": "regional_data"
+      }
+    },
+    {
+      "group": {
+        "table": "data_with_population",
+        "by": [],
+        "agg": {"total_dead": ["sum", "dead"], "total_population": ["sum", "population"]},
+        "as": "country_totals"
+      }
+    },
+    {
+      "derive": {
+        "table": "country_totals",
+        "cols": {
+          "country_social_risk": {
+            "op": "*",
+            "args": [
+              {"op": "/", "args": [{"col": "total_dead"}, {"col": "total_population"}]},
+              100000
+            ]
+          }
+        },
+        "as": "country_risk_data"
+      }
+    },
+    {
+      "join": {
+        "left": "regional_data",
+        "right": "country_risk_data",
+        "how": "cross",
+        "as": "comparison"
+      }
+    },
+    {
+      "derive": {
+        "table": "comparison",
+        "cols": {
+          "is_above": {
+            "op": ">",
+            "args": [{"col": "social_risk"}, {"col": "country_social_risk"}]
+          }
+        },
+        "as": "with_flag"
+      }
+    },
+    {
+      "filter": {
+        "table": "with_flag",
+        "where": [{"col": "is_above", "op": "==", "value": 1}],
+        "as": "result"
+      }
+    }
+  ],
+  "output": {
+    "table": "result",
+    "columns": ["region", "social_risk"]
+  }
+}

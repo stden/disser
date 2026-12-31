@@ -1,0 +1,142 @@
+[
+  {
+    "id": "fo_quantifiers",
+    "file": "bdd/formal.py",
+    "before": "return all(values) if operator == \"forall\" else any(values)",
+    "after": "return any(values) if operator == \"forall\" else all(values)",
+    "tag": "formal_fo_forall_exists"
+  },
+  {
+    "id": "semantic_root_lost",
+    "file": "bdd/formal.py",
+    "before": "next_label = \"s\" if label == \"s\" or edge_type == \"s\" else \"p\"",
+    "after": "next_label = \"s\" if edge_type == \"s\" else \"p\"",
+    "tag": "formal_typed_semantic_root"
+  },
+  {
+    "id": "empty_models_unique",
+    "file": "bdd/formal.py",
+    "before": "\"status\": \"incompatible\" if not admissible else \"unique_on_boundary\"",
+    "after": "\"status\": \"unique_on_boundary\" if not admissible else \"unique_on_boundary\"",
+    "tag": "formal_amb_incompatible"
+  },
+  {
+    "id": "transitive_reach_lost",
+    "file": "bdd/formal.py",
+    "before": "following = {target for source in frontier for target in adjacency[source]} - affected",
+    "after": "following = set()",
+    "tag": "formal_reach_cycle"
+  },
+  {
+    "id": "regeneration_cycle_ignored",
+    "file": "bdd/formal.py",
+    "before": "order = _topological_order(inputs)",
+    "after": "order = tuple(sorted(inputs))",
+    "tag": "formal_regeneration_cycle"
+  },
+  {
+    "id": "strict_threshold_inclusive",
+    "file": "bdd/methods.py",
+    "before": "higher = amount > rule.threshold\n",
+    "after": "higher = amount >= rule.threshold\n",
+    "tag": "methods_boundary"
+  },
+  {
+    "id": "floor_replaced_round",
+    "file": "bdd/methods.py",
+    "before": "return amount * rate // BASIS_POINTS",
+    "after": "return round(amount * rate / BASIS_POINTS)",
+    "tag": "methods_boundary"
+  },
+  {
+    "id": "last_deadline_removed",
+    "file": "bdd/methods.py",
+    "before": "if context.clock() >= deadline:\n            return Outcome(\"Unknown\", \"budget\")\n        if result.kind == \"unknown\":",
+    "after": "if result.kind == \"unknown\":",
+    "tag": "methods_deadline"
+  },
+  {
+    "id": "protected_write_allowed",
+    "file": "bdd/methods.py",
+    "before": "if not candidate.writes <= context.basis.allowed_writes:",
+    "after": "if False:",
+    "tag": "methods_protected_checks"
+  },
+  {
+    "id": "stale_snapshot_accepted",
+    "file": "bdd/methods.py",
+    "before": "return record.passed is True and record.snapshot == current_snapshot",
+    "after": "return record.passed is True",
+    "tag": "methods_snapshot"
+  },
+  {
+    "id": "mcnemar_one_sided",
+    "file": "experiment/analyze.py",
+    "before": "return min(1.0, 2 * p)",
+    "after": "return min(1.0, p)",
+    "tag": "empirical_mcnemar"
+  },
+  {
+    "id": "wilson_empty_changed",
+    "file": "experiment/analyze.py",
+    "before": "return (0.0, 0.0)",
+    "after": "return (0.0, 1.0)",
+    "tag": "empirical_wilson"
+  },
+  {
+    "id": "zero_division_fabricated",
+    "file": "experiment/adsl_run.py",
+    "before": ".astype(float).replace(0, np.nan)",
+    "after": ".astype(float).replace(0, 1.0)",
+    "tag": "empirical_zero_division"
+  },
+  {
+    "id": "undefined_values_differ",
+    "file": "experiment/evaluate.py",
+    "before": "atol=tol, equal_nan=True",
+    "after": "atol=tol, equal_nan=False",
+    "tag": "empirical_compare"
+  },
+  {
+    "id": "failed_programs_excluded",
+    "file": "experiment/measure_compactness.py",
+    "before": "for row in sorted(rows, key=lambda row: row[\"run_id\"]):",
+    "after": "for row in sorted((row for row in rows if row.get(\"outcome\") == \"pass\"), key=lambda row: row[\"run_id\"]):",
+    "tag": "empirical_compactness"
+  },
+  {
+    "id": "new_formula_unnoticed",
+    "file": "bdd/inventory.py",
+    "before": "for item_id in current.keys() - saved.keys():",
+    "after": "for item_id in set():",
+    "tag": "document_coverage"
+  },
+  {
+    "id": "missing_scenario_unnoticed",
+    "file": "bdd/inventory.py",
+    "before": "if tag not in tags:",
+    "after": "if False:",
+    "tag": "document_coverage"
+  },
+  {
+    "id": "feedback_history_not_forwarded",
+    "file": "bdd/methods.py",
+    "before": "context.operations[\"propose\"](spec, context, history, deadline)",
+    "after": "context.operations[\"propose\"](spec, context, (), deadline)",
+    "tag": "methods_feedback_history"
+  },
+  {
+    "id": "feedback_reason_corrupted",
+    "file": "bdd/methods.py",
+    "before": "RejectedProposal(repr(code), result.reason, _diagnostic_snapshot(result.evidence))",
+    "after": "RejectedProposal(repr(code), \"искажённая диагностика\", _diagnostic_snapshot(result.evidence))",
+    "tag": "methods_feedback_history"
+  },
+  {
+    "id": "feedback_evidence_mutable",
+    "file": "bdd/methods.py",
+    "before": "return MappingProxyType({key: _diagnostic_snapshot(item) for key, item in value.items()})",
+    "after": "return {key: _diagnostic_snapshot(item) for key, item in value.items()}",
+    "tag": "methods_feedback_history"
+  }
+]

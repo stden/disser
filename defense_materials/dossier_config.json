@@ -1,0 +1,81 @@
+{
+  "status": "ЧЕРНОВИК / АВТОМАТИЧЕСКАЯ ГЕНЕРАЦИЯ ИЗ ДИССЕРТАЦИИ (ПОЛЯ С ПРОЧЕРКОМ ЗАПОЛНЯЮТСЯ ПЕРЕД ПОДАЧЕЙ)",
+  "preparation_date": "31.12.2026",
+  "branch_of_science": "технические науки",
+  "department": "кафедра алгоритмической математики",
+  "faculty": "факультет компьютерных технологий и информатики",
+  "organization_full": "федеральное государственное автономное образовательное учреждение высшего образования «Санкт-Петербургский государственный электротехнический университет «ЛЭТИ» им. В. И. Ульянова (Ленина)»",
+  "organization_short": "СПбГЭТУ «ЛЭТИ»",
+  "organization_address": "197022, г. Санкт-Петербург, ул. Профессора Попова, д. 5, лит. Ф",
+  "organization_phone": null,
+  "organization_email": null,
+  "organization_website": "https://etu.ru",
+  "udk": "004.4'24:004.89",
+  "grnti": "50.41.25; 28.23.15",
+  "oecd": "1.02",
+  "aspirantura": {
+    "program_type": "Программа подготовки научных и научно-педагогических кадров в аспирантуре (ФГТ, Постановление Правительства РФ от 30.11.2021 № 2122)",
+    "enrollment_order": null,
+    "study_form": null,
+    "study_period": null,
+    "department_head": null,
+    "department_secretary": null,
+    "department_reviewers": [],
+    "candidate_exams": {
+      "history_and_philosophy_of_science": {
+        "grade": null,
+        "date": null,
+        "protocol": null
+      },
+      "foreign_language": {
+        "grade": null,
+        "date": null,
+        "protocol": null
+      },
+      "special_discipline_2_3_1": {
+        "grade": null,
+        "date": null,
+        "protocol": null
+      }
+    }
+  },
+  "council": {
+    "code": null,
+    "organization": null,
+    "address": null,
+    "chair": null,
+    "deputy_chair": null,
+    "scientific_secretary": null,
+    "commission_members": [],
+    "defense_date": null,
+    "defense_time": null,
+    "mailing_date": null,
+    "website_publication_url": null,
+    "website_publication_date": null
+  },
+  "opponents": [],
+  "leading_organization": {
+    "name": null,
+    "department": null,
+    "reviewer": null,
+    "address": null,
+    "phone": null,
+    "email": null,
+    "website": null
+  },
+  "applicant_contacts": {
+    "birth_year": null,
+    "citizenship": "Российская Федерация",
+    "higher_education_diploma": null,
+    "workplace_and_position": null,
+    "phone": null,
+    "email": null,
+    "postal_address": null
+  },
+  "publications": {
+    "vak": [],
+    "scopus_wos": [],
+    "conferences_and_other": [],
+    "software_registrations": []
+  }
+}

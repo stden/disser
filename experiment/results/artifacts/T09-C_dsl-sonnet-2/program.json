@@ -1,0 +1,5 @@
+{"steps":[
+{"group":{"table":"accidents","by":["year","region"],"agg":{"acc":["sum","accidents"]},"as":"g"}},
+{"window":{"table":"g","cols":{"rank":{"fn":"rank","col":"acc","partition":["year"],"order":[["acc","desc"],["region","asc"]]}},"as":"w"}},
+{"filter":{"table":"w","where":[{"col":"rank","op":"<=","value":3}],"as":"f"}}
+],"output":{"table":"f","columns":["year","region","rank"],"sort":[["year","asc"],["rank","asc"]]}}

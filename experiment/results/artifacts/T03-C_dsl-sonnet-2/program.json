@@ -1,0 +1,6 @@
+{"steps":[
+{"group":{"table":"accidents","by":["region"],"agg":{"d":["sum","dead"],"i":["sum","injured"]},"as":"g"}},
+{"derive":{"table":"g","cols":{"t":{"op":"+","args":[{"col":"d"},{"col":"i"}]}},"as":"h"}},
+{"filter":{"table":"h","where":[{"col":"t","op":">","value":0}],"as":"f"}},
+{"derive":{"table":"f","cols":{"severity_index":{"op":"round","args":[{"op":"*","args":[{"op":"/","args":[{"col":"d"},{"col":"t"}]},100]},1]}},"as":"r"}}
+],"output":{"table":"r","columns":["region","severity_index"],"sort":[["region","asc"]]}}

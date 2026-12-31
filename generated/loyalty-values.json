@@ -1,0 +1,14 @@
+{
+  "base": {
+    "base_rate": 100,
+    "denominator": 10000,
+    "high_rate": 200,
+    "threshold": 10000
+  },
+  "updated": {
+    "base_rate": 100,
+    "denominator": 10000,
+    "high_rate": 200,
+    "threshold": 12000
+  }
+}

@@ -1,0 +1,11 @@
+{"steps":[
+{"group":{"table":"accidents","by":["region","year"],"agg":{"dead":["sum","dead"]},"as":"g"}},
+{"join":{"left":"g","right":"population","on":["region","year"],"how":"inner","as":"j"}},
+{"metric":{"table":"j","name":"social_risk","as":"m"}},
+{"filter":{"table":"m","where":[{"col":"year","op":"==","value":2022}],"as":"m22"}},
+{"filter":{"table":"m","where":[{"col":"year","op":"==","value":2023}],"as":"m23"}},
+{"select":{"table":"m22","columns":["region",{"col":"social_risk","as":"old"}],"as":"s22"}},
+{"select":{"table":"m23","columns":["region",{"col":"social_risk","as":"new"}],"as":"s23"}},
+{"join":{"left":"s23","right":"s22","on":["region"],"how":"inner","as":"b"}},
+{"derive":{"table":"b","cols":{"change_pct":{"op":"change_pct","args":[{"col":"new"},{"col":"old"}]}},"as":"d"}}
+],"output":{"table":"d","columns":["region","change_pct"],"sort":[["region","asc"]]}}

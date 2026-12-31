@@ -1,0 +1,62 @@
+{
+  "steps": [
+    {
+      "group": {
+        "table": "accidents",
+        "by": ["year", "region"],
+        "agg": {"accidents": ["sum", "accidents"]},
+        "as": "agg_accidents"
+      }
+    },
+    {
+      "join": {
+        "left": "agg_accidents",
+        "right": "population",
+        "on": ["year", "region"],
+        "how": "left",
+        "as": "joined"
+      }
+    },
+    {
+      "metric": {
+        "table": "joined",
+        "name": "accident_rate",
+        "col": "accident_rate",
+        "as": "with_rate"
+      }
+    },
+    {
+      "window": {
+        "table": "with_rate",
+        "cols": {
+          "rank": {
+            "fn": "rank",
+            "col": "accident_rate",
+            "partition": ["year"],
+            "order": [["accident_rate", "desc"], ["region", "asc"]]
+          }
+        },
+        "as": "ranked"
+      }
+    },
+    {
+      "filter": {
+        "table": "ranked",
+        "where": [{"col": "rank", "op": "<=", "value": 3}],
+        "as": "top3"
+      }
+    },
+    {
+      "select": {
+        "table": "top3",
+        "columns": ["year", "region", "accident_rate"],
+        "as": "result"
+      }
+    }
+  ],
+  "output": {
+    "table": "result",
+    "columns": ["year", "region", "accident_rate"],
+    "sort": [["year", "asc"], ["accident_rate", "desc"], ["region", "asc"]]
+  }
+}
