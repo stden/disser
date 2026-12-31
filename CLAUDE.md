@@ -328,3 +328,12 @@ DSL check — 0 нарушений. Независимые ревью и про�
   - Созданы **10 GitHub Issues (`#11`–`#20`)** по вариантам развития диссертации; обновлены [`README.md`](README.md), [`ROADMAP.md`](ROADMAP.md), [`docs/github_issues.md`](docs/github_issues.md) и [`tests/test_presentation_build.py`](tests/test_presentation_build.py).
 
 Проверки: `./scripts/build_dist.sh` (**207 стр., 27 рис., 15 табл., 240 ист.**, автореферат **20 стр.**, `ПОЯ.pdf` — **55 слайдов**); `thesis_dsl --check`: `violation_count: 0`, `cited_entries: 240/240`; `check_typst.py --strict`: `0 ошибок, 0 предупреждений, файлов: 62`; `bdd.inventory`: OK; `actionlint`, `yamllint`, `shellcheck`, `ruff check .`, `mypy .` (59 файлов): 0 ошибок; `pytest` + `coverage`: **259 passed, 7 subtests passed; 4339 / 4339 (100 %)**; `sh scripts/test_bdd.sh --quick`: 410 scenarios passed; `sha256sum`: OK.
+
+## 2026-12-31 — Исправление workflow Tests: импорт `bdd` в pytest
+
+Задача: исправить красный CI `main` (`Tests`, run `52822304573`, SHA `4adbc1d`).
+
+- Причина: команда `pytest -q -k "not figure_references"` не добавляет корень репозитория в `sys.path`, поэтому сбор `tests/test_bdd_document_integration.py` падал с `ModuleNotFoundError: No module named 'bdd'`; часть тестов добавляла корень вручную, но этот модуль собирается первым.
+- [`pyproject.toml`](pyproject.toml): `[tool.pytest.ini_options] pythonpath = ["."]` — пакеты корня (`bdd`, `tools`, `presentation`) импортируются при любом способе запуска `pytest`.
+
+Проверки (Python 3.12, без `lake`, как на runner): шаги workflow `Tests` — exit 0, `257 passed, 1 skipped, 1 deselected, 7 subtests passed`; без настройки (`-o pythonpath=`) — прежняя ошибка сбора, exit 2; `ruff check .`, `mypy .` — 0 ошибок.

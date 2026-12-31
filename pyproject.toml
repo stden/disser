@@ -42,3 +42,7 @@ exclude = [
     "^bdd/(formal|inventory|methods)\\.py$",
     "^experiment/(adsl|adsl_check|adsl_k|adsl_k_text|adsl_run|analyze|evaluate|evaluate_k|harness|measure_compactness|tasks|tasks_k)\\.py$",
 ]
+
+[tool.pytest.ini_options]
+# Тесты импортируют пакеты корня репозитория (bdd, tools, presentation).
+pythonpath = ["."]
