@@ -1,0 +1,40 @@
+name: Release
+
+# Релиз по тегу вида v1.0.0: сборка PDF и DOCX, публикация GitHub Release.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install Typst and fonts
+        run: ./scripts/ci_deps.sh
+
+      - name: Install Pandoc
+        run: sudo apt-get update && sudo apt-get install -y pandoc
+
+      - name: Build dissertation and abstract
+        run: |
+          ./scripts/build_typst.sh
+          ./scripts/autoref.sh
+          ./scripts/build_docx.sh
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG" \
+            --title "$TAG" \
+            --generate-notes \
+            build/disser.pdf \
+            build/autoref.pdf \
+            build/disser.docx \
+            build/autoref.docx
