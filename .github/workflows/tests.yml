@@ -20,6 +20,11 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install pytest coverage behave pandas numpy
 
+      - name: Install Typst, fonts, Pandoc, Poppler and ImageMagick
+        run: |
+          ./scripts/ci_deps.sh
+          sudo apt-get install -y pandoc poppler-utils imagemagick
+
       - name: Check SHA-256 provenance and consistency tools
         run: |
           sha256sum --check --quiet docs/progress/defense-protected-2026-11-14.sha256

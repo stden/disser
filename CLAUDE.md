@@ -335,5 +335,6 @@ DSL check — 0 нарушений. Независимые ревью и про�
 
 - Причина: команда `pytest -q -k "not figure_references"` не добавляет корень репозитория в `sys.path`, поэтому сбор `tests/test_bdd_document_integration.py` падал с `ModuleNotFoundError: No module named 'bdd'`; часть тестов добавляла корень вручную, но этот модуль собирается первым.
 - [`pyproject.toml`](pyproject.toml): `[tool.pytest.ini_options] pythonpath = ["."]` — пакеты корня (`bdd`, `tools`, `presentation`) импортируются при любом способе запуска `pytest`.
+- После исправления импорта CI PR показал второй слой: интеграционные тесты вызывают `typst`, `pandoc`, `convert` и `pdftotext`, которых не было на runner. [`.github/workflows/tests.yml`](.github/workflows/tests.yml): шаг `./scripts/ci_deps.sh` (Typst 0.15.1 и шрифты, как в `Build`) и `apt-get install pandoc poppler-utils imagemagick`; тесты не отключались.
 
-Проверки (Python 3.12, без `lake`, как на runner): шаги workflow `Tests` — exit 0, `257 passed, 1 skipped, 1 deselected, 7 subtests passed`; без настройки (`-o pythonpath=`) — прежняя ошибка сбора, exit 2; `ruff check .`, `mypy .` — 0 ошибок.
+Проверки (Python 3.12, без `lake`, как на runner): шаги workflow `Tests` — exit 0, `257 passed, 1 skipped, 1 deselected, 7 subtests passed`; без настройки (`-o pythonpath=`) — прежняя ошибка сбора, exit 2; без `typst`/`pandoc`/ImageMagick/Poppler в `PATH` — `14 failed, 243 passed`, как в CI PR; без одного Poppler — `5 failed`; `ruff check .`, `mypy .`, `yamllint`, `actionlint` — 0 ошибок.
