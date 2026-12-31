@@ -49,7 +49,7 @@ python3 -m bdd.mutations                # 20/20 мутационных пров�
 | `features/`, `bdd/` | русские BDD-сценарии Behave, адаптеры, карта покрытия и мутационная кампания |
 | `tools/`, `tests/` | `thesis_dsl`, `metrics_report.py`, `check_typst.py`, `pandoc_preprocess.py` и автотесты |
 | `scripts/` | сценарии сборки (`build_dist.sh`, `build_typst.sh`, `build_ppt.sh`, `ci.sh`, `test_bdd.sh`) |
-| `docs/` | отчёты (`metrics-report.md`), обзоры (в т.ч. [радикальные парадигмы программирования](docs/research/crazy-programming-ideas-2026.md)), журналы прогресса и список [GitHub Issues](docs/github_issues.md) |
+| `docs/` | отчёты (`metrics-report.md`), [план публикаций ВАК 2.3.1](docs/vak-publications-plan.md), обзоры (в т.ч. [радикальные парадигмы программирования](docs/research/crazy-programming-ideas-2026.md)), журналы прогресса и список [GitHub Issues](docs/github_issues.md) |
 | `defense_materials/` | редактируемый конфиг `dossier_config.json`, автогенерируемый комплект [`generated/`](defense_materials/generated/INDEX.md) (21 документ) и черновики Роспатента/актов |
 | `build/` | скомпилированные PDF, DOCX (`build/*.docx` хранятся в git), слайды PNG и пакет `dossier/` |
 

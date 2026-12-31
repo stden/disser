@@ -38,4 +38,4 @@
 - **Направление:** добавление автоматической сборки `lean/` в `.github/workflows/tests.yml`, доказательство сохранения семантики дешугаринга `ADSL-K -> ADSL` и экспериментальный прототип RLVR на базе теоремы `rlvr_dsl_reward_sound`.
 
 ### 10. [#20 — [Публикации и Роспатент] Подготовка статей (ВАК, SLE/MODELS) и регистрация программ для ЭВМ](https://github.com/stden/disser/issues/20)
-- **Направление:** оформление 3 статей ВАК и доклада на SLE/MODELS, подача заявок на регистрацию `ADSL-K`, `regen_from_spec` и `normocontrol` из `defense_materials/applications/` с последующим заполнением `typst/autoref/publications.typ`.
+- **Направление:** оформление 3 статей ВАК по [плану 8 тем и каталогу журналов ВАК `2.3.1`](vak-publications-plan.md) и доклада на SLE/MODELS, подача заявок на регистрацию `ADSL-K`, `regen_from_spec` и `normocontrol` из `defense_materials/applications/` с последующим заполнением `typst/autoref/publications.typ`.

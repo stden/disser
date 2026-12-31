@@ -92,6 +92,8 @@ def test_default_context_and_21_documents_consistency() -> None:
     assert str(ctx.metrics["stats"]["pages"]) in bundle["A03-attestation-report.md"]
     assert str(ctx.bibliography_count) in bundle["A05-exam-referat-outline.md"]
     assert "В подготовке" in bundle["B05-publications-list-form.md"]
+    assert "Информатика и автоматизация" in bundle["B05-publications-list-form.md"]
+    assert "vak-publications-plan.md" in bundle["B05-publications-list-form.md"]
 
     sample_typ = docs[0].to_typst()
     assert sample_typ.startswith("#set page(")

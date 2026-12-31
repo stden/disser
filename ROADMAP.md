@@ -27,7 +27,7 @@
 | Проекты и обучение | Инкрементальное выделение ПОЯ на серии проектов и учебный практикум | [#17](https://github.com/stden/disser/issues/17) (`H12`) |
 | Инструментальная платформа | Адаптеры MPS / Xtext / Langium и редактор разрешимого фрагмента ЛПП | [#18](https://github.com/stden/disser/issues/18) |
 | Верификация и RLVR | Lean 4 job в CI, доказательство дешугаринга ADSL-K и стенд RLVR | [#19](https://github.com/stden/disser/issues/19) |
-| Публикации и права | 3 статьи ВАК, доклад SLE/MODELS и заявки Роспатента (`defense_materials/`) | [#20](https://github.com/stden/disser/issues/20) |
+| Публикации и права | 3 статьи ВАК ([8 тем и 13 журналов 2.3.1](docs/vak-publications-plan.md)), SLE/MODELS и заявки Роспатента | [#20](https://github.com/stden/disser/issues/20) |
 
 ## Дальний исследовательский горизонт: нетрадиционные и радикальные парадигмы программирования
 
