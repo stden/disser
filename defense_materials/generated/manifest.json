@@ -1,0 +1,49 @@
+{
+  "document_count": 21,
+  "files": {
+    "A01-individual-plan.md": "1e729164a9939e7d85c743251c9f3ab05785ed6b3d542e221c5175cae98b4b99",
+    "A02-topic-justification.md": "57b151c7e41aca3692d178110dcae3bdb3923cdd6809cef723a61ed0a50f4359",
+    "A03-attestation-report.md": "f2dce8e077046d3bb44486cc916fa5649c6aa49498b8ad5f1f15b9cd09f9df30",
+    "A04-pedagogical-practice-report.md": "012c40d87a6a4bc1e10ab7892dc474b525aeae477abba9a1ba05468f7f7c3c2b",
+    "A05-exam-referat-outline.md": "d87bc1998178d0dd1398fab61304576ad57aedf9cf853d2577013a6ff34b9ff1",
+    "A06-antiplagiat-selfcheck.md": "15df9a36e377f3f6071fb1dd4f4732403e9cafd40e7a3a59ea0ad20e0f080329",
+    "A07-department-protocol.md": "8042e6097a764307c4c6c8ea0ae241cb16a2839af2ccfe6d9cebe2abb8980383",
+    "A08-organization-conclusion.md": "573e45b0b148c1fa64f64ac2da3fdad73ca00e481dc3b627220cf02ccb8bc1b3",
+    "B01-council-application.md": "34c5c8032c326d8b233d8789807fc718e4fe2c19928afc6ce88e9a32e7bb5cbd",
+    "B02-personal-sheet-anketa.md": "3b6a1f4014b777c5b67cc664a6dc81f37300da4170533b8fb72c53d62abf3ac0",
+    "B03-website-announcement-and-consent.md": "032edcf116d1a221a7b6e8a87a1534b05cbe86d915c70303d3faddb18aa13041",
+    "B04-supervisor-review.md": "0d1751ee79767c87ae84bbf69ac895a85890219072a618b82ecf1d32be87c800",
+    "B05-publications-list-form.md": "aaeebfb7c322b417991b208747fe769d49a4ac367941c122d0f02dd2458a2d35",
+    "B06-commission-preliminary-conclusion.md": "b0325eb8b195519f5e98b2e427136f6efcb0c1aae6866e46fef73a18a338b667",
+    "B07-consent-letters-templates.md": "3b08d8d423e27e1b0cd986bdf2694a12499d21f2f45ae6e71a246bd267bd2f64",
+    "B08-autoref-mailing-list.md": "25202aa2bc0725dc469a3baa0d47649fca3a8ab8d2a1c0f79fd070b51db4a92e",
+    "B09-council-draft-conclusion.md": "326f6842124c0006087b2c23622ccc717223509d622037b1058622b381f0a85b",
+    "B10-defense-speech-and-handout.md": "95910759c1851237815b535c7983b03718ae220a9a974da9090e8b4136bd17e0",
+    "B11-ikd-citic-and-case-inventory.md": "74b8da8e3b85eba657a84352473eb13083843a9ce23d18533fa482e311548304",
+    "C01-implementation-acts.md": "10b8660660a2b7f404b4325629f6ff697b61be1881af9b3c0d1198934438edaa",
+    "C02-rospatent-applications.md": "b8e38f727c73b99f5f36ff1e0bad1687702643f3daac20a75be24eddfaf5ec4f",
+    "INDEX.md": "4e5c9e376947cbc4c9907fda7c5b128cda765a3727426f758071f02735031bb6"
+  },
+  "preparation_date": "31.12.2026",
+  "rospatent_abstracts": {
+    "adsl-k": {
+      "length": 647,
+      "total_bytes": 49288
+    },
+    "normocontrol": {
+      "length": 592,
+      "total_bytes": 49330
+    },
+    "regen-from-spec": {
+      "length": 553,
+      "total_bytes": 25734
+    }
+  },
+  "schema_version": 1,
+  "stats": {
+    "figures": 27,
+    "pages": 211,
+    "sources": 250,
+    "tables": 15
+  }
+}

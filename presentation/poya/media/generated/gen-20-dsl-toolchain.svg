@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230">
+  <rect x="0.0" y="0.0" width="900.0" height="230.0" rx="12.0" fill="#072442" fill-opacity="0.88" stroke="none" stroke-width="0.0"/>
+  <rect x="30.0" y="36.0" width="250.0" height="158.0" rx="12.0" fill="#0E3D6B" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="155.0" y="89.7" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">1. Язык (ПОЯ)</text>
+  <text x="155.0" y="134.7" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Абстрактный синтаксис</text>
+  <text x="155.0" y="152.2" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Конкретная нотация</text>
+  <rect x="325.0" y="36.0" width="250.0" height="158.0" rx="12.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="450.0" y="89.7" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">2. Транслятор</text>
+  <text x="450.0" y="134.7" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Компилятор /</text>
+  <text x="450.0" y="152.2" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">интерпретатор платформ</text>
+  <rect x="620.0" y="36.0" width="250.0" height="158.0" rx="12.0" fill="#165A96" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="745.0" y="89.7" fill="#7AE582" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">3. Среда (IDE)</text>
+  <text x="745.0" y="134.7" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Редактор кода, отладчик,</text>
+  <text x="745.0" y="152.2" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">профилировщик</text>
+  <line x1="280.0" y1="115.0" x2="315.0" y2="115.0" stroke="#FFD166" stroke-width="3.0"/>
+  <polygon points="325.0,115.0 315.0,119.5 315.0,110.5" fill="#FFD166"/>
+  <line x1="575.0" y1="115.0" x2="610.0" y2="115.0" stroke="#7AE582" stroke-width="3.0"/>
+  <polygon points="620.0,115.0 610.0,119.5 610.0,110.5" fill="#7AE582"/>
+</svg>

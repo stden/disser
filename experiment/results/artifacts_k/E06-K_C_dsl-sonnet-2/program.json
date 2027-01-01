@@ -1,0 +1,6 @@
+{"steps":[
+{"filter":{"table":"accidents","where":[{"col":"year","op":">=","value":2022},{"col":"year","op":"<=","value":2023}],"as":"a"}},
+{"derive":{"table":"a","cols":{"fa":{"op":"*","args":[{"col":"accidents"},{"op":"if","args":[{"op":"==","args":[{"col":"severity"},"со смертельным исходом"]},1,0]}]}},"as":"d"}},
+{"group":{"table":"d","by":["region"],"agg":{"tot":["sum","accidents"],"fat":["sum","fa"]},"as":"g"}},
+{"derive":{"table":"g","cols":{"fatal_share":{"op":"share_pct","args":[{"col":"fat"},{"col":"tot"}]}},"as":"r"}}
+],"output":{"table":"r","columns":["region","fatal_share"],"sort":[["region","asc"]]}}

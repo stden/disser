@@ -1,0 +1,35 @@
+syntax: glob
+*.dvi
+*.log
+*.tmp
+*.aux
+*.out
+*.pdf
+/dissertation.synctex.gz
+
+# Backup files
+*.backup
+*.old
+autoref_backup.tex
+autoref.tex.ch2
+
+# Ignore Idea project files
+.idea
+
+**/.claude/settings.local.json
+# Rust build artifacts
+**/target/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+.mypy_cache/
+/build/full-glossary-*/
+/build/verification/
+/build/ppt_slides/
+/build/poya_ppt_manifest.json
+/build/dossier/
+/lean/.lake/
+

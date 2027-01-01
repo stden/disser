@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240">
+  <rect x="0.0" y="0.0" width="900.0" height="240.0" rx="12.0" fill="#072442" fill-opacity="0.88" stroke="none" stroke-width="0.0"/>
+  <rect x="24.0" y="24.0" width="418.0" height="84.0" rx="12.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="233.0" y="52.6" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">1. Framework</text>
+  <text x="233.0" y="81.1" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">C#, Java, Python + библиотека</text>
+  <rect x="458.0" y="24.0" width="418.0" height="84.0" rx="12.0" fill="#165A96" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="667.0" y="52.6" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">2. Языковой workbench</text>
+  <text x="667.0" y="81.1" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">JetBrains MPS, MS DSL</text>
+  <rect x="24.0" y="122.0" width="418.0" height="84.0" rx="12.0" fill="#0E3D6B" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="233.0" y="150.6" fill="#7AE582" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">3. Модификация компилятора</text>
+  <text x="233.0" y="179.1" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Среда Phoenix (.Net)</text>
+  <rect x="458.0" y="122.0" width="418.0" height="84.0" rx="12.0" fill="#0E3D6B" stroke="#FF8C70" stroke-width="2.0"/>
+  <text x="667.0" y="150.6" fill="#FF8C70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">4. Собственный ЯП</text>
+  <text x="667.0" y="179.1" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Лексер/парсер (lex, yacc)</text>
+</svg>

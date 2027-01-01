@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" width="400" height="440">
+  <rect x="0.0" y="0.0" width="400.0" height="440.0" rx="12.0" fill="#072442" fill-opacity="0.88" stroke="none" stroke-width="0.0"/>
+  <rect x="82.0" y="26.0" width="296.0" height="52.0" rx="10.0" fill="#165A96" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="230.0" y="52.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Естественные языки</text>
+  <rect x="82.0" y="92.0" width="296.0" height="52.0" rx="10.0" fill="#165A96" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="230.0" y="118.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Терминология предметной области</text>
+  <rect x="82.0" y="158.0" width="296.0" height="52.0" rx="10.0" fill="#124A7E" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="230.0" y="184.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Языки высокого уровня</text>
+  <rect x="82.0" y="224.0" width="296.0" height="52.0" rx="10.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="230.0" y="250.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Языки низкого уровня (C)</text>
+  <rect x="82.0" y="290.0" width="296.0" height="52.0" rx="10.0" fill="#0E3D6B" stroke="#C8E1F5" stroke-width="2.0"/>
+  <text x="230.0" y="316.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Ассемблер (мнемокоды)</text>
+  <rect x="82.0" y="356.0" width="296.0" height="52.0" rx="10.0" fill="#072442" stroke="#C8E1F5" stroke-width="2.0"/>
+  <text x="230.0" y="382.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Машинный код процессора</text>
+  <line x1="26.0" y1="392.0" x2="26.0" y2="58.0" stroke="#FFD166" stroke-width="3.5"/>
+  <polygon points="26.0,48.0 30.5,58.0 21.5,58.0" fill="#FFD166"/>
+  <text x="52.0" y="173.2" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">У</text>
+  <text x="52.0" y="188.8" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Р</text>
+  <text x="52.0" y="204.4" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">О</text>
+  <text x="52.0" y="220.0" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">В</text>
+  <text x="52.0" y="235.6" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Е</text>
+  <text x="52.0" y="251.2" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Н</text>
+  <text x="52.0" y="266.8" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Ь</text>
+</svg>

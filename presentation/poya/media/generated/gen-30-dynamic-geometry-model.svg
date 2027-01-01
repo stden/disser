@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440">
+  <rect x="0.0" y="0.0" width="960.0" height="440.0" rx="12.0" fill="#072442" fill-opacity="0.88" stroke="none" stroke-width="0.0"/>
+  <rect x="40.0" y="32.0" width="880.0" height="88.0" rx="12.0" fill="#165A96" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="480.0" y="61.9" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Динамическая геометрия как предметная область и ПОЯ</text>
+  <text x="480.0" y="91.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Прямые геометрические построения задают параметрический граф зависимостей и инварианты</text>
+  <rect x="40.0" y="152.0" width="260.0" height="236.0" rx="12.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="170.0" y="232.2" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Интерфейс учителя</text>
+  <text x="170.0" y="295.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Конструирование задачи</text>
+  <text x="170.0" y="312.5" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Выбор инструментов ученика</text>
+  <text x="170.0" y="330.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Целевые свойства фигуры</text>
+  <rect x="350.0" y="152.0" width="260.0" height="236.0" rx="12.0" fill="#124A7E" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="480.0" y="232.2" fill="#7AE582" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Геометрическое ядро</text>
+  <text x="480.0" y="295.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Точки, прямые, окружности</text>
+  <text x="480.0" y="312.5" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Пересчёт при перетаскивании</text>
+  <text x="480.0" y="330.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Проверка эквивалентности</text>
+  <rect x="660.0" y="152.0" width="260.0" height="236.0" rx="12.0" fill="#0E3D6B" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="790.0" y="232.2" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Интерфейс ученика</text>
+  <text x="790.0" y="295.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Доступная панель команд</text>
+  <text x="790.0" y="312.5" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Живой чертёж (песочница)</text>
+  <text x="790.0" y="330.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Обратная связь по задаче</text>
+  <line x1="300.0" y1="270.0" x2="340.0" y2="270.0" stroke="#6BC5E8" stroke-width="3.0"/>
+  <polygon points="350.0,270.0 340.0,274.5 340.0,265.5" fill="#6BC5E8"/>
+  <line x1="610.0" y1="270.0" x2="650.0" y2="270.0" stroke="#7AE582" stroke-width="3.0"/>
+  <polygon points="660.0,270.0 650.0,274.5 650.0,265.5" fill="#7AE582"/>
+</svg>

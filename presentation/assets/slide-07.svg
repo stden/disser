@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="606" viewBox="-28 -28 1256 606">
+<text x="600" y="50" font-family="Times New Roman" font-size="36" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="600" dy="0">k = ⟨p, <tspan font-family="Times New Roman" font-style="italic">I<tspan baseline-shift="sub" font-size="65%">k</tspan></tspan>, <tspan font-family="Times New Roman" font-style="italic">O<tspan baseline-shift="sub" font-size="65%">k</tspan></tspan>, <tspan font-family="Times New Roman" font-style="italic">pre<tspan baseline-shift="sub" font-size="65%">k</tspan></tspan>, <tspan font-family="Times New Roman" font-style="italic">A<tspan baseline-shift="sub" font-size="65%">k</tspan></tspan>, <tspan font-family="Times New Roman" font-style="italic">post<tspan baseline-shift="sub" font-size="65%">k</tspan></tspan>, <tspan font-family="Times New Roman" font-style="italic">stop<tspan baseline-shift="sub" font-size="65%">k</tspan></tspan>⟩</tspan></text>
+<rect x="10" y="176" width="230" height="156" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<rect x="10" y="176" width="7" height="156" rx="3" fill="#137D82" stroke="#137D82" stroke-width="2"/>
+<text x="37" y="219" font-family="Arial" font-size="30" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="37" dy="0">Вход <tspan font-family="Times New Roman" font-style="italic">I<tspan baseline-shift="sub" font-size="65%">k</tspan></tspan></tspan></text>
+<text x="37" y="259" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="start"><tspan x="37" dy="0">Сценарий p</tspan><tspan x="37" dy="28.75">Типы и версии</tspan></text>
+<rect x="315" y="118" width="560" height="270" rx="18" fill="#EEF3F4" stroke="#D4DEE3" stroke-width="2"/>
+<circle cx="405" cy="217" r="53" fill="#FFFFFF" stroke="#137D82" stroke-width="3"/>
+<text x="405" y="229" font-family="Arial" font-size="34" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="405" dy="0">pre</tspan></text>
+<text x="405" y="313" font-family="Arial" font-size="23" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="405" dy="0">Запуск</tspan></text>
+<circle cx="583" cy="217" r="53" fill="#FFFFFF" stroke="#137D82" stroke-width="3"/>
+<text x="583" y="229" font-family="Arial" font-size="34" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="583" dy="0">A</tspan></text>
+<text x="583" y="313" font-family="Arial" font-size="23" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="583" dy="0">Действия</tspan></text>
+<circle cx="761" cy="217" r="53" fill="#FFFFFF" stroke="#D75C4A" stroke-width="3"/>
+<text x="761" y="229" font-family="Arial" font-size="34" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="761" dy="0">post</tspan></text>
+<text x="761" y="313" font-family="Arial" font-size="23" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="761" dy="0">Приёмка</tspan></text>
+<polyline points="240,250 315,250" fill="none" stroke="#137D82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="315.0,250.0 301.5,256.5 301.5,243.5" fill="#137D82"/>
+<polyline points="875,250 950,250" fill="none" stroke="#137D82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="950.0,250.0 936.5,256.5 936.5,243.5" fill="#137D82"/>
+<rect x="950" y="176" width="240" height="156" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<rect x="950" y="176" width="7" height="156" rx="3" fill="#D75C4A" stroke="#D75C4A" stroke-width="2"/>
+<text x="977" y="219" font-family="Arial" font-size="30" font-weight="700" fill="#D75C4A" text-anchor="start"><tspan x="977" dy="0">Выход <tspan font-family="Times New Roman" font-style="italic">O<tspan baseline-shift="sub" font-size="65%">k</tspan></tspan></tspan></text>
+<text x="977" y="259" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="start"><tspan x="977" dy="0">Артефакты</tspan><tspan x="977" dy="28.75">Протокол</tspan></text>
+<polyline points="595,388 595,435" fill="none" stroke="#526678" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="245" y="435" width="710" height="90" rx="18" fill="#F9EAE5" stroke="#F9EAE5" stroke-width="2"/>
+<text x="600" y="471" font-family="Arial" font-size="28" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="600" dy="0"><tspan font-family="Times New Roman" font-style="italic">stop<tspan baseline-shift="sub" font-size="65%">k</tspan></tspan>: конечный бюджет попыток <tspan font-family="Times New Roman" font-style="italic">N<tspan baseline-shift="sub" font-size="65%">k</tspan></tspan></tspan></text>
+<text x="600" y="507" font-family="Arial" font-size="24" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="600" dy="0">Вопрос эксперту при содержательном пробеле</tspan></text>
+</svg>

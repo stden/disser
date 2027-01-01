@@ -1,0 +1,211 @@
+{
+ "steps": [
+  {
+   "filter": {
+    "table": "accidents",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2022
+     }
+    ],
+    "as": "a2022"
+   }
+  },
+  {
+   "group": {
+    "table": "a2022",
+    "by": [
+     "region"
+    ],
+    "agg": {
+     "dead": [
+      "sum",
+      "dead"
+     ]
+    },
+    "as": "g2022"
+   }
+  },
+  {
+   "filter": {
+    "table": "population",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2022
+     }
+    ],
+    "as": "p2022"
+   }
+  },
+  {
+   "select": {
+    "table": "p2022",
+    "columns": [
+     "region",
+     "population"
+    ],
+    "as": "q2022"
+   }
+  },
+  {
+   "join": {
+    "left": "g2022",
+    "right": "q2022",
+    "on": [
+     "region"
+    ],
+    "how": "inner",
+    "as": "j2022"
+   }
+  },
+  {
+   "metric": {
+    "table": "j2022",
+    "name": "social_risk",
+    "as": "m2022"
+   }
+  },
+  {
+   "select": {
+    "table": "m2022",
+    "columns": [
+     "region",
+     {
+      "col": "social_risk",
+      "as": "r2022"
+     }
+    ],
+    "as": "r2022"
+   }
+  },
+  {
+   "filter": {
+    "table": "accidents",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2023
+     }
+    ],
+    "as": "a2023"
+   }
+  },
+  {
+   "group": {
+    "table": "a2023",
+    "by": [
+     "region"
+    ],
+    "agg": {
+     "dead": [
+      "sum",
+      "dead"
+     ]
+    },
+    "as": "g2023"
+   }
+  },
+  {
+   "filter": {
+    "table": "population",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2023
+     }
+    ],
+    "as": "p2023"
+   }
+  },
+  {
+   "select": {
+    "table": "p2023",
+    "columns": [
+     "region",
+     "population"
+    ],
+    "as": "q2023"
+   }
+  },
+  {
+   "join": {
+    "left": "g2023",
+    "right": "q2023",
+    "on": [
+     "region"
+    ],
+    "how": "inner",
+    "as": "j2023"
+   }
+  },
+  {
+   "metric": {
+    "table": "j2023",
+    "name": "social_risk",
+    "as": "m2023"
+   }
+  },
+  {
+   "select": {
+    "table": "m2023",
+    "columns": [
+     "region",
+     {
+      "col": "social_risk",
+      "as": "r2023"
+     }
+    ],
+    "as": "r2023"
+   }
+  },
+  {
+   "join": {
+    "left": "r2023",
+    "right": "r2022",
+    "on": [
+     "region"
+    ],
+    "how": "inner",
+    "as": "j"
+   }
+  },
+  {
+   "derive": {
+    "table": "j",
+    "cols": {
+     "change_pct": {
+      "op": "change_pct",
+      "args": [
+       {
+        "col": "r2023"
+       },
+       {
+        "col": "r2022"
+       }
+      ]
+     }
+    },
+    "as": "d"
+   }
+  }
+ ],
+ "output": {
+  "table": "d",
+  "columns": [
+   "region",
+   "change_pct"
+  ],
+  "sort": [
+   [
+    "region",
+    "asc"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+[package]
+name = "typst2ppt"
+version = "0.1.0"
+edition = "2021"
+description = "Compile Typst slide presentations (.typ) into Microsoft PowerPoint (.ppt) via OASIS ODF (.odp)."
+
+[dependencies]

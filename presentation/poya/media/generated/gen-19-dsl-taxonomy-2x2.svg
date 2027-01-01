@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250">
+  <rect x="0.0" y="0.0" width="900.0" height="250.0" rx="12.0" fill="#072442" fill-opacity="0.88" stroke="none" stroke-width="0.0"/>
+  <text x="355.0" y="28.0" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Статические (порядок не важен)</text>
+  <text x="685.0" y="28.0" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Динамические (порядок = алгоритм)</text>
+  <text x="110.0" y="92.0" fill="#7AE582" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Графические</text>
+  <text x="110.0" y="182.0" fill="#7AE582" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Текстовые</text>
+  <rect x="210.0" y="50.0" width="290.0" height="82.0" rx="12.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="355.0" y="77.9" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Схема без порядка</text>
+  <text x="355.0" y="105.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Диаграмма сущностей</text>
+  <rect x="530.0" y="50.0" width="330.0" height="82.0" rx="12.0" fill="#165A96" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="695.0" y="77.9" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Geometer's Sketchpad</text>
+  <text x="695.0" y="105.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Последовательность построений</text>
+  <rect x="210.0" y="146.0" width="290.0" height="82.0" rx="12.0" fill="#0E3D6B" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="355.0" y="173.9" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Декларативный текст</text>
+  <text x="355.0" y="201.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Конфигурация / SQL-схема</text>
+  <rect x="530.0" y="146.0" width="330.0" height="82.0" rx="12.0" fill="#124A7E" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="695.0" y="173.9" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Сценарий действий</text>
+  <text x="695.0" y="201.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Пошаговые формальные правила</text>
+</svg>

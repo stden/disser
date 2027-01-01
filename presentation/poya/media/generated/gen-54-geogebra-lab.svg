@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400">
+  <rect x="0.0" y="0.0" width="960.0" height="400.0" rx="12.0" fill="#072442" fill-opacity="0.88" stroke="none" stroke-width="0.0"/>
+  <rect x="36.0" y="40.0" width="270.0" height="140.0" rx="12.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="171.0" y="87.6" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">1. Алгебраическая панель</text>
+  <text x="171.0" y="126.4" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">f(x) = a·x² + b·x + c</text>
+  <text x="171.0" y="143.9" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Ползунки параметров</text>
+  <rect x="345.0" y="40.0" width="270.0" height="140.0" rx="12.0" fill="#165A96" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="480.0" y="87.6" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">2. Полотно построений</text>
+  <text x="480.0" y="126.4" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Точки, прямые, касательные</text>
+  <text x="480.0" y="143.9" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Вписанные фигуры</text>
+  <rect x="654.0" y="40.0" width="270.0" height="140.0" rx="12.0" fill="#0E3D6B" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="789.0" y="87.6" fill="#7AE582" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">3. Проверка гипотез</text>
+  <text x="789.0" y="126.4" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">След точки (Locus)</text>
+  <text x="789.0" y="143.9" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Учебный эксперимент</text>
+  <line x1="306.0" y1="110.0" x2="335.0" y2="110.0" stroke="#FFD166" stroke-width="3.0"/>
+  <polygon points="345.0,110.0 335.0,114.5 335.0,105.5" fill="#FFD166"/>
+  <line x1="615.0" y1="110.0" x2="644.0" y2="110.0" stroke="#7AE582" stroke-width="3.0"/>
+  <polygon points="654.0,110.0 644.0,114.5 644.0,105.5" fill="#7AE582"/>
+  <rect x="36.0" y="206.0" width="888.0" height="158.0" rx="12.0" fill="#0E3D6B" stroke="#124A7E" stroke-width="2.0"/>
+  <line x1="80.0" y1="330.0" x2="873.0" y2="330.0" stroke="#C8E1F5" stroke-width="1.5"/>
+  <polygon points="880.0,330.0 873.0,333.1 873.0,326.9" fill="#C8E1F5"/>
+  <line x1="180.0" y1="350.0" x2="180.0" y2="229.0" stroke="#C8E1F5" stroke-width="1.5"/>
+  <polygon points="180.0,222.0 183.2,229.0 176.8,229.0" fill="#C8E1F5"/>
+  <path d="M 100 326 Q 340 218 620 310 T 850 245" fill="none" stroke="#6BC5E8" stroke-width="3.5"/>
+  <circle cx="370.0" cy="268.0" r="6.0" fill="#FFD166" stroke="#F8FBFF" stroke-width="2.0"/>
+  <circle cx="620.0" cy="310.0" r="6.0" fill="#7AE582" stroke="#F8FBFF" stroke-width="2.0"/>
+  <text x="520.0" y="240.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Двунаправленная связь: формула ↔ чертёж в реальном времени</text>
+</svg>

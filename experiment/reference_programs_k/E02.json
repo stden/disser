@@ -1,0 +1,50 @@
+{
+ "steps": [
+  {
+   "filter": {
+    "table": "accidents",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2023
+     }
+    ],
+    "as": "a"
+   }
+  },
+  {
+   "group": {
+    "table": "a",
+    "by": [
+     "region"
+    ],
+    "agg": {
+     "dead": [
+      "sum",
+      "dead"
+     ],
+     "injured": [
+      "sum",
+      "injured"
+     ]
+    },
+    "as": "g"
+   }
+  },
+  {
+   "metric": {
+    "table": "g",
+    "name": "severity",
+    "as": "m"
+   }
+  }
+ ],
+ "output": {
+  "table": "m",
+  "columns": [
+   "region",
+   "severity"
+  ]
+ }
+}

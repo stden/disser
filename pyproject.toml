@@ -1,0 +1,48 @@
+[tool.ruff]
+target-version = "py312"
+exclude = [
+    ".venv",
+    "build",
+    "dist",
+    "node_modules",
+    "target",
+    "__pycache__",
+    # Frozen experiment artifacts and SHA-256 provenance-locked files
+    # (docs/progress/defense-protected-2026-11-14.sha256,
+    #  bdd/mutation-report.json, experiment/measure_compactness.py)
+    "experiment/results",
+    "bdd/formal.py",
+    "bdd/inventory.py",
+    "bdd/methods.py",
+    "experiment/adsl.py",
+    "experiment/adsl_check.py",
+    "experiment/adsl_k.py",
+    "experiment/adsl_k_text.py",
+    "experiment/adsl_run.py",
+    "experiment/analyze.py",
+    "experiment/evaluate.py",
+    "experiment/evaluate_k.py",
+    "experiment/harness.py",
+    "experiment/measure_compactness.py",
+    "experiment/tasks.py",
+    "experiment/tasks_k.py",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+explicit_package_bases = true
+follow_imports = "silent"
+exclude = [
+    "^experiment/results/",
+    "^bdd/(formal|inventory|methods)\\.py$",
+    "^experiment/(adsl|adsl_check|adsl_k|adsl_k_text|adsl_run|analyze|evaluate|evaluate_k|harness|measure_compactness|tasks|tasks_k)\\.py$",
+]
+
+[tool.pytest.ini_options]
+# Тесты импортируют пакеты корня репозитория (bdd, tools, presentation).
+pythonpath = ["."]

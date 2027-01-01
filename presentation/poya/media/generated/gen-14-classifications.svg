@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500">
+  <rect x="0.0" y="0.0" width="960.0" height="500.0" rx="12.0" fill="#072442" fill-opacity="0.88" stroke="none" stroke-width="0.0"/>
+  <rect x="320.0" y="20.0" width="320.0" height="44.0" rx="12.0" fill="#165A96" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="480.0" y="42.0" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Языки программирования (по уровню)</text>
+  <rect x="160.0" y="92.0" width="240.0" height="44.0" rx="12.0" fill="#124A7E" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="280.0" y="114.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Высокого уровня</text>
+  <rect x="560.0" y="92.0" width="260.0" height="44.0" rx="12.0" fill="#0E3D6B" stroke="#C8E1F5" stroke-width="2.0"/>
+  <text x="690.0" y="114.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Низкого уровня: C / C++, Assembler</text>
+  <line x1="440.0" y1="64.0" x2="289.9" y2="90.3" stroke="#FFD166" stroke-width="2.5"/>
+  <polygon points="280.0,92.0 289.1,85.8 290.6,94.7" fill="#FFD166"/>
+  <line x1="520.0" y1="64.0" x2="680.1" y2="90.4" stroke="#C8E1F5" stroke-width="2.5"/>
+  <polygon points="690.0,92.0 679.4,94.8 680.9,85.9" fill="#C8E1F5"/>
+  <rect x="40.0" y="168.0" width="250.0" height="56.0" rx="12.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="165.0" y="187.0" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Общего назначения</text>
+  <text x="165.0" y="206.1" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Perl, Java, Python</text>
+  <rect x="330.0" y="168.0" width="330.0" height="56.0" rx="12.0" fill="#165A96" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="495.0" y="187.0" fill="#7AE582" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Предметно-ориентированные</text>
+  <text x="495.0" y="206.1" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Matlab, PL SQL, AutoLisp</text>
+  <line x1="250.0" y1="136.0" x2="174.4" y2="164.5" stroke="#6BC5E8" stroke-width="2.5"/>
+  <polygon points="165.0,168.0 172.8,160.3 175.9,168.7" fill="#6BC5E8"/>
+  <line x1="310.0" y1="136.0" x2="485.1" y2="166.3" stroke="#7AE582" stroke-width="2.5"/>
+  <polygon points="495.0,168.0 484.4,170.7 485.9,161.9" fill="#7AE582"/>
+  <rect x="310.0" y="256.0" width="340.0" height="44.0" rx="12.0" fill="#165A96" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="480.0" y="278.0" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Языки программирования (по парадигме)</text>
+  <rect x="40.0" y="332.0" width="230.0" height="58.0" rx="12.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="155.0" y="351.7" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Императивные</text>
+  <text x="155.0" y="371.4" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">C, Java, Perl</text>
+  <rect x="360.0" y="332.0" width="240.0" height="50.0" rx="12.0" fill="#124A7E" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="480.0" y="357.0" fill="#7AE582" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Декларативные</text>
+  <rect x="690.0" y="332.0" width="230.0" height="58.0" rx="12.0" fill="#0E3D6B" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="805.0" y="351.7" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Мультипарадигменные</text>
+  <text x="805.0" y="371.4" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Ruby</text>
+  <line x1="410.0" y1="300.0" x2="164.9" y2="330.8" stroke="#6BC5E8" stroke-width="2.5"/>
+  <polygon points="155.0,332.0 164.4,326.3 165.5,335.2" fill="#6BC5E8"/>
+  <line x1="480.0" y1="300.0" x2="480.0" y2="322.0" stroke="#7AE582" stroke-width="2.5"/>
+  <polygon points="480.0,332.0 475.5,322.0 484.5,322.0" fill="#7AE582"/>
+  <line x1="550.0" y1="300.0" x2="795.1" y2="330.8" stroke="#FFD166" stroke-width="2.5"/>
+  <polygon points="805.0,332.0 794.5,335.2 795.6,326.3" fill="#FFD166"/>
+  <rect x="190.0" y="418.0" width="255.0" height="58.0" rx="12.0" fill="#0E3D6B" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="317.5" y="437.7" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Функциональные языки</text>
+  <text x="317.5" y="457.4" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">LISP, Haskell</text>
+  <rect x="515.0" y="418.0" width="265.0" height="58.0" rx="12.0" fill="#0E3D6B" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="647.5" y="437.7" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Языки логического прогр.</text>
+  <text x="647.5" y="457.4" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Prolog</text>
+  <line x1="450.0" y1="382.0" x2="327.6" y2="415.4" stroke="#7AE582" stroke-width="2.5"/>
+  <polygon points="318.0,418.0 326.5,411.0 328.8,419.7" fill="#7AE582"/>
+  <line x1="510.0" y1="382.0" x2="638.3" y2="415.5" stroke="#7AE582" stroke-width="2.5"/>
+  <polygon points="648.0,418.0 637.2,419.8 639.5,411.1" fill="#7AE582"/>
+</svg>

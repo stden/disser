@@ -1,0 +1,64 @@
+{
+  "steps": [
+    {
+      "filter": {
+        "table": "accidents",
+        "where": [
+          {"col": "year", "op": "==", "value": 2023},
+          {"col": "month", "op": "in_set", "value": "winter"}
+        ],
+        "as": "winter_accidents"
+      }
+    },
+    {
+      "group": {
+        "table": "winter_accidents",
+        "by": ["region"],
+        "agg": {
+          "accidents": ["sum", "accidents"]
+        },
+        "as": "regional_accidents"
+      }
+    },
+    {
+      "filter": {
+        "table": "population",
+        "where": [
+          {"col": "year", "op": "==", "value": 2023}
+        ],
+        "as": "pop_2023"
+      }
+    },
+    {
+      "join": {
+        "left": "regional_accidents",
+        "right": "pop_2023",
+        "on": ["region"],
+        "how": "inner",
+        "as": "combined"
+      }
+    },
+    {
+      "filter": {
+        "table": "combined",
+        "where": [
+          {"col": "population", "op": "above_threshold", "value": "large_region"}
+        ],
+        "as": "large_regions"
+      }
+    },
+    {
+      "metric": {
+        "table": "large_regions",
+        "name": "accident_rate",
+        "col": "accident_rate",
+        "as": "with_metrics"
+      }
+    }
+  ],
+  "output": {
+    "table": "with_metrics",
+    "columns": ["region", "accident_rate"],
+    "sort": [["accident_rate", "desc"], ["region", "asc"]]
+  }
+}

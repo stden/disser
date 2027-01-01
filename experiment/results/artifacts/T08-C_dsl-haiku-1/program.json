@@ -1,0 +1,79 @@
+{
+  "steps": [
+    {
+      "filter": {
+        "table": "accidents",
+        "where": [{"col": "year", "op": "==", "value": 2023}],
+        "as": "acc_2023"
+      }
+    },
+    {
+      "group": {
+        "table": "acc_2023",
+        "by": ["region"],
+        "agg": {"_count": ["count", "accidents"]},
+        "as": "all_regions_2023"
+      }
+    },
+    {
+      "filter": {
+        "table": "acc_2023",
+        "where": [{"col": "dead", "op": ">", "value": 0}],
+        "as": "deaths_2023"
+      }
+    },
+    {
+      "group": {
+        "table": "deaths_2023",
+        "by": ["region", "month"],
+        "agg": {"_dummy": ["count", "accidents"]},
+        "as": "months_with_deaths_rows"
+      }
+    },
+    {
+      "group": {
+        "table": "months_with_deaths_rows",
+        "by": ["region"],
+        "agg": {"months_with_deaths": ["count", "month"]},
+        "as": "deaths_count"
+      }
+    },
+    {
+      "select": {
+        "table": "all_regions_2023",
+        "columns": ["region"],
+        "as": "regions_list"
+      }
+    },
+    {
+      "join": {
+        "left": "regions_list",
+        "right": "deaths_count",
+        "on": ["region"],
+        "how": "left",
+        "as": "joined"
+      }
+    },
+    {
+      "derive": {
+        "table": "joined",
+        "cols": {
+          "months_with_deaths": {
+            "op": "if",
+            "args": [
+              {"col": "months_with_deaths"},
+              {"col": "months_with_deaths"},
+              0
+            ]
+          }
+        },
+        "as": "final"
+      }
+    }
+  ],
+  "output": {
+    "table": "final",
+    "columns": ["region", "months_with_deaths"],
+    "sort": [["region", "asc"]]
+  }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230">
+  <rect x="0.0" y="0.0" width="900.0" height="230.0" rx="12.0" fill="#072442" fill-opacity="0.88" stroke="none" stroke-width="0.0"/>
+  <rect x="32.0" y="32.0" width="250.0" height="166.0" rx="12.0" fill="#165A96" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="157.0" y="88.4" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">&gt; 8500 языков</text>
+  <text x="157.0" y="127.4" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Создано со времён</text>
+  <text x="157.0" y="144.9" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">первых ЭВМ; каждый</text>
+  <text x="157.0" y="162.4" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">год появляются новые</text>
+  <rect x="325.0" y="32.0" width="250.0" height="166.0" rx="12.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="450.0" y="88.4" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">От единиц до млн</text>
+  <text x="450.0" y="127.4" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Нишевые языки команд</text>
+  <text x="450.0" y="144.9" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">vs массовые языки</text>
+  <text x="450.0" y="162.4" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">индустрии</text>
+  <rect x="618.0" y="32.0" width="250.0" height="166.0" rx="12.0" fill="#0E3D6B" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="743.0" y="88.4" fill="#7AE582" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">&gt; 10 в работе</text>
+  <text x="743.0" y="127.4" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Профессионал сочетает</text>
+  <text x="743.0" y="144.9" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">много языков под</text>
+  <text x="743.0" y="162.4" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">разные задачи</text>
+  <line x1="282.0" y1="115.0" x2="315.0" y2="115.0" stroke="#FFD166" stroke-width="2.5"/>
+  <polygon points="325.0,115.0 315.0,119.5 315.0,110.5" fill="#FFD166"/>
+  <line x1="575.0" y1="115.0" x2="608.0" y2="115.0" stroke="#6BC5E8" stroke-width="2.5"/>
+  <polygon points="618.0,115.0 608.0,119.5 608.0,110.5" fill="#6BC5E8"/>
+</svg>

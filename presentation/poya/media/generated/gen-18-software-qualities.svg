@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230">
+  <rect x="0.0" y="0.0" width="900.0" height="230.0" rx="12.0" fill="#072442" fill-opacity="0.88" stroke="none" stroke-width="0.0"/>
+  <rect x="22.0" y="24.0" width="158.0" height="148.0" rx="12.0" fill="#0E3D6B" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="101.0" y="74.3" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Функциональность</text>
+  <text x="101.0" y="124.6" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Заказчик</text>
+  <rect x="196.0" y="24.0" width="158.0" height="148.0" rx="12.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="275.0" y="74.3" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Надёжность</text>
+  <text x="275.0" y="124.6" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Защита ввода</text>
+  <rect x="370.0" y="24.0" width="158.0" height="148.0" rx="12.0" fill="#0E3D6B" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="449.0" y="74.3" fill="#7AE582" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Удобство</text>
+  <text x="449.0" y="124.6" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Минимум шагов</text>
+  <rect x="544.0" y="24.0" width="158.0" height="148.0" rx="12.0" fill="#0E3D6B" stroke="#FF8C70" stroke-width="2.0"/>
+  <text x="623.0" y="74.3" fill="#FF8C70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Эффективность</text>
+  <text x="623.0" y="124.6" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Память и CPU</text>
+  <rect x="718.0" y="24.0" width="158.0" height="148.0" rx="12.0" fill="#165A96" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="797.0" y="74.3" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Сопровождение</text>
+  <text x="797.0" y="124.6" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Разработчик</text>
+  <line x1="616.0" y1="188.0" x2="786.0" y2="188.0" stroke="#FF8C70" stroke-width="2.5"/>
+  <polygon points="796.0,188.0 786.0,192.5 786.0,183.5" fill="#FF8C70"/>
+  <line x1="796.0" y1="188.0" x2="626.0" y2="188.0" stroke="#FFD166" stroke-width="2.5"/>
+  <polygon points="616.0,188.0 626.0,183.5 626.0,192.5" fill="#FFD166"/>
+  <text x="706.0" y="206.0" fill="#C8E1F5" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">компромисс</text>
+</svg>

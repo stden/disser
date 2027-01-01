@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440">
+  <rect x="0.0" y="0.0" width="960.0" height="440.0" rx="12.0" fill="#072442" fill-opacity="0.88" stroke="none" stroke-width="0.0"/>
+  <rect x="40.0" y="44.0" width="400.0" height="154.0" rx="12.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="240.0" y="96.4" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Визуальные RAD-среды (Delphi)</text>
+  <text x="240.0" y="131.2" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Инспектор свойств + формы</text>
+  <text x="240.0" y="148.7" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Фиксированный набор компонент</text>
+  <text x="240.0" y="166.2" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Генерация обработчиков событий</text>
+  <rect x="520.0" y="44.0" width="400.0" height="154.0" rx="12.0" fill="#165A96" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="720.0" y="96.4" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Языковые воркбенчи (JetBrains MPS)</text>
+  <text x="720.0" y="131.2" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Проекционный редактор ПОЯ</text>
+  <text x="720.0" y="148.7" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Пользовательские конструкции языка</text>
+  <text x="720.0" y="166.2" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Трансляция в целевой код (Java)</text>
+  <line x1="440.0" y1="121.0" x2="510.0" y2="121.0" stroke="#FFD166" stroke-width="4.0"/>
+  <polygon points="520.0,121.0 510.0,125.5 510.0,116.5" fill="#FFD166"/>
+  <rect x="120.0" y="242.0" width="720.0" height="142.0" rx="12.0" fill="#124A7E" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="480.0" y="290.3" fill="#7AE582" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">От визуального конструктора интерфейса к собственному ПОЯ</text>
+  <text x="480.0" y="329.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Переход от настройки готовых виджетов к проектированию семантики, редактора и генератора</text>
+  <text x="480.0" y="347.3" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">для конкретной предметной области (часть III: практика в Delphi и JetBrains MPS)</text>
+  <line x1="240.0" y1="198.0" x2="311.2" y2="237.2" stroke="#6BC5E8" stroke-width="2.5"/>
+  <polygon points="320.0,242.0 309.1,241.1 313.4,233.2" fill="#6BC5E8"/>
+  <line x1="720.0" y1="198.0" x2="648.8" y2="237.2" stroke="#FFD166" stroke-width="2.5"/>
+  <polygon points="640.0,242.0 646.6,233.2 650.9,241.1" fill="#FFD166"/>
+</svg>

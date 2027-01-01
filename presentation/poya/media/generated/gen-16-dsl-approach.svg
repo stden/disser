@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480">
+  <rect x="0.0" y="0.0" width="960.0" height="480.0" rx="12.0" fill="#072442" fill-opacity="0.88" stroke="none" stroke-width="0.0"/>
+  <rect x="40.0" y="32.0" width="360.0" height="114.0" rx="12.0" fill="#165A96" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="220.0" y="70.8" fill="#7AE582" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Программа на ПОЯ</text>
+  <text x="220.0" y="100.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Максимально приближена</text>
+  <text x="220.0" y="118.3" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">к описанию на ест. языке</text>
+  <rect x="520.0" y="32.0" width="400.0" height="114.0" rx="12.0" fill="#0E3D6B" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="720.0" y="70.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Описание задачи на ест. языке</text>
+  <text x="720.0" y="100.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">«…создать web-приложение</text>
+  <text x="720.0" y="118.3" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">для ведения каталога книг…»</text>
+  <line x1="520.0" y1="89.0" x2="410.0" y2="89.0" stroke="#7AE582" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <polygon points="400.0,89.0 410.0,84.5 410.0,93.5" fill="#7AE582"/>
+  <rect x="40.0" y="182.0" width="360.0" height="114.0" rx="12.0" fill="#165A96" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="220.0" y="220.8" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Реализация (трансляция)</text>
+  <text x="220.0" y="250.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Генерация кода</text>
+  <text x="220.0" y="268.3" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">из модели ПОЯ</text>
+  <rect x="520.0" y="182.0" width="400.0" height="114.0" rx="12.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="720.0" y="220.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Библиотека web-паттернов</text>
+  <text x="720.0" y="250.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Элементы управления,</text>
+  <text x="720.0" y="268.3" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">общие элементы сайтов</text>
+  <line x1="520.0" y1="239.0" x2="410.0" y2="239.0" stroke="#6BC5E8" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <polygon points="400.0,239.0 410.0,234.5 410.0,243.5" fill="#6BC5E8"/>
+  <rect x="40.0" y="332.0" width="360.0" height="114.0" rx="12.0" fill="#165A96" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="220.0" y="370.8" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Готовая исполняемая</text>
+  <text x="220.0" y="409.5" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">программа</text>
+  <rect x="520.0" y="332.0" width="400.0" height="114.0" rx="12.0" fill="#0E3D6B" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="720.0" y="370.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Работающий сайт</text>
+  <text x="720.0" y="400.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Поиск по авторам</text>
+  <text x="720.0" y="418.3" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">и каталог книг</text>
+  <line x1="520.0" y1="389.0" x2="410.0" y2="389.0" stroke="#FFD166" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <polygon points="400.0,389.0 410.0,384.5 410.0,393.5" fill="#FFD166"/>
+  <line x1="220.0" y1="146.0" x2="220.0" y2="172.0" stroke="#7AE582" stroke-width="3.0"/>
+  <polygon points="220.0,182.0 215.5,172.0 224.5,172.0" fill="#7AE582"/>
+  <line x1="220.0" y1="296.0" x2="220.0" y2="322.0" stroke="#6BC5E8" stroke-width="3.0"/>
+  <polygon points="220.0,332.0 215.5,322.0 224.5,322.0" fill="#6BC5E8"/>
+  <line x1="720.0" y1="146.0" x2="720.0" y2="172.0" stroke="#7AE582" stroke-width="3.0"/>
+  <polygon points="720.0,182.0 715.5,172.0 724.5,172.0" fill="#7AE582"/>
+  <line x1="720.0" y1="296.0" x2="720.0" y2="322.0" stroke="#6BC5E8" stroke-width="3.0"/>
+  <polygon points="720.0,332.0 715.5,322.0 724.5,322.0" fill="#6BC5E8"/>
+</svg>

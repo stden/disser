@@ -1,0 +1,50 @@
+{
+ "steps": [
+  {
+   "filter": {
+    "table": "accidents",
+    "where": [
+     {
+      "col": "month",
+      "op": "in_set",
+      "value": "summer"
+     }
+    ],
+    "as": "a"
+   }
+  },
+  {
+   "group": {
+    "table": "a",
+    "by": [
+     "category"
+    ],
+    "agg": {
+     "dead": [
+      "sum",
+      "dead"
+     ],
+     "injured": [
+      "sum",
+      "injured"
+     ]
+    },
+    "as": "g"
+   }
+  },
+  {
+   "metric": {
+    "table": "g",
+    "name": "severity",
+    "as": "m"
+   }
+  }
+ ],
+ "output": {
+  "table": "m",
+  "columns": [
+   "category",
+   "severity"
+  ]
+ }
+}

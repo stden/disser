@@ -1,0 +1,775 @@
+[
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 13,
+    "expression": "Модель M: носитель, разбиение L_P и типизированные Phi_D, Phi_P, Phi_S",
+    "scenario": "formal_model_partition",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Сценарии и навыки образуют дизъюнктное объединение. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 13,
+    "expression": "Модель M: носитель, разбиение L_P и типизированные Phi_D, Phi_P, Phi_S",
+    "scenario": "formal_model_overlap",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Один элемент не может быть одновременно сценарием и навыком. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 13,
+    "expression": "Модель M: носитель, разбиение L_P и типизированные Phi_D, Phi_P, Phi_S",
+    "scenario": "formal_model_relation_types",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Узел метамодели не становится источником Phi_D. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 13,
+    "expression": "Модель M: носитель, разбиение L_P и типизированные Phi_D, Phi_P, Phi_S",
+    "scenario": "formal_model_artifact_function",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Отображение Phi_S определено для каждого артефакта. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 19,
+    "expression": "Утверждение 1: разрешимость и сложность проверки",
+    "scenario": "formal_fo_coverage_false",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Универсальное покрытие ложно при одном непокрытом концепте. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 19,
+    "expression": "Утверждение 1: разрешимость и сложность проверки",
+    "scenario": "formal_fo_coverage_true",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Исправленная формула покрытия истинна. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 19,
+    "expression": "Утверждение 1: разрешимость и сложность проверки",
+    "scenario": "formal_fo_quantifier_bound",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Два вложенных квантора перебирают девять известных пар. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 19,
+    "expression": "Утверждение 1: разрешимость и сложность проверки",
+    "scenario": "formal_fo_connectives",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Равенство отрицание конъюнкция и дизъюнкция имеют обычную семантику. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 19,
+    "expression": "Утверждение 1: разрешимость и сложность проверки",
+    "scenario": "formal_fo_vacuous_forall",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Универсальный квантор истинен на пустом носителе. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 19,
+    "expression": "Утверждение 1: разрешимость и сложность проверки",
+    "scenario": "formal_fo_empty_exists",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Квантор существования ложен на пустом носителе. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 19,
+    "expression": "Утверждение 1: разрешимость и сложность проверки",
+    "scenario": "formal_fo_reject_code",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Интерпретатор формул не исполняет произвольный код. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 27,
+    "expression": "Утверждение 2: точность журнала нарушений",
+    "scenario": "formal_log_exact",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Журнал содержит ровно две нарушающие пары без ложных срабатываний. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 27,
+    "expression": "Утверждение 2: точность журнала нарушений",
+    "scenario": "formal_log_repaired",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: После исправления всех записанных нарушений журнал пуст. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 27,
+    "expression": "Утверждение 2: точность журнала нарушений",
+    "scenario": "formal_log_false_antecedent",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Ложная предпосылка импликации не создаёт запись. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 35,
+    "expression": "Утверждение 3: трассируемость при композиции отображений",
+    "scenario": "formal_trace_composition",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Композиция и обращение сохраняют все четыре пары происхождения. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 35,
+    "expression": "Утверждение 3: трассируемость при композиции отображений",
+    "scenario": "formal_trace_missing_link",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Отсутствующая промежуточная связь оставляет артефакт без основания. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 43,
+    "expression": "Утверждение 4: завершаемость и точность анализа влияния при синхронизации",
+    "scenario": "formal_dependency_symmetry",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Консервативный граф пересмотра включает обратные зависимости. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 43,
+    "expression": "Утверждение 4: завершаемость и точность анализа влияния при синхронизации",
+    "scenario": "formal_reach_cycle",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Неподвижная точка включает цикл и исключает изолированную компоненту. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 43,
+    "expression": "Утверждение 4: завершаемость и точность анализа влияния при синхронизации",
+    "scenario": "formal_reach_empty",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Пустое изменение не затрагивает элементы. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 43,
+    "expression": "Утверждение 4: завершаемость и точность анализа влияния при синхронизации",
+    "scenario": "formal_reach_zero_path",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Изолированный изменённый элемент входит в область пересмотра. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 92,
+    "expression": "Лемма 2: точность типизированного обхода",
+    "scenario": "formal_typed_priority",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Семантический путь имеет приоритет даже после параметрического посещения. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 92,
+    "expression": "Лемма 2: точность типизированного обхода",
+    "scenario": "formal_typed_semantic_root",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Семантическая метка корня сохраняется на параметрическом ребре. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 92,
+    "expression": "Лемма 2: точность типизированного обхода",
+    "scenario": "formal_typed_unreachable_semantic",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Недостижимое семантическое ребро не расширяет область валидации. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 92,
+    "expression": "Лемма 2: точность типизированного обхода",
+    "scenario": "formal_typed_root_partition",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Разбиение корней не допускает пересечения. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 92,
+    "expression": "Лемма 2: точность типизированного обхода",
+    "scenario": "formal_typed_edge_partition",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Разбиение рёбер не допускает пересечения. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 66,
+    "expression": "Лемма 1: проверка граничной неоднозначности",
+    "scenario": "formal_amb_witness",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Две допустимые таблицы расходятся на равенстве порогу. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 66,
+    "expression": "Лемма 1: проверка граничной неоднозначности",
+    "scenario": "formal_amb_boundary_only",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Однозначность на границе не означает единственности полной таблицы. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 66,
+    "expression": "Лемма 1: проверка граничной неоднозначности",
+    "scenario": "formal_amb_incompatible",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Пустое множество допустимых функций считается несовместимостью. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 66,
+    "expression": "Лемма 1: проверка граничной неоднозначности",
+    "scenario": "formal_amb_empty_boundary",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: При пустой границе и непустой области Amb_B ложно. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 66,
+    "expression": "Лемма 1: проверка граничной неоднозначности",
+    "scenario": "formal_amb_full_specification",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Полная спецификация оставляет одну допустимую таблицу. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 66,
+    "expression": "Лемма 1: проверка граничной неоднозначности",
+    "scenario": "formal_amb_nonempty_inputs",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Пустой X нарушает предпосылку леммы. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 66,
+    "expression": "Лемма 1: проверка граничной неоднозначности",
+    "scenario": "formal_amb_nonempty_outputs",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Пустой Y нарушает предпосылку леммы. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 66,
+    "expression": "Лемма 1: проверка граничной неоднозначности",
+    "scenario": "formal_amb_boundary_subset",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Граничный вход должен принадлежать X. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 98,
+    "expression": "Лемма 3: согласованность параметрической регенерации",
+    "scenario": "formal_regeneration_dag",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Все потомки источника получают актуальные значения а другая ветвь сохраняется. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 98,
+    "expression": "Лемма 3: согласованность параметрической регенерации",
+    "scenario": "formal_regeneration_deterministic",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Порядок словарей не меняет результат регенерации. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 98,
+    "expression": "Лемма 3: согласованность параметрической регенерации",
+    "scenario": "formal_regeneration_cycle",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Циклические зависимости требуют отдельного механизма. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 98,
+    "expression": "Лемма 3: согласованность параметрической регенерации",
+    "scenario": "formal_regeneration_totality",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Шаблон должен быть тотален на всём конечном произведении входов. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 98,
+    "expression": "Лемма 3: согласованность параметрической регенерации",
+    "scenario": "formal_regeneration_baseline",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Исходный комплект должен быть согласован с фиксированными шаблонами. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 98,
+    "expression": "Лемма 3: согласованность параметрической регенерации",
+    "scenario": "formal_regeneration_sources_only",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Параметрическое обновление изменяет только источники. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 98,
+    "expression": "Лемма 3: согласованность параметрической регенерации",
+    "scenario": "formal_regeneration_output_type",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Табличный шаблон не выводит значение за пределами типа. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 49,
+    "expression": "Утверждение 5: сохранение инвариантов при вероятностной генерации",
+    "scenario": "formal_invariant_acceptance",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Последовательность принятых переходов сохраняет фиксированный диапазон. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 49,
+    "expression": "Утверждение 5: сохранение инвариантов при вероятностной генерации",
+    "scenario": "formal_invariant_rejection",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Нарушающий Phi_hard кандидат отклоняется. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 49,
+    "expression": "Утверждение 5: сохранение инвариантов при вероятностной генерации",
+    "scenario": "formal_invariant_syntax",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Выполнение инварианта не отменяет синтаксическую проверку. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 49,
+    "expression": "Утверждение 5: сохранение инвариантов при вероятностной генерации",
+    "scenario": "formal_invariant_types",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Синтаксически допустимая строка не проходит числовую типизацию. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 49,
+    "expression": "Утверждение 5: сохранение инвариантов при вероятностной генерации",
+    "scenario": "formal_invariant_protected_checker",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Предложение не может записать Phi_hard в область проверяющего контура. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 49,
+    "expression": "Утверждение 5: сохранение инвариантов при вероятностной генерации",
+    "scenario": "formal_invariant_initial_state",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Нарушение базовой предпосылки индукции обнаруживается до переходов. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 49,
+    "expression": "Утверждение 5: сохранение инвариантов при вероятностной генерации",
+    "scenario": "formal_invariant_no_candidate",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Отклонение всех предложений не создаёт новое принятое состояние. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 21,
+    "expression": "Контракт навыка k: сценарий, типы, конечные действия, pre, post, stop, N_k",
+    "scenario": "formal_skill_postcondition",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Навык принимает результат только после выполнения постусловия. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 21,
+    "expression": "Контракт навыка k: сценарий, типы, конечные действия, pre, post, stop, N_k",
+    "scenario": "formal_skill_expert",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Содержательный вопрос останавливает навык для решения эксперта. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 21,
+    "expression": "Контракт навыка k: сценарий, типы, конечные действия, pre, post, stop, N_k",
+    "scenario": "formal_skill_budget",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Конечный бюджет ограничивает число попыток. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 21,
+    "expression": "Контракт навыка k: сценарий, типы, конечные действия, pre, post, stop, N_k",
+    "scenario": "formal_skill_precondition",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Невыполненное предусловие не разрешает запуск действий. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 21,
+    "expression": "Контракт навыка k: сценарий, типы, конечные действия, pre, post, stop, N_k",
+    "scenario": "formal_skill_types",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Строковый выход не принимается как числовой артефакт. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 21,
+    "expression": "Контракт навыка k: сценарий, типы, конечные действия, pre, post, stop, N_k",
+    "scenario": "formal_skill_protected_contract",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Генератор не может ослабить постусловие навыка. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 21,
+    "expression": "Контракт навыка k: сценарий, типы, конечные действия, pre, post, stop, N_k",
+    "scenario": "formal_skill_scenario_link",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Навык должен поддерживать существующий сценарий. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "line": 12,
+    "expression": "T_(D -> P): Entity, Policy, Event и покрытие концептов",
+    "scenario": "formal_transform_domain_process",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Entity создаёт наблюдение Policy управление а Event дополняет обработку. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "line": 12,
+    "expression": "T_(D -> P): Entity, Policy, Event и покрытие концептов",
+    "scenario": "formal_transform_event_target",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Событие не создаёт вымышленный сценарий без заданной связи. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "line": 22,
+    "expression": "T_(P -> S): типы входов/выходов и отсутствие запрещённых циклов",
+    "scenario": "formal_transform_process_structure",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Формализованный сценарий образует конструкцию с Phi_P. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "line": 22,
+    "expression": "T_(P -> S): типы входов/выходов и отсутствие запрещённых циклов",
+    "scenario": "formal_transform_type_catalog",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Неизвестный тип выявляется до генерации. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "line": 22,
+    "expression": "T_(P -> S): типы входов/выходов и отсутствие запрещённых циклов",
+    "scenario": "formal_transform_process_cycle",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Неразрешённый цикл сценариев не допускается в конструкции. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "line": 22,
+    "expression": "T_(P -> S): типы входов/выходов и отсутствие запрещённых циклов",
+    "scenario": "formal_transform_formalized_io",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Отсутствующие формализованные входы нарушают предусловие. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "line": 24,
+    "expression": "T_(S -> C): конечный шаблон, тест соответствия и Phi_S",
+    "scenario": "formal_transform_structure_code",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Принимается связанный комплект текста проверки и Phi_S. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "line": 24,
+    "expression": "T_(S -> C): конечный шаблон, тест соответствия и Phi_S",
+    "scenario": "formal_transform_conformance",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Неуспешный тест соответствия возвращает результат на исправление. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "line": 24,
+    "expression": "T_(S -> C): конечный шаблон, тест соответствия и Phi_S",
+    "scenario": "formal_transform_template_total",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Отсутствие шаблона запрещает выдачу неполного комплекта. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 19,
+    "expression": "Полный перебор малых конечных структур: утверждения 1, 4 и леммы 1–3",
+    "scenario": "formal_exhaustive_small_domains",
+    "reason": "Независимые оракулы: Уоршелл для всех 4096 пар граф/корни на 3 вершинах; перечисление путей для 729 типизированных графов/корней на 2 вершинах; четыре явно выписанные таблицы для 192 Amb-задач; 6 перестановок для 512 графов DAG; 16 таблиц истинности FO. Области ограничены указанными размерами, не всеми возможными ошибками.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 19,
+    "expression": "Утверждение 1: разрешимость и сложность проверки",
+    "scenario": "formal_fo_forall_exists",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Для каждого x можно независимо выбрать равный y. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 19,
+    "expression": "Утверждение 1: разрешимость и сложность проверки",
+    "scenario": "formal_fo_exists_forall",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: На двух элементах не существует x равного каждому y. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "line": 22,
+    "expression": "T_(P -> S): типы входов/выходов и отсутствие запрещённых циклов",
+    "scenario": "formal_transform_conflicting_types",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Одинаковое имя поля не скрывает конфликт входного и выходного типа. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 30,
+    "expression": "Psi_(italic(\"layer\"))(t); Psi_(italic(\"trace\"))(italic(\"elem\"))",
+    "scenario": "formal_version_snapshots",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Psi сохраняет независимые снимки версий и обратные ссылки. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 26,
+    "expression": "Phi_D(k) = Phi_D(p)",
+    "scenario": "formal_skill_concept_inheritance",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Предметное основание навыка совпадает с основанием его сценария. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 26,
+    "expression": "Phi_D(k) = Phi_D(p)",
+    "scenario": "formal_skill_concept_scenario_required",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Наследование предметного основания требует существующего сценария. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 5,
+    "expression": "M = chevron.l L_D, L_P, L_S, Phi, Psi chevron.r",
+    "scenario": "formal_model_partition",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Сценарии и навыки образуют дизъюнктное объединение. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 13,
+    "expression": "L_P = P union K",
+    "scenario": "formal_model_partition",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Сценарии и навыки образуют дизъюнктное объединение. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 13,
+    "expression": "P inter K = emptyset",
+    "scenario": "formal_model_overlap",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Один элемент не может быть одновременно сценарием и навыком. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 17,
+    "expression": "Phi_D: L_P -> 2^C",
+    "scenario": "formal_model_relation_types",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Узел метамодели не становится источником Phi_D. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 30,
+    "expression": "Phi_P: L_S -> 2^(L_P)",
+    "scenario": "formal_model_relation_types",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Узел метамодели не становится источником Phi_D. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "line": 30,
+    "expression": "Phi_S: italic(\"Art\") -> L_S",
+    "scenario": "formal_model_artifact_function",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Отображение Phi_S определено для каждого артефакта. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "line": 28,
+    "expression": "forall c in C: italic(\"depends\")(c) => exists p in P: c in Phi_D (p)",
+    "scenario": "formal_fo_coverage_false",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Универсальное покрытие ложно при одном непокрытом концепте. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "line": 32,
+    "expression": "italic(\"Log\") = {chevron.l italic(\"elem\"), phi, italic(\"status\"), italic(\"comment\") chevron.r}",
+    "scenario": "formal_log_exact",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Журнал содержит ровно две нарушающие пары без ложных срабатываний. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "line": 38,
+    "expression": "cal(F)(sigma,H) = { f in Y^X : f ⊨ sigma and f ⊨ and.big H }",
+    "scenario": "formal_amb_incompatible",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Пустое множество допустимых функций считается несовместимостью. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "line": 42,
+    "expression": "italic(\"Amb\")_B(sigma,H) <=> exists f,g in cal(F)(sigma,H): exists x in B: f(x) != g(x)",
+    "scenario": "formal_amb_witness",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Две допустимые таблицы расходятся на равенстве порогу. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "line": 45,
+    "expression": "cal(F)(sigma,H) = emptyset",
+    "scenario": "formal_amb_incompatible",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Пустое множество допустимых функций считается несовместимостью. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 9,
+    "expression": "frak(M)_t = chevron.l U; C, L_P, P, K, N, italic(\"Art\"); R, E, Phi_D, Phi_P, Phi_S chevron.r",
+    "scenario": "formal_model_partition",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Сценарии и навыки образуют дизъюнктное объединение. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 11,
+    "expression": "U = C union L_P union N union italic(\"Art\")",
+    "scenario": "formal_model_partition",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Сценарии и навыки образуют дизъюнктное объединение. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 35,
+    "expression": "italic(\"Tr\") = Phi_S compose Phi_P compose Phi_D subset.eq italic(\"Art\") times C",
+    "scenario": "formal_trace_composition",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Композиция и обращение сохраняют все четыре пары происхождения. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 35,
+    "expression": "(a, c) in italic(\"Tr\") <=> (c, a) in italic(\"Tr\")^(-1) = Phi_D^(-1) compose Phi_P^(-1) compose Phi_S^(-1)",
+    "scenario": "formal_trace_composition",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Композиция и обращение сохраняют все четыре пары происхождения. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 43,
+    "expression": "F(X) = delta union {y : exists x in X, (x, y) in D}",
+    "scenario": "formal_reach_cycle",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Неподвижная точка включает цикл и исключает изолированную компоненту. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 43,
+    "expression": "italic(\"Aff\") = \"lfp\"(F)",
+    "scenario": "formal_reach_cycle",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Неподвижная точка включает цикл и исключает изолированную компоненту. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 76,
+    "expression": "D_eta = D_(eta,p) union D_(eta,s)",
+    "scenario": "formal_typed_priority",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Семантический путь имеет приоритет даже после параметрического посещения. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 77,
+    "expression": "D_(eta,p) inter D_(eta,s) = emptyset",
+    "scenario": "formal_typed_edge_partition",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Разбиение рёбер не допускает пересечения. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 81,
+    "expression": "delta = delta_p union delta_s",
+    "scenario": "formal_typed_semantic_root",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Семантическая метка корня сохраняется на параметрическом ребре. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 81,
+    "expression": "delta_p inter delta_s = emptyset",
+    "scenario": "formal_typed_root_partition",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Разбиение корней не допускает пересечения. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 83,
+    "expression": "italic(\"Aff\")_eta = italic(\"Reach\")_(D_eta)(delta)",
+    "scenario": "formal_typed_priority",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Семантический путь имеет приоритет даже после параметрического посещения. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 86,
+    "expression": "S_eta = italic(\"Reach\")_(D_eta)(delta_s union { v : exists u in italic(\"Aff\")_eta, (u,v) in D_(eta,s) })",
+    "scenario": "formal_typed_priority",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Семантический путь имеет приоритет даже после параметрического посещения. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "line": 88,
+    "expression": "P_eta = italic(\"Aff\")_eta without S_eta",
+    "scenario": "formal_typed_unreachable_semantic",
+    "reason": "Независимый ожидаемый результат задан в Gherkin: Недостижимое семантическое ребро не расширяет область валидации. Конечный пример не доказывает общую теорему или асимптотику.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/02-knowledge-model.typ",
+    "expression": "A ⊆ Name × C × T_A: владелец и объявленный тип атрибута",
+    "scenario": "formal_attribute_declarations",
+    "reason": "Положительное объявление и независимые контрпримеры владельца вне C и отсутствующего типа.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/04-transformations.typ",
+    "expression": "depends(c) определяется R/Phi_D; покрытие требует p ∈ P",
+    "scenario": "formal_derived_coverage",
+    "reason": "depends выводится из базовых отношений; связь только с навыком не скрывает отсутствие сценарного покрытия.",
+    "mode": "reference_model"
+  },
+  {
+    "source": "typst/parts/section2/05-formal-properties.typ",
+    "expression": "Phi_P ⊆ N × L_P, Phi_S ⊆ Art × N",
+    "scenario": "formal_mapping_domains",
+    "reason": "Концы Phi_P/Phi_S из неверных сортов дают независимые отрицательные примеры.",
+    "mode": "reference_model"
+  }
+]

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480">
+  <rect x="0.0" y="0.0" width="960.0" height="480.0" rx="12.0" fill="#072442" fill-opacity="0.88" stroke="none" stroke-width="0.0"/>
+  <rect x="24.0" y="24.0" width="270.0" height="432.0" rx="14.0" fill="#0E3D6B" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="159.0" y="52.0" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Контекст Задачи</text>
+  <rect x="44.0" y="88.0" width="230.0" height="66.0" rx="12.0" fill="#124A7E" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="159.0" y="121.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Заказчики</text>
+  <rect x="44.0" y="186.0" width="230.0" height="74.0" rx="12.0" fill="#124A7E" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="159.0" y="223.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Техническое задание</text>
+  <rect x="44.0" y="294.0" width="230.0" height="84.0" rx="12.0" fill="#124A7E" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="159.0" y="322.6" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Сведения о</text>
+  <text x="159.0" y="351.1" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">предметной области</text>
+  <rect x="336.0" y="24.0" width="288.0" height="432.0" rx="14.0" fill="#124A7E" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="480.0" y="52.0" fill="#7AE582" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Преобразователь</text>
+  <rect x="356.0" y="88.0" width="248.0" height="72.0" rx="12.0" fill="#165A96" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="480.0" y="124.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Программисты</text>
+  <rect x="356.0" y="192.0" width="248.0" height="88.0" rx="12.0" fill="#165A96" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="480.0" y="221.9" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Предметно-</text>
+  <text x="480.0" y="251.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">ориентированные языки</text>
+  <rect x="356.0" y="312.0" width="248.0" height="120.0" rx="12.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="480.0" y="352.8" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Контекст Программирования</text>
+  <text x="480.0" y="377.4" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Аппаратура, ОС, Окружение</text>
+  <text x="480.0" y="393.6" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">ЯП, Алгоритмы,</text>
+  <text x="480.0" y="409.9" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">структуры данных</text>
+  <rect x="666.0" y="24.0" width="270.0" height="432.0" rx="14.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="801.0" y="52.0" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Контекст Использования</text>
+  <rect x="686.0" y="88.0" width="230.0" height="66.0" rx="12.0" fill="#165A96" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="801.0" y="121.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Готовая программа</text>
+  <rect x="686.0" y="182.0" width="230.0" height="66.0" rx="12.0" fill="#124A7E" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="801.0" y="215.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Документация</text>
+  <rect x="686.0" y="276.0" width="230.0" height="72.0" rx="12.0" fill="#124A7E" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="801.0" y="312.0" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Техническая поддержка</text>
+  <rect x="686.0" y="372.0" width="230.0" height="64.0" rx="12.0" fill="#124A7E" stroke="#7AE582" stroke-width="2.0"/>
+  <text x="801.0" y="404.0" fill="#7AE582" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Пользователи</text>
+  <line x1="294.0" y1="150.0" x2="326.0" y2="150.0" stroke="#FFD166" stroke-width="3.0"/>
+  <polygon points="336.0,150.0 326.0,154.5 326.0,145.5" fill="#FFD166"/>
+  <line x1="294.0" y1="330.0" x2="326.0" y2="330.0" stroke="#FFD166" stroke-width="3.0"/>
+  <polygon points="336.0,330.0 326.0,334.5 326.0,325.5" fill="#FFD166"/>
+  <line x1="624.0" y1="150.0" x2="656.0" y2="150.0" stroke="#7AE582" stroke-width="3.0"/>
+  <polygon points="666.0,150.0 656.0,154.5 656.0,145.5" fill="#7AE582"/>
+  <line x1="624.0" y1="330.0" x2="656.0" y2="330.0" stroke="#6BC5E8" stroke-width="3.0"/>
+  <polygon points="666.0,330.0 656.0,334.5 656.0,325.5" fill="#6BC5E8"/>
+</svg>

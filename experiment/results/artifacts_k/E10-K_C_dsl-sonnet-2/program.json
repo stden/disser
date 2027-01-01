@@ -1,0 +1,7 @@
+{"steps":[
+{"filter":{"table":"accidents","where":[{"col":"year","op":"==","value":2023},{"col":"month","op":"in_set","value":"winter"}],"as":"a"}},
+{"group":{"table":"a","by":["region","year"],"agg":{"accidents":["sum","accidents"]},"as":"g"}},
+{"join":{"left":"g","right":"population","on":["region","year"],"how":"inner","as":"j"}},
+{"filter":{"table":"j","where":[{"col":"population","op":"above_threshold","value":"large_region"}],"as":"f"}},
+{"metric":{"table":"f","name":"accident_rate","as":"m"}}
+],"output":{"table":"m","columns":["region","accident_rate"],"sort":[["accident_rate","desc"],["region","asc"]]}}

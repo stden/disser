@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="606" viewBox="-28 -28 1256 606">
+<rect x="15" y="12" width="560" height="345" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="41" y="59" font-family="Arial" font-size="26" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="41" dy="0">Серия 1 · полная постановка</tspan></text>
+<text x="295" y="174" font-family="Arial" font-size="100" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="295" dy="0">144</tspan></text>
+<text x="295" y="227" font-family="Arial" font-size="21" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="295" dy="0">12 задач × 3 условия × 2 модели × 2 повтора</tspan></text>
+<rect x="625" y="12" width="560" height="345" rx="18" fill="#FFFFFF" stroke="#D4DEE3" stroke-width="2"/>
+<text x="651" y="59" font-family="Arial" font-size="26" font-weight="700" fill="#137D82" text-anchor="start"><tspan x="651" dy="0">Серия 2 · краткая постановка</tspan></text>
+<text x="905" y="174" font-family="Arial" font-size="100" font-weight="700" fill="#137D82" text-anchor="middle"><tspan x="905" dy="0">120</tspan></text>
+<text x="905" y="227" font-family="Arial" font-size="21" font-weight="400" fill="#142D45" text-anchor="middle"><tspan x="905" dy="0">10 задач × 3 условия × 2 модели × 2 повтора</tspan></text>
+<text x="110" y="286" font-family="Arial" font-size="36" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="110" dy="0">94%</tspan></text>
+<text x="110" y="325" font-family="Arial" font-size="20" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="110" dy="0">Python</tspan></text>
+<text x="285" y="286" font-family="Arial" font-size="36" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="285" dy="0">96%</tspan></text>
+<text x="285" y="325" font-family="Arial" font-size="20" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="285" dy="0">Текст + Python</tspan></text>
+<text x="485" y="286" font-family="Arial" font-size="36" font-weight="700" fill="#142D45" text-anchor="middle"><tspan x="485" dy="0">92%</tspan></text>
+<text x="485" y="325" font-family="Arial" font-size="20" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="485" dy="0">ADSL</tspan></text>
+<text x="905" y="285" font-family="Arial" font-size="23" font-weight="400" fill="#137D82" text-anchor="middle"><tspan x="905" dy="0">Без знания · глоссарий · ADSL-K</tspan></text>
+<text x="905" y="326" font-family="Arial" font-size="21" font-weight="400" fill="#526678" text-anchor="middle"><tspan x="905" dy="0">Форма и полнота знания меняются вместе</tspan></text>
+<rect x="15" y="393" width="1170" height="137" rx="18" fill="#F9EAE5" stroke="#F9EAE5" stroke-width="2"/>
+<text x="52" y="481" font-family="Arial" font-size="72" font-weight="700" fill="#D75C4A" text-anchor="start"><tspan x="52" dy="0">264</tspan></text>
+<text x="250" y="447" font-family="Arial" font-size="32" font-weight="700" fill="#142D45" text-anchor="start"><tspan x="250" dy="0">прогона ИИ-агента</tspan></text>
+<text x="250" y="488" font-family="Arial" font-size="23" font-weight="400" fill="#526678" text-anchor="start"><tspan x="250" dy="0">Серия 1: заметного влияния формы при полном условии не выявлено</tspan></text>
+</svg>

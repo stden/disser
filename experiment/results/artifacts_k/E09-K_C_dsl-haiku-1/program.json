@@ -1,0 +1,90 @@
+{
+  "steps": [
+    {
+      "filter": {
+        "table": "accidents",
+        "where": [{"col": "year", "op": "==", "value": 2023}],
+        "as": "a2023"
+      }
+    },
+    {
+      "group": {
+        "table": "a2023",
+        "by": ["region"],
+        "agg": {"dead": ["sum", "dead"]},
+        "as": "a_by_region"
+      }
+    },
+    {
+      "filter": {
+        "table": "population",
+        "where": [{"col": "year", "op": "==", "value": 2023}],
+        "as": "p2023"
+      }
+    },
+    {
+      "join": {
+        "left": "a_by_region",
+        "right": "p2023",
+        "on": ["region"],
+        "how": "inner",
+        "as": "a_p"
+      }
+    },
+    {
+      "metric": {
+        "table": "a_p",
+        "name": "social_risk",
+        "as": "a_p_risk"
+      }
+    },
+    {
+      "group": {
+        "table": "a_p_risk",
+        "by": [],
+        "agg": {"avg_social_risk": ["mean", "social_risk"]},
+        "as": "avg_risk"
+      }
+    },
+    {
+      "join": {
+        "left": "a_p_risk",
+        "right": "avg_risk",
+        "on": [],
+        "how": "cross",
+        "as": "a_p_risk_avg"
+      }
+    },
+    {
+      "derive": {
+        "table": "a_p_risk_avg",
+        "cols": {
+          "is_above_avg": {
+            "op": ">",
+            "args": [{"col": "social_risk"}, {"col": "avg_social_risk"}]
+          }
+        },
+        "as": "a_p_risk_avg_derived"
+      }
+    },
+    {
+      "filter": {
+        "table": "a_p_risk_avg_derived",
+        "where": [{"col": "is_above_avg", "op": "==", "value": 1}],
+        "as": "result"
+      }
+    },
+    {
+      "select": {
+        "table": "result",
+        "columns": ["region", "social_risk"],
+        "as": "final"
+      }
+    }
+  ],
+  "output": {
+    "table": "final",
+    "columns": ["region", "social_risk"],
+    "sort": [["region", "asc"]]
+  }
+}

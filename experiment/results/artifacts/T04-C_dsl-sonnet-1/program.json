@@ -1,0 +1,8 @@
+{"steps":[
+{"filter":{"table":"accidents","where":[{"col":"year","op":"==","value":2022}],"as":"f1"}},
+{"group":{"table":"f1","by":["region"],"agg":{"a22":["sum","accidents"]},"as":"g1"}},
+{"filter":{"table":"accidents","where":[{"col":"year","op":"==","value":2023}],"as":"f2"}},
+{"group":{"table":"f2","by":["region"],"agg":{"a23":["sum","accidents"]},"as":"g2"}},
+{"join":{"left":"g1","right":"g2","on":["region"],"how":"inner","as":"j"}},
+{"derive":{"table":"j","cols":{"change_pct":{"op":"round","args":[{"op":"*","args":[{"op":"/","args":[{"op":"-","args":[{"col":"a23"},{"col":"a22"}]},{"col":"a22"}]},100]},1]}},"as":"d"}}
+],"output":{"table":"d","columns":["region","change_pct"],"sort":[["region","asc"]]}}

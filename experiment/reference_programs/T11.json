@@ -1,0 +1,124 @@
+{
+ "steps": [
+  {
+   "filter": {
+    "table": "population",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2023
+     }
+    ],
+    "as": "p"
+   }
+  },
+  {
+   "select": {
+    "table": "p",
+    "columns": [
+     "region"
+    ],
+    "as": "pr"
+   }
+  },
+  {
+   "group": {
+    "table": "p",
+    "by": [],
+    "agg": {
+     "pop": [
+      "sum",
+      "population"
+     ]
+    },
+    "as": "pt"
+   }
+  },
+  {
+   "filter": {
+    "table": "accidents",
+    "where": [
+     {
+      "col": "year",
+      "op": "==",
+      "value": 2023
+     }
+    ],
+    "as": "a"
+   }
+  },
+  {
+   "join": {
+    "left": "a",
+    "right": "pr",
+    "on": [
+     "region"
+    ],
+    "how": "inner",
+    "as": "aj"
+   }
+  },
+  {
+   "group": {
+    "table": "aj",
+    "by": [
+     "severity"
+    ],
+    "agg": {
+     "acc": [
+      "sum",
+      "accidents"
+     ]
+    },
+    "as": "g"
+   }
+  },
+  {
+   "join": {
+    "left": "g",
+    "right": "pt",
+    "how": "cross",
+    "as": "c"
+   }
+  },
+  {
+   "derive": {
+    "table": "c",
+    "cols": {
+     "accidents_per_10k": {
+      "op": "round",
+      "args": [
+       {
+        "op": "*",
+        "args": [
+         {
+          "op": "/",
+          "args": [
+           {
+            "col": "acc"
+           },
+           {
+            "col": "pop"
+           }
+          ]
+         },
+         10000
+        ]
+       },
+       3
+      ]
+     }
+    },
+    "as": "d"
+   }
+  }
+ ],
+ "output": {
+  "table": "d",
+  "columns": [
+   "severity",
+   "accidents_per_10k"
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{"steps":[
+{"filter":{"table":"accidents","where":[{"col":"year","op":"==","value":2023}],"as":"a"}},
+{"group":{"table":"a","by":["region"],"agg":{"dead":["sum","dead"]},"as":"ag"}},
+{"filter":{"table":"population","where":[{"col":"year","op":"==","value":2023}],"as":"p"}},
+{"join":{"left":"ag","right":"p","on":["region"],"how":"inner","as":"j"}},
+{"metric":{"table":"j","name":"social_risk","as":"r"}},
+{"group":{"table":"j","by":[],"agg":{"dead":["sum","dead"],"population":["sum","population"]},"as":"n"}},
+{"metric":{"table":"n","name":"social_risk","as":"nm"}},
+{"select":{"table":"nm","columns":[{"col":"social_risk","as":"nat"}],"as":"ns"}},
+{"join":{"left":"r","right":"ns","on":[],"how":"cross","as":"c"}},
+{"derive":{"table":"c","cols":{"hi":{"op":">","args":[{"col":"social_risk"},{"col":"nat"}]}},"as":"d"}},
+{"filter":{"table":"d","where":[{"col":"hi","op":"==","value":1}],"as":"f"}}
+],"output":{"table":"f","columns":["region","social_risk"],"sort":[["social_risk","desc"],["region","asc"]]}}

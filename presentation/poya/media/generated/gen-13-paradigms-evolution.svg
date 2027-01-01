@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240">
+  <rect x="0.0" y="0.0" width="900.0" height="240.0" rx="12.0" fill="#072442" fill-opacity="0.88" stroke="none" stroke-width="0.0"/>
+  <rect x="24.0" y="54.0" width="152.0" height="124.0" rx="12.0" fill="#0E3D6B" stroke="#C8E1F5" stroke-width="2.0"/>
+  <text x="100.0" y="84.0" fill="#C8E1F5" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Этап 1</text>
+  <text x="100.0" y="119.2" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Ассемблер и</text>
+  <text x="100.0" y="136.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">архитектура ЭВМ</text>
+  <line x1="176.0" y1="116.0" x2="190.0" y2="116.0" stroke="#FFD166" stroke-width="2.2"/>
+  <polygon points="198.0,116.0 190.0,119.6 190.0,112.4" fill="#FFD166"/>
+  <rect x="198.0" y="54.0" width="152.0" height="124.0" rx="12.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="274.0" y="84.0" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Этап 2</text>
+  <text x="274.0" y="119.2" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Формула-</text>
+  <text x="274.0" y="136.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">ориентированные</text>
+  <line x1="350.0" y1="116.0" x2="364.0" y2="116.0" stroke="#FFD166" stroke-width="2.2"/>
+  <polygon points="372.0,116.0 364.0,119.6 364.0,112.4" fill="#FFD166"/>
+  <rect x="372.0" y="54.0" width="152.0" height="124.0" rx="12.0" fill="#124A7E" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="448.0" y="84.0" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Этап 3</text>
+  <text x="448.0" y="119.2" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Процедурное,</text>
+  <text x="448.0" y="136.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">структурное</text>
+  <line x1="524.0" y1="116.0" x2="538.0" y2="116.0" stroke="#FFD166" stroke-width="2.2"/>
+  <polygon points="546.0,116.0 538.0,119.6 538.0,112.4" fill="#FFD166"/>
+  <rect x="546.0" y="54.0" width="152.0" height="124.0" rx="12.0" fill="#124A7E" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="622.0" y="84.0" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Этап 4</text>
+  <text x="622.0" y="119.2" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Объектно-</text>
+  <text x="622.0" y="136.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">ориентированное</text>
+  <line x1="698.0" y1="116.0" x2="712.0" y2="116.0" stroke="#FFD166" stroke-width="2.2"/>
+  <polygon points="720.0,116.0 712.0,119.6 712.0,112.4" fill="#FFD166"/>
+  <rect x="720.0" y="54.0" width="152.0" height="124.0" rx="12.0" fill="#165A96" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="796.0" y="84.0" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Этап 5</text>
+  <text x="796.0" y="119.2" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Языково-</text>
+  <text x="796.0" y="136.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">ориентированное</text>
+  <rect x="720.0" y="14.0" width="148.0" height="32.0" rx="16.0" fill="#FFD166" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="794.0" y="30.0" fill="#072442" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Сейчас</text>
+</svg>

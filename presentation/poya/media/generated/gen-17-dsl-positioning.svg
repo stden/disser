@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230">
+  <rect x="0.0" y="0.0" width="900.0" height="230.0" rx="12.0" fill="#072442" fill-opacity="0.88" stroke="none" stroke-width="0.0"/>
+  <rect x="30.0" y="30.0" width="250.0" height="170.0" rx="12.0" fill="#165A96" stroke="#FFD166" stroke-width="2.0"/>
+  <text x="155.0" y="87.8" fill="#FFD166" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">ПОЯ (DSL)</text>
+  <text x="155.0" y="128.1" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Решает узкий круг</text>
+  <text x="155.0" y="145.6" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">задач конкретной</text>
+  <text x="155.0" y="163.1" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">предметной области</text>
+  <rect x="325.0" y="30.0" width="250.0" height="170.0" rx="12.0" fill="#0E3D6B" stroke="#6BC5E8" stroke-width="2.0"/>
+  <text x="450.0" y="87.8" fill="#6BC5E8" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">ЯОН (GPL)</text>
+  <text x="450.0" y="128.1" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">C, Java, Python</text>
+  <text x="450.0" y="145.6" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Универсальные языки</text>
+  <text x="450.0" y="163.1" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">широкого назначения</text>
+  <rect x="620.0" y="30.0" width="250.0" height="170.0" rx="12.0" fill="#0E3D6B" stroke="#C8E1F5" stroke-width="2.0"/>
+  <text x="745.0" y="87.8" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">Моделирование</text>
+  <text x="745.0" y="128.1" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">UML</text>
+  <text x="745.0" y="145.6" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">Общие моделирующие</text>
+  <text x="745.0" y="163.1" fill="#F8FBFF" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">языки без ПО</text>
+  <line x1="280.0" y1="115.0" x2="315.0" y2="115.0" stroke="#FFD166" stroke-width="2.5"/>
+  <polygon points="325.0,115.0 315.0,119.5 315.0,110.5" fill="#FFD166"/>
+  <line x1="575.0" y1="115.0" x2="610.0" y2="115.0" stroke="#6BC5E8" stroke-width="2.5"/>
+  <polygon points="620.0,115.0 610.0,119.5 610.0,110.5" fill="#6BC5E8"/>
+</svg>
